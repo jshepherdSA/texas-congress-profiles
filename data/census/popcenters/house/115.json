@@ -1,0 +1,70 @@
+{
+ "chamber": "House",
+ "district": 115,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Irving",
+   "county": "Dallas",
+   "measured_population": 58000,
+   "share_pct": 21.1,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Coppell",
+   "county": "Dallas",
+   "measured_population": 39100,
+   "share_pct": 97.7,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Dallas",
+   "county": "Dallas",
+   "measured_population": 34900,
+   "share_pct": 1.4,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Carrollton",
+   "county": "Dallas",
+   "measured_population": 32600,
+   "share_pct": 41.0,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Addison",
+   "county": "Dallas",
+   "measured_population": 17290,
+   "share_pct": 99.8,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Farmers Branch",
+   "county": "Dallas",
+   "measured_population": 14200,
+   "share_pct": 46.0,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  }
+ ],
+ "places_considered": 6,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

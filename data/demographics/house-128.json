@@ -1,0 +1,658 @@
+{
+  "chamber": "House",
+  "district": 128,
+  "geography": {
+    "name": "State House District 128 (2024); Texas",
+    "state_fips": "48",
+    "census_geography": "state legislative district (lower chamber)",
+    "division_id": "ocd-division/country:us/state:tx/sldl:128"
+  },
+  "acs": {
+    "dataset": "acs/acs5",
+    "product": "American Community Survey 5-Year Estimates, Detailed Tables",
+    "vintage": 2024,
+    "api_base": "https://api.census.gov/data/2024/acs/acs5",
+    "pulled": "2026-08-07",
+    "tables_used": [
+      "B01003",
+      "B03002",
+      "B01001",
+      "B19013",
+      "B19301",
+      "B17001",
+      "B19001",
+      "B15003"
+    ],
+    "jam_values_note": "Census negative sentinels (e.g. -666666666, meaning suppressed/not applicable) are stored as null."
+  },
+  "total_population": {
+    "variable": "B01003_001E",
+    "value": 193048
+  },
+  "race_ethnicity": {
+    "table": "B03002",
+    "table_name": "Hispanic or Latino Origin by Race",
+    "universe_variable": "B03002_001E",
+    "universe": 193048,
+    "groups": {
+      "hispanic_or_latino_any_race": {
+        "variable": "B03002_012E",
+        "label": "Hispanic or Latino:",
+        "count": 87584,
+        "pct": 45.37
+      },
+      "nh_white": {
+        "variable": "B03002_003E",
+        "label": "White alone",
+        "count": 77151,
+        "pct": 39.96
+      },
+      "nh_black": {
+        "variable": "B03002_004E",
+        "label": "Black or African American alone",
+        "count": 17818,
+        "pct": 9.23
+      },
+      "nh_american_indian_alaska_native": {
+        "variable": "B03002_005E",
+        "label": "American Indian and Alaska Native alone",
+        "count": 190,
+        "pct": 0.1
+      },
+      "nh_asian": {
+        "variable": "B03002_006E",
+        "label": "Asian alone",
+        "count": 3248,
+        "pct": 1.68
+      },
+      "nh_native_hawaiian_pacific_islander": {
+        "variable": "B03002_007E",
+        "label": "Native Hawaiian and Other Pacific Islander alone",
+        "count": 41,
+        "pct": 0.02
+      },
+      "nh_some_other_race": {
+        "variable": "B03002_008E",
+        "label": "Some other race alone",
+        "count": 869,
+        "pct": 0.45
+      },
+      "nh_two_or_more": {
+        "variable": "B03002_009E",
+        "label": "Two or more races:",
+        "count": 6147,
+        "pct": 3.18
+      }
+    },
+    "pct_sum": 99.99,
+    "note": "Mutually exclusive and exhaustive: Hispanic/Latino of any race plus the seven non-Hispanic race categories."
+  },
+  "age": {
+    "table": "B01001",
+    "table_name": "Sex by Age",
+    "universe_variable": "B01001_001E",
+    "universe": 193048,
+    "brackets": [
+      {
+        "label": "Under 5 years",
+        "age_min": 0,
+        "age_max": 4,
+        "male_variable": "B01001_003E",
+        "female_variable": "B01001_027E",
+        "male": 7427,
+        "female": 6872,
+        "total": 14299,
+        "pct_of_population": 7.41
+      },
+      {
+        "label": "5 to 9 years",
+        "age_min": 5,
+        "age_max": 9,
+        "male_variable": "B01001_004E",
+        "female_variable": "B01001_028E",
+        "male": 7401,
+        "female": 6413,
+        "total": 13814,
+        "pct_of_population": 7.16
+      },
+      {
+        "label": "10 to 14 years",
+        "age_min": 10,
+        "age_max": 14,
+        "male_variable": "B01001_005E",
+        "female_variable": "B01001_029E",
+        "male": 8158,
+        "female": 7614,
+        "total": 15772,
+        "pct_of_population": 8.17
+      },
+      {
+        "label": "15 to 17 years",
+        "age_min": 15,
+        "age_max": 17,
+        "male_variable": "B01001_006E",
+        "female_variable": "B01001_030E",
+        "male": 3393,
+        "female": 4117,
+        "total": 7510,
+        "pct_of_population": 3.89
+      },
+      {
+        "label": "18 and 19 years",
+        "age_min": 18,
+        "age_max": 19,
+        "male_variable": "B01001_007E",
+        "female_variable": "B01001_031E",
+        "male": 2412,
+        "female": 2943,
+        "total": 5355,
+        "pct_of_population": 2.77
+      },
+      {
+        "label": "20 years",
+        "age_min": 20,
+        "age_max": 20,
+        "male_variable": "B01001_008E",
+        "female_variable": "B01001_032E",
+        "male": 1040,
+        "female": 1376,
+        "total": 2416,
+        "pct_of_population": 1.25
+      },
+      {
+        "label": "21 years",
+        "age_min": 21,
+        "age_max": 21,
+        "male_variable": "B01001_009E",
+        "female_variable": "B01001_033E",
+        "male": 1332,
+        "female": 1014,
+        "total": 2346,
+        "pct_of_population": 1.22
+      },
+      {
+        "label": "22 to 24 years",
+        "age_min": 22,
+        "age_max": 24,
+        "male_variable": "B01001_010E",
+        "female_variable": "B01001_034E",
+        "male": 3674,
+        "female": 4010,
+        "total": 7684,
+        "pct_of_population": 3.98
+      },
+      {
+        "label": "25 to 29 years",
+        "age_min": 25,
+        "age_max": 29,
+        "male_variable": "B01001_011E",
+        "female_variable": "B01001_035E",
+        "male": 6185,
+        "female": 6514,
+        "total": 12699,
+        "pct_of_population": 6.58
+      },
+      {
+        "label": "30 to 34 years",
+        "age_min": 30,
+        "age_max": 34,
+        "male_variable": "B01001_012E",
+        "female_variable": "B01001_036E",
+        "male": 7355,
+        "female": 7951,
+        "total": 15306,
+        "pct_of_population": 7.93
+      },
+      {
+        "label": "35 to 39 years",
+        "age_min": 35,
+        "age_max": 39,
+        "male_variable": "B01001_013E",
+        "female_variable": "B01001_037E",
+        "male": 6748,
+        "female": 5743,
+        "total": 12491,
+        "pct_of_population": 6.47
+      },
+      {
+        "label": "40 to 44 years",
+        "age_min": 40,
+        "age_max": 44,
+        "male_variable": "B01001_014E",
+        "female_variable": "B01001_038E",
+        "male": 6931,
+        "female": 6240,
+        "total": 13171,
+        "pct_of_population": 6.82
+      },
+      {
+        "label": "45 to 49 years",
+        "age_min": 45,
+        "age_max": 49,
+        "male_variable": "B01001_015E",
+        "female_variable": "B01001_039E",
+        "male": 6720,
+        "female": 5938,
+        "total": 12658,
+        "pct_of_population": 6.56
+      },
+      {
+        "label": "50 to 54 years",
+        "age_min": 50,
+        "age_max": 54,
+        "male_variable": "B01001_016E",
+        "female_variable": "B01001_040E",
+        "male": 4447,
+        "female": 5729,
+        "total": 10176,
+        "pct_of_population": 5.27
+      },
+      {
+        "label": "55 to 59 years",
+        "age_min": 55,
+        "age_max": 59,
+        "male_variable": "B01001_017E",
+        "female_variable": "B01001_041E",
+        "male": 5228,
+        "female": 5572,
+        "total": 10800,
+        "pct_of_population": 5.59
+      },
+      {
+        "label": "60 and 61 years",
+        "age_min": 60,
+        "age_max": 61,
+        "male_variable": "B01001_018E",
+        "female_variable": "B01001_042E",
+        "male": 2375,
+        "female": 2297,
+        "total": 4672,
+        "pct_of_population": 2.42
+      },
+      {
+        "label": "62 to 64 years",
+        "age_min": 62,
+        "age_max": 64,
+        "male_variable": "B01001_019E",
+        "female_variable": "B01001_043E",
+        "male": 3452,
+        "female": 3028,
+        "total": 6480,
+        "pct_of_population": 3.36
+      },
+      {
+        "label": "65 and 66 years",
+        "age_min": 65,
+        "age_max": 66,
+        "male_variable": "B01001_020E",
+        "female_variable": "B01001_044E",
+        "male": 1467,
+        "female": 2258,
+        "total": 3725,
+        "pct_of_population": 1.93
+      },
+      {
+        "label": "67 to 69 years",
+        "age_min": 67,
+        "age_max": 69,
+        "male_variable": "B01001_021E",
+        "female_variable": "B01001_045E",
+        "male": 2737,
+        "female": 2858,
+        "total": 5595,
+        "pct_of_population": 2.9
+      },
+      {
+        "label": "70 to 74 years",
+        "age_min": 70,
+        "age_max": 74,
+        "male_variable": "B01001_022E",
+        "female_variable": "B01001_046E",
+        "male": 3662,
+        "female": 3373,
+        "total": 7035,
+        "pct_of_population": 3.64
+      },
+      {
+        "label": "75 to 79 years",
+        "age_min": 75,
+        "age_max": 79,
+        "male_variable": "B01001_023E",
+        "female_variable": "B01001_047E",
+        "male": 2070,
+        "female": 2219,
+        "total": 4289,
+        "pct_of_population": 2.22
+      },
+      {
+        "label": "80 to 84 years",
+        "age_min": 80,
+        "age_max": 84,
+        "male_variable": "B01001_024E",
+        "female_variable": "B01001_048E",
+        "male": 1013,
+        "female": 1235,
+        "total": 2248,
+        "pct_of_population": 1.16
+      },
+      {
+        "label": "85 years and over",
+        "age_min": 85,
+        "age_max": null,
+        "male_variable": "B01001_025E",
+        "female_variable": "B01001_049E",
+        "male": 718,
+        "female": 1789,
+        "total": 2507,
+        "pct_of_population": 1.3
+      }
+    ],
+    "note": "Raw ACS brackets only. Generational bands intentionally NOT computed; age_min/age_max are provided so bands can be defined separately."
+  },
+  "income": {
+    "median_household": {
+      "variable": "B19013_001E",
+      "table": "B19013",
+      "value": 80667,
+      "units": "2024 inflation-adjusted dollars"
+    },
+    "per_capita": {
+      "variable": "B19301_001E",
+      "table": "B19301",
+      "value": 38628,
+      "units": "2024 inflation-adjusted dollars"
+    },
+    "household_distribution": {
+      "table": "B19001",
+      "universe_variable": "B19001_001E",
+      "universe": 68554,
+      "brackets": [
+        {
+          "label": "Less than $10,000",
+          "variable": "B19001_002E",
+          "households": 3375,
+          "pct": 4.92
+        },
+        {
+          "label": "$10,000 to $14,999",
+          "variable": "B19001_003E",
+          "households": 2110,
+          "pct": 3.08
+        },
+        {
+          "label": "$15,000 to $19,999",
+          "variable": "B19001_004E",
+          "households": 1603,
+          "pct": 2.34
+        },
+        {
+          "label": "$20,000 to $24,999",
+          "variable": "B19001_005E",
+          "households": 2188,
+          "pct": 3.19
+        },
+        {
+          "label": "$25,000 to $29,999",
+          "variable": "B19001_006E",
+          "households": 2405,
+          "pct": 3.51
+        },
+        {
+          "label": "$30,000 to $34,999",
+          "variable": "B19001_007E",
+          "households": 2354,
+          "pct": 3.43
+        },
+        {
+          "label": "$35,000 to $39,999",
+          "variable": "B19001_008E",
+          "households": 2558,
+          "pct": 3.73
+        },
+        {
+          "label": "$40,000 to $44,999",
+          "variable": "B19001_009E",
+          "households": 2280,
+          "pct": 3.33
+        },
+        {
+          "label": "$45,000 to $49,999",
+          "variable": "B19001_010E",
+          "households": 2598,
+          "pct": 3.79
+        },
+        {
+          "label": "$50,000 to $59,999",
+          "variable": "B19001_011E",
+          "households": 4883,
+          "pct": 7.12
+        },
+        {
+          "label": "$60,000 to $74,999",
+          "variable": "B19001_012E",
+          "households": 5761,
+          "pct": 8.4
+        },
+        {
+          "label": "$75,000 to $99,999",
+          "variable": "B19001_013E",
+          "households": 9226,
+          "pct": 13.46
+        },
+        {
+          "label": "$100,000 to $124,999",
+          "variable": "B19001_014E",
+          "households": 6654,
+          "pct": 9.71
+        },
+        {
+          "label": "$125,000 to $149,999",
+          "variable": "B19001_015E",
+          "households": 6398,
+          "pct": 9.33
+        },
+        {
+          "label": "$150,000 to $199,999",
+          "variable": "B19001_016E",
+          "households": 6861,
+          "pct": 10.01
+        },
+        {
+          "label": "$200,000 or more",
+          "variable": "B19001_017E",
+          "households": 7300,
+          "pct": 10.65
+        }
+      ]
+    }
+  },
+  "poverty": {
+    "table": "B17001",
+    "table_name": "Poverty Status in the Past 12 Months by Sex by Age",
+    "universe_variable": "B17001_001E",
+    "universe": 192180,
+    "universe_note": "Population for whom poverty status is determined (excludes institutionalized, military group quarters, college dormitories, unrelated individuals under 15).",
+    "below_poverty_variable": "B17001_002E",
+    "below_poverty": 24789,
+    "rate_pct": 12.9
+  },
+  "education_25_plus": {
+    "table": "B15003",
+    "table_name": "Educational Attainment for the Population 25 Years and Over",
+    "universe_variable": "B15003_001E",
+    "universe": 123852,
+    "levels": [
+      {
+        "label": "No schooling completed",
+        "variable": "B15003_002E",
+        "count": 3396,
+        "pct": 2.74
+      },
+      {
+        "label": "Nursery school",
+        "variable": "B15003_003E",
+        "count": 30,
+        "pct": 0.02
+      },
+      {
+        "label": "Kindergarten",
+        "variable": "B15003_004E",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "label": "1st grade",
+        "variable": "B15003_005E",
+        "count": 0,
+        "pct": 0.0
+      },
+      {
+        "label": "2nd grade",
+        "variable": "B15003_006E",
+        "count": 413,
+        "pct": 0.33
+      },
+      {
+        "label": "3rd grade",
+        "variable": "B15003_007E",
+        "count": 131,
+        "pct": 0.11
+      },
+      {
+        "label": "4th grade",
+        "variable": "B15003_008E",
+        "count": 41,
+        "pct": 0.03
+      },
+      {
+        "label": "5th grade",
+        "variable": "B15003_009E",
+        "count": 323,
+        "pct": 0.26
+      },
+      {
+        "label": "6th grade",
+        "variable": "B15003_010E",
+        "count": 1775,
+        "pct": 1.43
+      },
+      {
+        "label": "7th grade",
+        "variable": "B15003_011E",
+        "count": 481,
+        "pct": 0.39
+      },
+      {
+        "label": "8th grade",
+        "variable": "B15003_012E",
+        "count": 757,
+        "pct": 0.61
+      },
+      {
+        "label": "9th grade",
+        "variable": "B15003_013E",
+        "count": 1801,
+        "pct": 1.45
+      },
+      {
+        "label": "10th grade",
+        "variable": "B15003_014E",
+        "count": 2285,
+        "pct": 1.84
+      },
+      {
+        "label": "11th grade",
+        "variable": "B15003_015E",
+        "count": 2965,
+        "pct": 2.39
+      },
+      {
+        "label": "12th grade, no diploma",
+        "variable": "B15003_016E",
+        "count": 2971,
+        "pct": 2.4
+      },
+      {
+        "label": "Regular high school diploma",
+        "variable": "B15003_017E",
+        "count": 31252,
+        "pct": 25.23
+      },
+      {
+        "label": "GED or alternative credential",
+        "variable": "B15003_018E",
+        "count": 7006,
+        "pct": 5.66
+      },
+      {
+        "label": "Some college, less than 1 year",
+        "variable": "B15003_019E",
+        "count": 10426,
+        "pct": 8.42
+      },
+      {
+        "label": "Some college, 1 or more years, no degree",
+        "variable": "B15003_020E",
+        "count": 20302,
+        "pct": 16.39
+      },
+      {
+        "label": "Associate's degree",
+        "variable": "B15003_021E",
+        "count": 13432,
+        "pct": 10.85
+      },
+      {
+        "label": "Bachelor's degree",
+        "variable": "B15003_022E",
+        "count": 16256,
+        "pct": 13.13
+      },
+      {
+        "label": "Master's degree",
+        "variable": "B15003_023E",
+        "count": 6220,
+        "pct": 5.02
+      },
+      {
+        "label": "Professional school degree",
+        "variable": "B15003_024E",
+        "count": 1029,
+        "pct": 0.83
+      },
+      {
+        "label": "Doctorate degree",
+        "variable": "B15003_025E",
+        "count": 560,
+        "pct": 0.45
+      }
+    ],
+    "rollups": {
+      "high_school_or_higher": {
+        "variables": [
+          "B15003_017E",
+          "B15003_018E",
+          "B15003_019E",
+          "B15003_020E",
+          "B15003_021E",
+          "B15003_022E",
+          "B15003_023E",
+          "B15003_024E",
+          "B15003_025E"
+        ],
+        "count": 106483,
+        "pct": 85.98
+      },
+      "bachelors_or_higher": {
+        "variables": [
+          "B15003_022E",
+          "B15003_023E",
+          "B15003_024E",
+          "B15003_025E"
+        ],
+        "count": 24065,
+        "pct": 19.43
+      }
+    }
+  }
+}

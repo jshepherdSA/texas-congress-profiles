@@ -1,0 +1,90 @@
+{
+ "chamber": "Senate",
+ "district": 12,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Dallas",
+   "county": "Dallas",
+   "measured_population": 145700,
+   "share_pct": 9.0,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Carrollton",
+   "county": "Dallas",
+   "measured_population": 133740,
+   "share_pct": 97.2,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Lewisville",
+   "county": "Denton",
+   "measured_population": 95400,
+   "share_pct": 42.7,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Flower Mound",
+   "county": "Denton",
+   "measured_population": 78389,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Irving",
+   "county": "Dallas",
+   "measured_population": 51200,
+   "share_pct": 18.5,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Grapevine",
+   "county": "Tarrant",
+   "measured_population": 51139,
+   "share_pct": 99.7,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Coppell",
+   "county": "Dallas",
+   "measured_population": 42154,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Farmers Branch",
+   "county": "Dallas",
+   "measured_population": 36645,
+   "share_pct": 99.7,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  }
+ ],
+ "places_considered": 52,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

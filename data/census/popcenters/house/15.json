@@ -1,0 +1,70 @@
+{
+ "chamber": "House",
+ "district": 15,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "The Woodlands",
+   "county": "Montgomery",
+   "measured_population": 86000,
+   "share_pct": 74.1,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "cdp"
+  },
+  {
+   "name": "Conroe",
+   "county": "Montgomery",
+   "measured_population": 8700,
+   "share_pct": 7.3,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Houston",
+   "county": "Montgomery",
+   "measured_population": 8000,
+   "share_pct": 0.5,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Shenandoah",
+   "county": "Montgomery",
+   "measured_population": 3705,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Oak Ridge North",
+   "county": "Montgomery",
+   "measured_population": 3034,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Woodloch",
+   "county": "Montgomery",
+   "measured_population": 381,
+   "share_pct": 98.5,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  }
+ ],
+ "places_considered": 6,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

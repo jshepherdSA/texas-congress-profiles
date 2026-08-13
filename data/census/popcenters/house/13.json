@@ -1,0 +1,90 @@
+{
+ "chamber": "House",
+ "district": 13,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Waco",
+   "county": "McLennan",
+   "measured_population": 38800,
+   "share_pct": 20.0,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Hillsboro",
+   "county": "Hill",
+   "measured_population": 8506,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Bellmead",
+   "county": "McLennan",
+   "measured_population": 8000,
+   "share_pct": 89.9,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Mexia",
+   "county": "Limestone",
+   "measured_population": 6859,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Marlin",
+   "county": "Falls",
+   "measured_population": 5516,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Groesbeck",
+   "county": "Limestone",
+   "measured_population": 3914,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Clifton",
+   "county": "Bosque",
+   "measured_population": 3503,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Teague",
+   "county": "Freestone",
+   "measured_population": 3476,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  }
+ ],
+ "places_considered": 51,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

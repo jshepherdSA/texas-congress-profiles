@@ -1,0 +1,90 @@
+{
+ "chamber": "House",
+ "district": 81,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Odessa",
+   "county": "Ector",
+   "measured_population": 102200,
+   "share_pct": 87.8,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "West Odessa",
+   "county": "Ector",
+   "measured_population": 32594,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Major population center",
+   "kind": "cdp"
+  },
+  {
+   "name": "Monahans",
+   "county": "Ward",
+   "measured_population": 7452,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Kermit",
+   "county": "Winkler",
+   "measured_population": 5689,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Gardendale",
+   "county": "Ector",
+   "measured_population": 1544,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Wink",
+   "county": "Winkler",
+   "measured_population": 1373,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Southwest Sandhill",
+   "county": "Ward",
+   "measured_population": 1143,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Wickett",
+   "county": "Ward",
+   "measured_population": 699,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  }
+ ],
+ "places_considered": 14,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

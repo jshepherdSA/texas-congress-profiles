@@ -1,0 +1,80 @@
+{
+ "chamber": "House",
+ "district": 94,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Arlington",
+   "county": "Tarrant",
+   "measured_population": 83000,
+   "share_pct": 27.8,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Hurst",
+   "county": "Tarrant",
+   "measured_population": 37800,
+   "share_pct": 91.7,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Bedford",
+   "county": "Tarrant",
+   "measured_population": 30500,
+   "share_pct": 66.5,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Fort Worth",
+   "county": "Tarrant",
+   "measured_population": 21800,
+   "share_pct": 4.4,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Euless",
+   "county": "Tarrant",
+   "measured_population": 11800,
+   "share_pct": 17.9,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Pantego",
+   "county": "Tarrant",
+   "measured_population": 2337,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Dalworthington Gardens",
+   "county": "Tarrant",
+   "measured_population": 2180,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  }
+ ],
+ "places_considered": 7,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

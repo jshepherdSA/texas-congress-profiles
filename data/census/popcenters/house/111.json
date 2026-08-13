@@ -1,0 +1,50 @@
+{
+ "chamber": "House",
+ "district": 111,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Dallas",
+   "county": "Dallas",
+   "measured_population": 105400,
+   "share_pct": 9.9,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Duncanville",
+   "county": "Dallas",
+   "measured_population": 39683,
+   "share_pct": 99.9,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "DeSoto",
+   "county": "Dallas",
+   "measured_population": 26500,
+   "share_pct": 57.0,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Grand Prairie",
+   "county": "Dallas",
+   "measured_population": 18300,
+   "share_pct": 6.4,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  }
+ ],
+ "places_considered": 4,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

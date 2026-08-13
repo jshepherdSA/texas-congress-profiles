@@ -1,0 +1,90 @@
+{
+ "chamber": "House",
+ "district": 74,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "El Paso",
+   "county": "El Paso",
+   "measured_population": 38100,
+   "share_pct": 2.8,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Del Rio",
+   "county": "Val Verde",
+   "measured_population": 34668,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Eagle Pass",
+   "county": "Maverick",
+   "measured_population": 28339,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Town of Pecos",
+   "county": "Reeves",
+   "measured_population": 10926,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Eidson Road",
+   "county": "Maverick",
+   "measured_population": 9684,
+   "share_pct": 99.5,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Alpine",
+   "county": "Brewster",
+   "measured_population": 6014,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Homestead Meadows North",
+   "county": "El Paso",
+   "measured_population": 5795,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Chula Vista",
+   "county": "Maverick",
+   "measured_population": 4746,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "cdp"
+  }
+ ],
+ "places_considered": 42,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

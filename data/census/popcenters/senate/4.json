@@ -1,0 +1,90 @@
+{
+ "chamber": "Senate",
+ "district": 4,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Houston",
+   "county": "Harris",
+   "measured_population": 105800,
+   "share_pct": 8.9,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Conroe",
+   "county": "Montgomery",
+   "measured_population": 102360,
+   "share_pct": 99.2,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "The Woodlands",
+   "county": "Montgomery",
+   "measured_population": 92000,
+   "share_pct": 78.5,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Spring",
+   "county": "Harris",
+   "measured_population": 68580,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Port Arthur",
+   "county": "Jefferson",
+   "measured_population": 37000,
+   "share_pct": 76.9,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Atascocita",
+   "county": "Harris",
+   "measured_population": 17700,
+   "share_pct": 26.9,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Baytown",
+   "county": "Chambers",
+   "measured_population": 8200,
+   "share_pct": 17.9,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Willis",
+   "county": "Montgomery",
+   "measured_population": 6878,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  }
+ ],
+ "places_considered": 42,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

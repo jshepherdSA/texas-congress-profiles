@@ -1,0 +1,57 @@
+{
+  "source": "U.S. Census Bureau TIGER/Line Shapefiles",
+  "source_year": 2025,
+  "source_urls": {
+    "upper_sldu": "https://www2.census.gov/geo/tiger/TIGER2025/SLDU/tl_2025_48_sldu.zip",
+    "lower_sldl": "https://www2.census.gov/geo/tiger/TIGER2025/SLDL/tl_2025_48_sldl.zip"
+  },
+  "state_fips": "48",
+  "generated": "2026-08-10",
+  "simplify": {
+    "library": "shapely 2.0.7",
+    "method": "simplify(preserve_topology=True)",
+    "district_tolerance_degrees": 0.0005,
+    "state_outline_tolerance_degrees": 0.005
+  },
+  "coordinate_format": {
+    "order": "longitude, latitude",
+    "decimal_places": 5,
+    "crs": "EPSG:4269 (NAD83), as published by TIGER/Line"
+  },
+  "total_file_count": 182,
+  "total_folder_size_bytes": 1791139,
+  "total_folder_size_bytes_note": "excludes manifest.json itself",
+  "state_outline": {
+    "file": "state-outline.json",
+    "points": 1480,
+    "bytes": 31406
+  },
+  "per_chamber": {
+    "Senate": {
+      "file_count": 31,
+      "smallest_file": {
+        "district": 13,
+        "bytes": 6784,
+        "points": 318
+      },
+      "largest_file": {
+        "district": 29,
+        "bytes": 73309,
+        "points": 3360
+      }
+    },
+    "House": {
+      "file_count": 150,
+      "smallest_file": {
+        "district": 82,
+        "bytes": 477,
+        "points": 14
+      },
+      "largest_file": {
+        "district": 74,
+        "bytes": 78862,
+        "points": 3615
+      }
+    }
+  }
+}

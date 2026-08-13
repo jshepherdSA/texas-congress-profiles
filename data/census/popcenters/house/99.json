@@ -1,0 +1,90 @@
+{
+ "chamber": "House",
+ "district": 99,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Fort Worth",
+   "county": "Tarrant",
+   "measured_population": 125900,
+   "share_pct": 15.6,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Saginaw",
+   "county": "Tarrant",
+   "measured_population": 18600,
+   "share_pct": 52.9,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Azle",
+   "county": "Tarrant",
+   "measured_population": 8700,
+   "share_pct": 71.5,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "River Oaks",
+   "county": "Tarrant",
+   "measured_population": 7584,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Sansom Park",
+   "county": "Tarrant",
+   "measured_population": 5392,
+   "share_pct": 99.6,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Lake Worth",
+   "county": "Tarrant",
+   "measured_population": 4829,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Briar",
+   "county": "Tarrant",
+   "measured_population": 3200,
+   "share_pct": 40.4,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Westworth Village",
+   "county": "Tarrant",
+   "measured_population": 2643,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  }
+ ],
+ "places_considered": 12,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

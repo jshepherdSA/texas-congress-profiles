@@ -1,0 +1,90 @@
+{
+ "chamber": "House",
+ "district": 36,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Mission",
+   "county": "Hidalgo",
+   "measured_population": 68700,
+   "share_pct": 84.2,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Pharr",
+   "county": "Hidalgo",
+   "measured_population": 38300,
+   "share_pct": 50.3,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "McAllen",
+   "county": "Hidalgo",
+   "measured_population": 20000,
+   "share_pct": 28.1,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Palmview",
+   "county": "Hidalgo",
+   "measured_population": 15400,
+   "share_pct": 96.7,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Hidalgo",
+   "county": "Hidalgo",
+   "measured_population": 14498,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Alton",
+   "county": "Hidalgo",
+   "measured_population": 11900,
+   "share_pct": 68.0,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "La Homa",
+   "county": "Hidalgo",
+   "measured_population": 6900,
+   "share_pct": 73.7,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Perezville",
+   "county": "Hidalgo",
+   "measured_population": 2237,
+   "share_pct": 99.8,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "cdp"
+  }
+ ],
+ "places_considered": 13,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

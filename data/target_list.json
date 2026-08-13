@@ -1,0 +1,2252 @@
+{
+  "meta": {
+    "description": "Union of current membership across the seven target committees that drive the site's primary navigation.",
+    "source": "Derived from data/assignments.json and data/committees.json, which come from Texas Legislature Online (capitol.texas.gov).",
+    "legislature": "89th Texas Legislature",
+    "session": "89(R) - 2025",
+    "generated": "2026-08-07",
+    "target_committees": [
+      "C030",
+      "C260",
+      "C470",
+      "C479",
+      "C640",
+      "C540",
+      "C580"
+    ],
+    "union_size": 69,
+    "by_chamber": {
+      "House": 48,
+      "Senate": 21
+    },
+    "by_party": {
+      "Republican": 40,
+      "Democratic": 29
+    },
+    "target_seat_assignments": 84,
+    "members_on_multiple_targets": 15
+  },
+  "committees": {
+    "C030": {
+      "official_name": "House Committee on Appropriations (C030)",
+      "chamber": "House",
+      "type": "standing",
+      "parent_committee": null,
+      "chair": "Greg Bonnen",
+      "member_count": 27,
+      "members": [
+        {
+          "full_name": "Greg Bonnen",
+          "district": 24,
+          "party": "Republican",
+          "role": "Chair"
+        },
+        {
+          "full_name": "Mary González",
+          "district": 75,
+          "party": "Democratic",
+          "role": "Vice Chair"
+        },
+        {
+          "full_name": "Jeff Barry",
+          "district": 29,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Nicole Collier",
+          "district": 95,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Mano DeAyala",
+          "district": 133,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Caroline Fairly",
+          "district": 87,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Cas Garcia Hernandez",
+          "district": 115,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Barbara Gervin-Hawkins",
+          "district": 120,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Vikki Goodwin",
+          "district": 47,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Brian Harrison",
+          "district": 10,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Donna Howard",
+          "district": 48,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Venton Jones",
+          "district": 100,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Stan Kitzman",
+          "district": 85,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Janie Lopez",
+          "district": 37,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "J.M. Lozano",
+          "district": 43,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "John Lujan",
+          "district": 118,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Christian Manuel",
+          "district": 22,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Mando Martinez",
+          "district": 39,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Tom Oliverson",
+          "district": 130,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Angelia Orr",
+          "district": 13,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Toni Rose",
+          "district": 110,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Lauren Simmons",
+          "district": 146,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Shelby Slawson",
+          "district": 59,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Carl Tepper",
+          "district": 84,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Denise Villalobos",
+          "district": 34,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Armando Walle",
+          "district": 140,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Gene Wu",
+          "district": 137,
+          "party": "Democratic",
+          "role": "Member"
+        }
+      ]
+    },
+    "C260": {
+      "official_name": "House Committee on Environmental Regulation (C260)",
+      "chamber": "House",
+      "type": "standing",
+      "parent_committee": null,
+      "chair": "Brooks Landgraf",
+      "member_count": 9,
+      "members": [
+        {
+          "full_name": "Brooks Landgraf",
+          "district": 81,
+          "party": "Republican",
+          "role": "Chair"
+        },
+        {
+          "full_name": "Claudia Ordaz",
+          "district": 79,
+          "party": "Democratic",
+          "role": "Vice Chair"
+        },
+        {
+          "full_name": "Rafael Anchía",
+          "district": 103,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Keith Bell",
+          "district": 4,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Ben Bumgarner",
+          "district": 63,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Penny Morales Shaw",
+          "district": 148,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Tom Oliverson",
+          "district": 130,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Ron Reynolds",
+          "district": 27,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Steve Toth",
+          "district": 15,
+          "party": "Republican",
+          "role": "Member"
+        }
+      ]
+    },
+    "C470": {
+      "official_name": "House Committee on Transportation (C470)",
+      "chamber": "House",
+      "type": "standing",
+      "parent_committee": null,
+      "chair": "Tom Craddick",
+      "member_count": 13,
+      "members": [
+        {
+          "full_name": "Tom Craddick",
+          "district": 82,
+          "party": "Republican",
+          "role": "Chair"
+        },
+        {
+          "full_name": "Mary Ann Perez",
+          "district": 144,
+          "party": "Democratic",
+          "role": "Vice Chair"
+        },
+        {
+          "full_name": "Terry Canales",
+          "district": 40,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Pat Curry",
+          "district": 56,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Erin Gámez",
+          "district": 38,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Caroline Harris Davila",
+          "district": 52,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Cole Hefner",
+          "district": 5,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Marc LaHood",
+          "district": 121,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Mitch Little",
+          "district": 65,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Christina Morales",
+          "district": 145,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Eddie Morales",
+          "district": 74,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Jared Patterson",
+          "district": 106,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Dennis Paul",
+          "district": 129,
+          "party": "Republican",
+          "role": "Member"
+        }
+      ]
+    },
+    "C479": {
+      "official_name": "House Committee on S/C on Transportation Funding (C479)",
+      "chamber": "House",
+      "type": "subcommittee",
+      "parent_committee": "Transportation",
+      "chair": "Terry Canales",
+      "member_count": 5,
+      "members": [
+        {
+          "full_name": "Terry Canales",
+          "district": 40,
+          "party": "Democratic",
+          "role": "Chair"
+        },
+        {
+          "full_name": "Dennis Paul",
+          "district": 129,
+          "party": "Republican",
+          "role": "Vice Chair"
+        },
+        {
+          "full_name": "Cole Hefner",
+          "district": 5,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Jared Patterson",
+          "district": 106,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Mary Ann Perez",
+          "district": 144,
+          "party": "Democratic",
+          "role": "Member"
+        }
+      ]
+    },
+    "C640": {
+      "official_name": "Senate Committee on Transportation (C640)",
+      "chamber": "Senate",
+      "type": "standing",
+      "parent_committee": null,
+      "chair": "Tan Parker",
+      "member_count": 9,
+      "members": [
+        {
+          "full_name": "Tan Parker",
+          "district": 12,
+          "party": "Republican",
+          "role": "Chair"
+        },
+        {
+          "full_name": "Royce West",
+          "district": 23,
+          "party": "Democratic",
+          "role": "Vice Chair"
+        },
+        {
+          "full_name": "Paul Bettencourt",
+          "district": 7,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Brent Hagenbuch",
+          "district": 30,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Chuy Hinojosa",
+          "district": 20,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Nathan Johnson",
+          "district": 16,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Phil King",
+          "district": 10,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Borris Miles",
+          "district": 13,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Charles Perry",
+          "district": 28,
+          "party": "Republican",
+          "role": "Member"
+        }
+      ]
+    },
+    "C540": {
+      "official_name": "Senate Committee on Finance (C540)",
+      "chamber": "Senate",
+      "type": "standing",
+      "parent_committee": null,
+      "chair": "Joan Huffman",
+      "member_count": 14,
+      "members": [
+        {
+          "full_name": "Joan Huffman",
+          "district": 17,
+          "party": "Republican",
+          "role": "Chair"
+        },
+        {
+          "full_name": "Chuy Hinojosa",
+          "district": 20,
+          "party": "Democratic",
+          "role": "Vice Chair"
+        },
+        {
+          "full_name": "Carol Alvarado",
+          "district": 6,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Paul Bettencourt",
+          "district": 7,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Donna Campbell",
+          "district": 25,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Pete Flores",
+          "district": 24,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Bob Hall",
+          "district": 2,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Phil King",
+          "district": 10,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Lois Kolkhorst",
+          "district": 18,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Angela Paxton",
+          "district": 8,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Charles Perry",
+          "district": 28,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Charles Schwertner",
+          "district": 5,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Royce West",
+          "district": 23,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Judith Zaffirini",
+          "district": 21,
+          "party": "Democratic",
+          "role": "Member"
+        }
+      ]
+    },
+    "C580": {
+      "official_name": "Senate Committee on Natural Resources (C580)",
+      "chamber": "Senate",
+      "type": "standing",
+      "parent_committee": null,
+      "chair": "Kevin Sparks",
+      "member_count": 7,
+      "members": [
+        {
+          "full_name": "Kevin Sparks",
+          "district": 31,
+          "party": "Republican",
+          "role": "Chair"
+        },
+        {
+          "full_name": "Judith Zaffirini",
+          "district": 21,
+          "party": "Democratic",
+          "role": "Vice Chair"
+        },
+        {
+          "full_name": "Carol Alvarado",
+          "district": 6,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "César Blanco",
+          "district": 29,
+          "party": "Democratic",
+          "role": "Member"
+        },
+        {
+          "full_name": "Pete Flores",
+          "district": 24,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Bryan Hughes",
+          "district": 1,
+          "party": "Republican",
+          "role": "Member"
+        },
+        {
+          "full_name": "Tan Parker",
+          "district": 12,
+          "party": "Republican",
+          "role": "Member"
+        }
+      ]
+    }
+  },
+  "members": [
+    {
+      "full_name": "Keith Bell",
+      "chamber": "House",
+      "district": 4,
+      "party": "Republican",
+      "openstates_id": "ocd-person/fe47f6d5-2db3-495b-8da6-5cd12e0dc677",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C260",
+          "official_name": "House Committee on Environmental Regulation (C260)",
+          "short_name": "Environmental Regulation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 5
+    },
+    {
+      "full_name": "Cole Hefner",
+      "chamber": "House",
+      "district": 5,
+      "party": "Republican",
+      "openstates_id": "ocd-person/43bbf34a-6bc4-41f9-9bdc-3e944c5b8495",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C470",
+          "official_name": "House Committee on Transportation (C470)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        },
+        {
+          "code": "C479",
+          "official_name": "House Committee on S/C on Transportation Funding (C479)",
+          "short_name": "S/C on Transportation Funding",
+          "type": "subcommittee",
+          "parent_committee": "Transportation",
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 6
+    },
+    {
+      "full_name": "Brian Harrison",
+      "chamber": "House",
+      "district": 10,
+      "party": "Republican",
+      "openstates_id": "ocd-person/b1bf46ac-e99e-49f6-8f40-cf07aca12187",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Angelia Orr",
+      "chamber": "House",
+      "district": 13,
+      "party": "Republican",
+      "openstates_id": "ocd-person/aa0d12c3-c318-4c97-a0d4-c63795ec50d9",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Steve Toth",
+      "chamber": "House",
+      "district": 15,
+      "party": "Republican",
+      "openstates_id": "ocd-person/6c80914d-b07b-4d27-95e2-0e5aa2b0c7d9",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C260",
+          "official_name": "House Committee on Environmental Regulation (C260)",
+          "short_name": "Environmental Regulation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 2
+    },
+    {
+      "full_name": "Christian Manuel",
+      "chamber": "House",
+      "district": 22,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/26090510-8782-4d64-b981-3d1cde573090",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 6
+    },
+    {
+      "full_name": "Greg Bonnen",
+      "chamber": "House",
+      "district": 24,
+      "party": "Republican",
+      "openstates_id": "ocd-person/d0fbfb15-2f0c-4167-b8b4-d6135bbb6616",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Chair"
+        }
+      ],
+      "target_roles": [
+        "Chair"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Ron Reynolds",
+      "chamber": "House",
+      "district": 27,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/72bad853-b403-49c2-9a99-32c5fb3222c7",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C260",
+          "official_name": "House Committee on Environmental Regulation (C260)",
+          "short_name": "Environmental Regulation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Jeff Barry",
+      "chamber": "House",
+      "district": 29,
+      "party": "Republican",
+      "openstates_id": "ocd-person/988efb07-ace2-4419-ac40-ccec69ebe875",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 5
+    },
+    {
+      "full_name": "Denise Villalobos",
+      "chamber": "House",
+      "district": 34,
+      "party": "Republican",
+      "openstates_id": "ocd-person/42c40e86-b355-4724-8582-995125377240",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 6
+    },
+    {
+      "full_name": "Janie Lopez",
+      "chamber": "House",
+      "district": 37,
+      "party": "Republican",
+      "openstates_id": "ocd-person/a732704e-9b03-449c-b24f-f4c567b5acdd",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 5
+    },
+    {
+      "full_name": "Erin Gámez",
+      "chamber": "House",
+      "district": 38,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/2cadcb59-210a-4a71-af9f-7dba9ab06112",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C470",
+          "official_name": "House Committee on Transportation (C470)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 4
+    },
+    {
+      "full_name": "Mando Martinez",
+      "chamber": "House",
+      "district": 39,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/e2d786e9-5e46-4807-be42-546203016996",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 6
+    },
+    {
+      "full_name": "Terry Canales",
+      "chamber": "House",
+      "district": 40,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/3e4ae7d4-dbb2-4991-8b44-8ada6023d7da",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C470",
+          "official_name": "House Committee on Transportation (C470)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        },
+        {
+          "code": "C479",
+          "official_name": "House Committee on S/C on Transportation Funding (C479)",
+          "short_name": "S/C on Transportation Funding",
+          "type": "subcommittee",
+          "parent_committee": "Transportation",
+          "role": "Chair"
+        }
+      ],
+      "target_roles": [
+        "Chair",
+        "Member"
+      ],
+      "all_committee_count": 5
+    },
+    {
+      "full_name": "J.M. Lozano",
+      "chamber": "House",
+      "district": 43,
+      "party": "Republican",
+      "openstates_id": "ocd-person/a43f2db5-4b24-4dfa-af7f-a2c7cbc5ea21",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Vikki Goodwin",
+      "chamber": "House",
+      "district": 47,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/25157308-7474-4600-8b83-173d79e16a21",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Donna Howard",
+      "chamber": "House",
+      "district": 48,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/349071fd-3c36-43c6-aaca-6d7f9d04322d",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Caroline Harris Davila",
+      "chamber": "House",
+      "district": 52,
+      "party": "Republican",
+      "openstates_id": "ocd-person/72920206-cbe7-4429-b42b-c6fc746a1d56",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C470",
+          "official_name": "House Committee on Transportation (C470)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Pat Curry",
+      "chamber": "House",
+      "district": 56,
+      "party": "Republican",
+      "openstates_id": "ocd-person/0e79cc57-2894-432e-9aca-505a41d4de2c",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C470",
+          "official_name": "House Committee on Transportation (C470)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Shelby Slawson",
+      "chamber": "House",
+      "district": 59,
+      "party": "Republican",
+      "openstates_id": "ocd-person/ddebb940-33f9-4b5c-a8fa-e22c63a594e9",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 5
+    },
+    {
+      "full_name": "Ben Bumgarner",
+      "chamber": "House",
+      "district": 63,
+      "party": "Republican",
+      "openstates_id": "ocd-person/ba43365e-63dc-4bdc-aadc-e3939aa7465b",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C260",
+          "official_name": "House Committee on Environmental Regulation (C260)",
+          "short_name": "Environmental Regulation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 2
+    },
+    {
+      "full_name": "Mitch Little",
+      "chamber": "House",
+      "district": 65,
+      "party": "Republican",
+      "openstates_id": "ocd-person/96dfe856-d5b0-4f7a-86f6-06c2175a4d4a",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C470",
+          "official_name": "House Committee on Transportation (C470)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Eddie Morales",
+      "chamber": "House",
+      "district": 74,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/c84056d0-47e0-4a0c-94e1-9f90c2d90a15",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C470",
+          "official_name": "House Committee on Transportation (C470)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Mary González",
+      "chamber": "House",
+      "district": 75,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/93379bbe-5fb3-400f-853a-d0b3553e7772",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Vice Chair"
+        }
+      ],
+      "target_roles": [
+        "Vice Chair"
+      ],
+      "all_committee_count": 4
+    },
+    {
+      "full_name": "Claudia Ordaz",
+      "chamber": "House",
+      "district": 79,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/6feda596-fd20-429b-ae4e-bedab7e5a1c5",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C260",
+          "official_name": "House Committee on Environmental Regulation (C260)",
+          "short_name": "Environmental Regulation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Vice Chair"
+        }
+      ],
+      "target_roles": [
+        "Vice Chair"
+      ],
+      "all_committee_count": 2
+    },
+    {
+      "full_name": "Brooks Landgraf",
+      "chamber": "House",
+      "district": 81,
+      "party": "Republican",
+      "openstates_id": "ocd-person/83030f8b-5f1f-4475-b564-a07ae42f6d98",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C260",
+          "official_name": "House Committee on Environmental Regulation (C260)",
+          "short_name": "Environmental Regulation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Chair"
+        }
+      ],
+      "target_roles": [
+        "Chair"
+      ],
+      "all_committee_count": 4
+    },
+    {
+      "full_name": "Tom Craddick",
+      "chamber": "House",
+      "district": 82,
+      "party": "Republican",
+      "openstates_id": "ocd-person/d4d5c127-1ef6-445d-a89b-d9f02c812365",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C470",
+          "official_name": "House Committee on Transportation (C470)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Chair"
+        }
+      ],
+      "target_roles": [
+        "Chair"
+      ],
+      "all_committee_count": 2
+    },
+    {
+      "full_name": "Carl Tepper",
+      "chamber": "House",
+      "district": 84,
+      "party": "Republican",
+      "openstates_id": "ocd-person/8f7f161e-6ef4-4c12-8eea-de88a313b36c",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 9
+    },
+    {
+      "full_name": "Stan Kitzman",
+      "chamber": "House",
+      "district": 85,
+      "party": "Republican",
+      "openstates_id": "ocd-person/2662f888-95e0-4de3-be5b-3d023623c447",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Caroline Fairly",
+      "chamber": "House",
+      "district": 87,
+      "party": "Republican",
+      "openstates_id": "ocd-person/5c40c2b0-07c1-4c73-b15b-14d0ef6df40e",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 6
+    },
+    {
+      "full_name": "Nicole Collier",
+      "chamber": "House",
+      "district": 95,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/ea169f77-0bd8-4ca0-ac59-f894c9a09e71",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Venton Jones",
+      "chamber": "House",
+      "district": 100,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/6b2d7f89-d7e0-44d1-b861-3167915f6925",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Rafael Anchía",
+      "chamber": "House",
+      "district": 103,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/f72eb41b-2ff9-434f-96cf-75b9724289ab",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C260",
+          "official_name": "House Committee on Environmental Regulation (C260)",
+          "short_name": "Environmental Regulation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Jared Patterson",
+      "chamber": "House",
+      "district": 106,
+      "party": "Republican",
+      "openstates_id": "ocd-person/e926ca11-64dd-4e15-97bd-1f7b0915de36",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C470",
+          "official_name": "House Committee on Transportation (C470)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        },
+        {
+          "code": "C479",
+          "official_name": "House Committee on S/C on Transportation Funding (C479)",
+          "short_name": "S/C on Transportation Funding",
+          "type": "subcommittee",
+          "parent_committee": "Transportation",
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 4
+    },
+    {
+      "full_name": "Toni Rose",
+      "chamber": "House",
+      "district": 110,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/0acfbb85-b501-45ce-9a9b-90537090a455",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 5
+    },
+    {
+      "full_name": "Cas Garcia Hernandez",
+      "chamber": "House",
+      "district": 115,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/f331962f-370b-4b74-876e-aa6a8e2e58e2",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 4
+    },
+    {
+      "full_name": "John Lujan",
+      "chamber": "House",
+      "district": 118,
+      "party": "Republican",
+      "openstates_id": "ocd-person/fbd66d9f-2a93-4cbf-b75d-b51cb01e955e",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 6
+    },
+    {
+      "full_name": "Barbara Gervin-Hawkins",
+      "chamber": "House",
+      "district": 120,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/9c37e80d-af10-4433-a78a-408b2b798fb6",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 5
+    },
+    {
+      "full_name": "Marc LaHood",
+      "chamber": "House",
+      "district": 121,
+      "party": "Republican",
+      "openstates_id": "ocd-person/d34eead2-bd19-49ce-8131-6d314d58e6a1",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C470",
+          "official_name": "House Committee on Transportation (C470)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Dennis Paul",
+      "chamber": "House",
+      "district": 129,
+      "party": "Republican",
+      "openstates_id": "ocd-person/e05f502a-0d27-4c51-8cad-d3b5eca585b1",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C470",
+          "official_name": "House Committee on Transportation (C470)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        },
+        {
+          "code": "C479",
+          "official_name": "House Committee on S/C on Transportation Funding (C479)",
+          "short_name": "S/C on Transportation Funding",
+          "type": "subcommittee",
+          "parent_committee": "Transportation",
+          "role": "Vice Chair"
+        }
+      ],
+      "target_roles": [
+        "Member",
+        "Vice Chair"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Tom Oliverson",
+      "chamber": "House",
+      "district": 130,
+      "party": "Republican",
+      "openstates_id": "ocd-person/79ffab1c-4d79-4cfa-89b4-5f7ee95ca1bf",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        },
+        {
+          "code": "C260",
+          "official_name": "House Committee on Environmental Regulation (C260)",
+          "short_name": "Environmental Regulation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 5
+    },
+    {
+      "full_name": "Mano DeAyala",
+      "chamber": "House",
+      "district": 133,
+      "party": "Republican",
+      "openstates_id": "ocd-person/a61b0fd1-9fdf-4b4c-abe6-b790cc856023",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Gene Wu",
+      "chamber": "House",
+      "district": 137,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/5556a81a-eca2-451d-bb29-74cfb00d1959",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 6
+    },
+    {
+      "full_name": "Armando Walle",
+      "chamber": "House",
+      "district": 140,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/3caafbc8-6561-4bf8-8247-aaf398573ba8",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 4
+    },
+    {
+      "full_name": "Mary Ann Perez",
+      "chamber": "House",
+      "district": 144,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/26244d6a-f0d5-4dbe-b9ed-a38df74a7bac",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C470",
+          "official_name": "House Committee on Transportation (C470)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Vice Chair"
+        },
+        {
+          "code": "C479",
+          "official_name": "House Committee on S/C on Transportation Funding (C479)",
+          "short_name": "S/C on Transportation Funding",
+          "type": "subcommittee",
+          "parent_committee": "Transportation",
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member",
+        "Vice Chair"
+      ],
+      "all_committee_count": 4
+    },
+    {
+      "full_name": "Christina Morales",
+      "chamber": "House",
+      "district": 145,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/791e4399-56bb-4d4c-8561-71f0979fb999",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C470",
+          "official_name": "House Committee on Transportation (C470)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 2
+    },
+    {
+      "full_name": "Lauren Simmons",
+      "chamber": "House",
+      "district": 146,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/9dc31ea5-fd89-4909-a9bf-d732ea02282a",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C030",
+          "official_name": "House Committee on Appropriations (C030)",
+          "short_name": "Appropriations",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 4
+    },
+    {
+      "full_name": "Penny Morales Shaw",
+      "chamber": "House",
+      "district": 148,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/51a281ff-2983-4b4b-baf4-63ee17812835",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C260",
+          "official_name": "House Committee on Environmental Regulation (C260)",
+          "short_name": "Environmental Regulation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 2
+    },
+    {
+      "full_name": "Bryan Hughes",
+      "chamber": "Senate",
+      "district": 1,
+      "party": "Republican",
+      "openstates_id": "ocd-person/8326538c-c907-43b2-a6db-76434036afd7",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C580",
+          "official_name": "Senate Committee on Natural Resources (C580)",
+          "short_name": "Natural Resources",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 11
+    },
+    {
+      "full_name": "Bob Hall",
+      "chamber": "Senate",
+      "district": 2,
+      "party": "Republican",
+      "openstates_id": "ocd-person/013d69b7-a958-490c-a4a2-7224a30efa08",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 8
+    },
+    {
+      "full_name": "Charles Schwertner",
+      "chamber": "Senate",
+      "district": 5,
+      "party": "Republican",
+      "openstates_id": "ocd-person/d7d0bd69-2615-4d0c-84df-4cdb75809343",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 6
+    },
+    {
+      "full_name": "Carol Alvarado",
+      "chamber": "Senate",
+      "district": 6,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/e78373de-6d96-44db-b552-6da34ed992fc",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        },
+        {
+          "code": "C580",
+          "official_name": "Senate Committee on Natural Resources (C580)",
+          "short_name": "Natural Resources",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 7
+    },
+    {
+      "full_name": "Paul Bettencourt",
+      "chamber": "Senate",
+      "district": 7,
+      "party": "Republican",
+      "openstates_id": "ocd-person/a9f861bf-1a13-4d3b-816a-69589e9b25e7",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C640",
+          "official_name": "Senate Committee on Transportation (C640)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        },
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 9
+    },
+    {
+      "full_name": "Angela Paxton",
+      "chamber": "Senate",
+      "district": 8,
+      "party": "Republican",
+      "openstates_id": "ocd-person/895887ba-73cd-4321-827d-bb06d4eedfdf",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 10
+    },
+    {
+      "full_name": "Phil King",
+      "chamber": "Senate",
+      "district": 10,
+      "party": "Republican",
+      "openstates_id": "ocd-person/98bef50a-73c7-4139-9b8e-628d0e89d659",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C640",
+          "official_name": "Senate Committee on Transportation (C640)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        },
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 11
+    },
+    {
+      "full_name": "Tan Parker",
+      "chamber": "Senate",
+      "district": 12,
+      "party": "Republican",
+      "openstates_id": "ocd-person/fa4817bf-6dc6-4deb-9965-cf3f208ec976",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C640",
+          "official_name": "Senate Committee on Transportation (C640)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Chair"
+        },
+        {
+          "code": "C580",
+          "official_name": "Senate Committee on Natural Resources (C580)",
+          "short_name": "Natural Resources",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Chair",
+        "Member"
+      ],
+      "all_committee_count": 10
+    },
+    {
+      "full_name": "Borris Miles",
+      "chamber": "Senate",
+      "district": 13,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/3475b324-1c9b-4513-90e6-063aba5ac04e",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C640",
+          "official_name": "Senate Committee on Transportation (C640)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 6
+    },
+    {
+      "full_name": "Nathan Johnson",
+      "chamber": "Senate",
+      "district": 16,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/dee454b1-6da0-4b1b-a232-033e7de8551f",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C640",
+          "official_name": "Senate Committee on Transportation (C640)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 4
+    },
+    {
+      "full_name": "Joan Huffman",
+      "chamber": "Senate",
+      "district": 17,
+      "party": "Republican",
+      "openstates_id": "ocd-person/1997b231-45f7-4f29-a435-9f52e60ebea4",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Chair"
+        }
+      ],
+      "target_roles": [
+        "Chair"
+      ],
+      "all_committee_count": 3
+    },
+    {
+      "full_name": "Lois Kolkhorst",
+      "chamber": "Senate",
+      "district": 18,
+      "party": "Republican",
+      "openstates_id": "ocd-person/28eb71be-bce7-4b32-908d-289ecc265c3c",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 9
+    },
+    {
+      "full_name": "Chuy Hinojosa",
+      "chamber": "Senate",
+      "district": 20,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/72766791-084c-4a20-a12c-6e809b51e95c",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C640",
+          "official_name": "Senate Committee on Transportation (C640)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        },
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Vice Chair"
+        }
+      ],
+      "target_roles": [
+        "Member",
+        "Vice Chair"
+      ],
+      "all_committee_count": 8
+    },
+    {
+      "full_name": "Judith Zaffirini",
+      "chamber": "Senate",
+      "district": 21,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/c7aad3b7-ca16-4989-bf68-87ed72498a6b",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        },
+        {
+          "code": "C580",
+          "official_name": "Senate Committee on Natural Resources (C580)",
+          "short_name": "Natural Resources",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Vice Chair"
+        }
+      ],
+      "target_roles": [
+        "Member",
+        "Vice Chair"
+      ],
+      "all_committee_count": 5
+    },
+    {
+      "full_name": "Royce West",
+      "chamber": "Senate",
+      "district": 23,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/d6f40682-7b90-4735-980c-7c95ef402a78",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C640",
+          "official_name": "Senate Committee on Transportation (C640)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Vice Chair"
+        },
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member",
+        "Vice Chair"
+      ],
+      "all_committee_count": 7
+    },
+    {
+      "full_name": "Pete Flores",
+      "chamber": "Senate",
+      "district": 24,
+      "party": "Republican",
+      "openstates_id": "ocd-person/682e8ef8-8fc1-4490-a04d-63a7c6d92185",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        },
+        {
+          "code": "C580",
+          "official_name": "Senate Committee on Natural Resources (C580)",
+          "short_name": "Natural Resources",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 7
+    },
+    {
+      "full_name": "Donna Campbell",
+      "chamber": "Senate",
+      "district": 25,
+      "party": "Republican",
+      "openstates_id": "ocd-person/9f80cd7f-1067-4322-8777-62bc129cd6f2",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 6
+    },
+    {
+      "full_name": "Charles Perry",
+      "chamber": "Senate",
+      "district": 28,
+      "party": "Republican",
+      "openstates_id": "ocd-person/6522ba2d-f263-455a-9470-cec0aa03033b",
+      "target_committee_count": 2,
+      "target_committees": [
+        {
+          "code": "C640",
+          "official_name": "Senate Committee on Transportation (C640)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        },
+        {
+          "code": "C540",
+          "official_name": "Senate Committee on Finance (C540)",
+          "short_name": "Finance",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 9
+    },
+    {
+      "full_name": "César Blanco",
+      "chamber": "Senate",
+      "district": 29,
+      "party": "Democratic",
+      "openstates_id": "ocd-person/3e0f0e51-20c0-4da4-82b5-ff81606148d0",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C580",
+          "official_name": "Senate Committee on Natural Resources (C580)",
+          "short_name": "Natural Resources",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 8
+    },
+    {
+      "full_name": "Brent Hagenbuch",
+      "chamber": "Senate",
+      "district": 30,
+      "party": "Republican",
+      "openstates_id": "ocd-person/c15c9bf3-f28a-4c01-9a10-383bc7a05cb9",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C640",
+          "official_name": "Senate Committee on Transportation (C640)",
+          "short_name": "Transportation",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Member"
+        }
+      ],
+      "target_roles": [
+        "Member"
+      ],
+      "all_committee_count": 9
+    },
+    {
+      "full_name": "Kevin Sparks",
+      "chamber": "Senate",
+      "district": 31,
+      "party": "Republican",
+      "openstates_id": "ocd-person/aa6deb86-b21b-4ed2-ad67-bd6217238afc",
+      "target_committee_count": 1,
+      "target_committees": [
+        {
+          "code": "C580",
+          "official_name": "Senate Committee on Natural Resources (C580)",
+          "short_name": "Natural Resources",
+          "type": "standing",
+          "parent_committee": null,
+          "role": "Chair"
+        }
+      ],
+      "target_roles": [
+        "Chair"
+      ],
+      "all_committee_count": 9
+    }
+  ]
+}

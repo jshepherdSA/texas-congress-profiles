@@ -1,0 +1,8 @@
+.env
+.DS_Store
+
+# local safety copies made before each structural edit to index.html
+index.html.bak-*
+
+# throwaway render preview, not part of the site
+_census_preview/

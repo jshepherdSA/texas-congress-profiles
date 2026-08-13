@@ -1,0 +1,90 @@
+{
+ "chamber": "Senate",
+ "district": 7,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Houston",
+   "county": "Harris",
+   "measured_population": 144100,
+   "share_pct": 7.8,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "The Woodlands",
+   "county": "Harris",
+   "measured_population": 26600,
+   "share_pct": 21.5,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Tomball",
+   "county": "Harris",
+   "measured_population": 13655,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Jersey Village",
+   "county": "Harris",
+   "measured_population": 7817,
+   "share_pct": 99.9,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Hunters Creek Village",
+   "county": "Harris",
+   "measured_population": 4300,
+   "share_pct": 96.5,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Bunker Hill Village",
+   "county": "Harris",
+   "measured_population": 3829,
+   "share_pct": 99.7,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Piney Point Village",
+   "county": "Harris",
+   "measured_population": 2900,
+   "share_pct": 92.4,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Pinehurst",
+   "county": "Montgomery",
+   "measured_population": 2400,
+   "share_pct": 28.4,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "cdp"
+  }
+ ],
+ "places_considered": 10,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

@@ -1,0 +1,90 @@
+{
+ "chamber": "House",
+ "district": 47,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Austin",
+   "county": "Travis",
+   "measured_population": 129300,
+   "share_pct": 22.9,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Steiner Ranch",
+   "county": "Travis",
+   "measured_population": 18619,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Bee Cave",
+   "county": "Travis",
+   "measured_population": 5900,
+   "share_pct": 93.8,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Shady Hollow",
+   "county": "Travis",
+   "measured_population": 4200,
+   "share_pct": 91.8,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Hudson Bend",
+   "county": "Travis",
+   "measured_population": 4127,
+   "share_pct": 99.6,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Barton Creek",
+   "county": "Travis",
+   "measured_population": 3440,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Lakeway",
+   "county": "Travis",
+   "measured_population": 2700,
+   "share_pct": 19.2,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Lost Creek",
+   "county": "Travis",
+   "measured_population": 954,
+   "share_pct": 99.1,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "cdp"
+  }
+ ],
+ "places_considered": 8,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

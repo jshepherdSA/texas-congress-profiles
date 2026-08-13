@@ -1,0 +1,90 @@
+{
+ "chamber": "House",
+ "district": 20,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Georgetown",
+   "county": "Williamson",
+   "measured_population": 54000,
+   "share_pct": 76.2,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Cedar Park",
+   "county": "Williamson",
+   "measured_population": 48600,
+   "share_pct": 51.4,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Leander",
+   "county": "Williamson",
+   "measured_population": 44900,
+   "share_pct": 44.5,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Sonterra",
+   "county": "Williamson",
+   "measured_population": 10563,
+   "share_pct": 99.9,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Jarrell",
+   "county": "Williamson",
+   "measured_population": 3295,
+   "share_pct": 99.5,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Liberty Hill",
+   "county": "Williamson",
+   "measured_population": 2300,
+   "share_pct": 83.2,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Serenada",
+   "county": "Williamson",
+   "measured_population": 1444,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Florence",
+   "county": "Williamson",
+   "measured_population": 1061,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  }
+ ],
+ "places_considered": 8,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

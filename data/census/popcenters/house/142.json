@@ -1,0 +1,50 @@
+{
+ "chamber": "House",
+ "district": 142,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Houston",
+   "county": "Harris",
+   "measured_population": 84000,
+   "share_pct": 5.8,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Atascocita",
+   "county": "Harris",
+   "measured_population": 23400,
+   "share_pct": 32.4,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "cdp"
+  },
+  {
+   "name": "Sheldon",
+   "county": "Harris",
+   "measured_population": 2208,
+   "share_pct": 63.0,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "cdp"
+  },
+  {
+   "name": "Barrett",
+   "county": "Harris",
+   "measured_population": 1600,
+   "share_pct": 66.0,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "cdp"
+  }
+ ],
+ "places_considered": 4,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

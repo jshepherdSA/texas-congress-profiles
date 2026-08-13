@@ -1,0 +1,270 @@
+{
+ "chamber": "House",
+ "district": 121,
+ "acs_vintage": 2024,
+ "acs_dataset": "acs/acs5",
+ "summary_level": "620",
+ "total_population": 206796,
+ "generational": [
+  {
+   "band": "Gen Alpha",
+   "est_population": 46651,
+   "pct": 22.6,
+   "apportioned": true
+  },
+  {
+   "band": "Gen Z",
+   "est_population": 33011,
+   "pct": 16.0,
+   "apportioned": true
+  },
+  {
+   "band": "Millennials",
+   "est_population": 46234,
+   "pct": 22.4,
+   "apportioned": true
+  },
+  {
+   "band": "Gen X",
+   "est_population": 42016,
+   "pct": 20.3,
+   "apportioned": true
+  },
+  {
+   "band": "Boomers",
+   "est_population": 31901,
+   "pct": 15.4,
+   "apportioned": true
+  },
+  {
+   "band": "81+",
+   "est_population": 6983,
+   "pct": 3.4,
+   "apportioned": true
+  }
+ ],
+ "race_ethnicity": [
+  {
+   "group": "Hispanic or Latino (any race)",
+   "population": 80913,
+   "pct": 39.1
+  },
+  {
+   "group": "White alone, not Hispanic",
+   "population": 97673,
+   "pct": 47.2
+  },
+  {
+   "group": "Black or African American alone, not Hispanic",
+   "population": 10613,
+   "pct": 5.1
+  },
+  {
+   "group": "Asian alone, not Hispanic",
+   "population": 7976,
+   "pct": 3.9
+  },
+  {
+   "group": "American Indian and Alaska Native alone, not Hispanic",
+   "population": 135,
+   "pct": 0.1
+  },
+  {
+   "group": "Native Hawaiian and Other Pacific Islander alone, not Hispanic",
+   "population": 159,
+   "pct": 0.1
+  },
+  {
+   "group": "Some other race alone, not Hispanic",
+   "population": 1897,
+   "pct": 0.9
+  },
+  {
+   "group": "Two or more races, not Hispanic",
+   "population": 7430,
+   "pct": 3.6
+  }
+ ],
+ "income": {
+  "median_household": 98047,
+  "per_capita": 54860,
+  "poverty_rate_pct": 6.8
+ },
+ "income_distribution": [
+  {
+   "bracket": "Under $25,000",
+   "households": 6775,
+   "pct": 8.3
+  },
+  {
+   "bracket": "$25,000 to $49,999",
+   "households": 12644,
+   "pct": 15.5
+  },
+  {
+   "bracket": "$50,000 to $74,999",
+   "households": 11685,
+   "pct": 14.3
+  },
+  {
+   "bracket": "$75,000 to $99,999",
+   "households": 10549,
+   "pct": 12.9
+  },
+  {
+   "bracket": "$100,000 to $149,999",
+   "households": 14012,
+   "pct": 17.1
+  },
+  {
+   "bracket": "$150,000 to $199,999",
+   "households": 9949,
+   "pct": 12.2
+  },
+  {
+   "bracket": "$200,000 or more",
+   "households": 16098,
+   "pct": 19.7
+  }
+ ],
+ "education": [
+  {
+   "level": "4-year degree or higher",
+   "population": 73665,
+   "pct": 52.0
+  },
+  {
+   "level": "Associate's degree",
+   "population": 11741,
+   "pct": 8.3
+  },
+  {
+   "level": "Some college, no degree",
+   "population": 28915,
+   "pct": 20.4
+  },
+  {
+   "level": "High school diploma or GED",
+   "population": 21174,
+   "pct": 14.9
+  },
+  {
+   "level": "No high school diploma",
+   "population": 6213,
+   "pct": 4.4
+  }
+ ],
+ "raw_variables": {
+  "B01003_001E": 206796,
+  "B01001_001E": 206796,
+  "B01001_003E": 6013,
+  "B01001_004E": 7227,
+  "B01001_005E": 7937,
+  "B01001_006E": 3779,
+  "B01001_007E": 2409,
+  "B01001_008E": 821,
+  "B01001_009E": 938,
+  "B01001_010E": 3913,
+  "B01001_011E": 7524,
+  "B01001_012E": 6581,
+  "B01001_013E": 7897,
+  "B01001_014E": 7465,
+  "B01001_015E": 6976,
+  "B01001_016E": 6628,
+  "B01001_017E": 6443,
+  "B01001_018E": 2075,
+  "B01001_019E": 3217,
+  "B01001_020E": 1781,
+  "B01001_021E": 2554,
+  "B01001_022E": 3893,
+  "B01001_023E": 2884,
+  "B01001_024E": 1386,
+  "B01001_025E": 1686,
+  "B01001_027E": 5117,
+  "B01001_028E": 7696,
+  "B01001_029E": 7006,
+  "B01001_030E": 4703,
+  "B01001_031E": 2116,
+  "B01001_032E": 1029,
+  "B01001_033E": 1056,
+  "B01001_034E": 3328,
+  "B01001_035E": 7050,
+  "B01001_036E": 6940,
+  "B01001_037E": 7196,
+  "B01001_038E": 7389,
+  "B01001_039E": 6856,
+  "B01001_040E": 6983,
+  "B01001_041E": 6212,
+  "B01001_042E": 2609,
+  "B01001_043E": 3660,
+  "B01001_044E": 1714,
+  "B01001_045E": 3477,
+  "B01001_046E": 4766,
+  "B01001_047E": 3291,
+  "B01001_048E": 1936,
+  "B01001_049E": 2639,
+  "B03002_001E": 206796,
+  "B03002_003E": 97673,
+  "B03002_004E": 10613,
+  "B03002_005E": 135,
+  "B03002_006E": 7976,
+  "B03002_007E": 159,
+  "B03002_008E": 1897,
+  "B03002_009E": 7430,
+  "B03002_012E": 80913,
+  "B19013_001E": 98047,
+  "B19301_001E": 54860,
+  "B17001_001E": 205373,
+  "B17001_002E": 13976,
+  "B19001_001E": 81712,
+  "B19001_002E": 2580,
+  "B19001_003E": 1163,
+  "B19001_004E": 1197,
+  "B19001_005E": 1835,
+  "B19001_006E": 2079,
+  "B19001_007E": 2916,
+  "B19001_008E": 3002,
+  "B19001_009E": 2290,
+  "B19001_010E": 2357,
+  "B19001_011E": 5017,
+  "B19001_012E": 6668,
+  "B19001_013E": 10549,
+  "B19001_014E": 7700,
+  "B19001_015E": 6312,
+  "B19001_016E": 9949,
+  "B19001_017E": 16098,
+  "B15003_001E": 141708,
+  "B15003_002E": 1225,
+  "B15003_003E": 41,
+  "B15003_004E": 0,
+  "B15003_005E": 0,
+  "B15003_006E": 25,
+  "B15003_007E": 55,
+  "B15003_008E": 57,
+  "B15003_009E": 92,
+  "B15003_010E": 420,
+  "B15003_011E": 104,
+  "B15003_012E": 728,
+  "B15003_013E": 502,
+  "B15003_014E": 354,
+  "B15003_015E": 1133,
+  "B15003_016E": 1477,
+  "B15003_017E": 16960,
+  "B15003_018E": 4214,
+  "B15003_019E": 9184,
+  "B15003_020E": 19731,
+  "B15003_021E": 11741,
+  "B15003_022E": 44143,
+  "B15003_023E": 20056,
+  "B15003_024E": 6347,
+  "B15003_025E": 3119,
+  "B05002_001E": 206796,
+  "B05002_002E": 183099,
+  "B05002_013E": 23697
+ },
+ "nativity": {
+  "foreign_born": 23697,
+  "foreign_born_pct": 11.5,
+  "native": 183099
+ }
+}

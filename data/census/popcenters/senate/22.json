@@ -1,0 +1,90 @@
+{
+ "chamber": "Senate",
+ "district": 22,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "Arlington",
+   "county": "Tarrant",
+   "measured_population": 209000,
+   "share_pct": 46.5,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Waco",
+   "county": "McLennan",
+   "measured_population": 143570,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Mansfield",
+   "county": "Tarrant",
+   "measured_population": 70400,
+   "share_pct": 79.8,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Euless",
+   "county": "Tarrant",
+   "measured_population": 55300,
+   "share_pct": 92.1,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Midlothian",
+   "county": "Ellis",
+   "measured_population": 39356,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Waxahachie",
+   "county": "Ellis",
+   "measured_population": 23600,
+   "share_pct": 53.2,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Stephenville",
+   "county": "Erath",
+   "measured_population": 21682,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Hewitt",
+   "county": "McLennan",
+   "measured_population": 16432,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  }
+ ],
+ "places_considered": 95,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}

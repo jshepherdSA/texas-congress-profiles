@@ -1,0 +1,90 @@
+{
+ "chamber": "House",
+ "district": 67,
+ "method": "block-group measured (estimate)",
+ "share_floor": 0.1,
+ "centers": [
+  {
+   "name": "McKinney",
+   "county": "Collin",
+   "measured_population": 59400,
+   "share_pct": 36.0,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Largest population center",
+   "kind": "city"
+  },
+  {
+   "name": "Allen",
+   "county": "Collin",
+   "measured_population": 52500,
+   "share_pct": 62.7,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Plano",
+   "county": "Collin",
+   "measured_population": 31800,
+   "share_pct": 7.8,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Major population center",
+   "kind": "city"
+  },
+  {
+   "name": "Melissa",
+   "county": "Collin",
+   "measured_population": 12500,
+   "share_pct": 96.4,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Anna",
+   "county": "Collin",
+   "measured_population": 8300,
+   "share_pct": 54.7,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Princeton",
+   "county": "Collin",
+   "measured_population": 7200,
+   "share_pct": 57.7,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Fairview",
+   "county": "Collin",
+   "measured_population": 4700,
+   "share_pct": 31.6,
+   "partial": true,
+   "basis": "block-group measured",
+   "role": "Secondary community",
+   "kind": "city"
+  },
+  {
+   "name": "Farmersville",
+   "county": "Collin",
+   "measured_population": 4018,
+   "share_pct": 100.0,
+   "partial": false,
+   "basis": "ACS place total (exact)",
+   "role": "Secondary community",
+   "kind": "city"
+  }
+ ],
+ "places_considered": 11,
+ "note": "top 8 by block-group measured population. Candidate when >=10% of the place's area lies in the district OR its area-apportioned population is >=5,000. For a place lying wholly in the district (share>=98%) measured_population is the exact ACS 2024 place total; otherwise it sums ACS 2024 block-group population inside place-intersect-district, weighting a straddling block group by the fraction of its area inside, rounded to the nearest 100 and capped at the place and district totals. share_pct is the place's area share; partial=true means the place extends beyond this district. See each center's basis field."
+}
