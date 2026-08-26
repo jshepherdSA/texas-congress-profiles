@@ -6,3 +6,9 @@ index.html.bak-*
 
 # throwaway render preview, not part of the site
 _census_preview/
+
+# working backups of scraped data, not part of the site
+data/votes/*.bak-*
+
+# throwaway render preview, not part of the site
+_keyvotes_preview/
