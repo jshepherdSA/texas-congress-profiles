@@ -1,14 +1,29 @@
+# ---------------------------------------------------------------------------
+# The repo root is deployed by Vercel, so ANYTHING committed here is publicly
+# fetchable at the site's URL. Only the Texas site and the data it loads at
+# runtime belong in git. Everything internal is listed below.
+# ---------------------------------------------------------------------------
+
 .env
 .DS_Store
 
-# local safety copies made before each structural edit to index.html
-index.html.bak-*
+# --- Texas: internal research material, not part of the public site ---
+texas/RESEARCH_GUIDE.md
+texas/pdf-profiles/
+texas/data/keyvotes/
+texas/data/_osdata/
+texas/data/staff/
+texas/data/votes/*.bak-*
 
-# throwaway render preview, not part of the site
-_census_preview/
+# --- Kentucky: working data, nothing here is deployed ---
+# kentucky/data holds a 120 MB block-level election file that must never be
+# committed. The extract is internal working data and the profiles are drafts.
+kentucky/
 
-# working backups of scraped data, not part of the site
-data/votes/*.bak-*
+# --- The skill: internal methodology, endpoints and known gaps ---
+# GAPS.md in particular lists what is unverified on the live site, which is
+# not something to publish alongside it. Remove this line only deliberately.
+skill/
 
-# throwaway render preview, not part of the site
-_keyvotes_preview/
+# --- Superseded material kept only for recovery ---
+_archive/

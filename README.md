@@ -1,16 +1,28 @@
-# TACA · Legislative Profiles · 89th Texas Legislature
+# Legislative profiles
 
-A single-page, self-contained profile browser for members of the 89th Texas
-Legislature. Everything — markup, styles, data, and behavior — lives in
-`index.html`; there are no build steps, dependencies, or external requests
-apart from the Google Fonts stylesheet.
+Two things live here: the **live Texas site**, and the **reusable skill** that
+built it, now also applied to Kentucky. The repo is split by state so the two
+never get confused again.
 
 ## Structure
 
-| File | Purpose |
-| --- | --- |
-| `index.html` | The entire site |
-| `vercel.json` | Static hosting config (clean URLs, legacy path redirect, cache headers) |
+| Path | What it is | Deployed? |
+| --- | --- | --- |
+| `index.html` | The entire Texas site: markup, styles, data and behavior in one file | **yes** |
+| `vercel.json`, `favicon*`, `apple-touch-icon.png` | Static hosting config and icons | **yes** |
+| `texas/data/` | The Texas source data. `geo/` is the only part the page loads at runtime | partly |
+| `texas/pdf-profiles/`, `texas/RESEARCH_GUIDE.md` | Standalone PDF profiles and the Texas field guide | no |
+| `texas/reference/` | The LegiScan contact roster PDF. Tracked since the start, so it is publicly fetchable | **yes** |
+| `kentucky/data/` | Redistricting Data Hub block-level 2024 results, 120 MB | no |
+| `kentucky/extract/` | All 100 House and 38 Senate districts: demographics, industry, places, boundaries, elections, votes | no |
+| `kentucky/profiles/` | Rendered Kentucky profile drafts | no |
+| `skill/` | `SKILL.md`, the ten scripts, the reference docs, the knowledge index | no |
+| `_archive/` | Superseded index.html snapshots, old render previews, the audit matrix | no |
+
+Only `index.html`, its icons, `vercel.json` and the tracked parts of
+`texas/data/` are committed. Everything else is in `.gitignore`, which explains
+per entry why. **The reason matters: Vercel serves the repo root, so anything
+committed is publicly fetchable at the site's URL.**
 
 ## Local preview
 
@@ -82,12 +94,31 @@ deliberately not captured.
 
 ## Working data
 
-`data/census`, `data/demographics`, `data/geo` and `data/votes` are tracked.
-`data/keyvotes`, `data/_osdata`, `data/staff` and `_pdf_profiles` are
-intentionally **untracked** — they are working data and internal notes, and
-the repo root is publicly served.
+`texas/data/census`, `texas/data/demographics`, `texas/data/geo` and
+`texas/data/votes` are tracked. `texas/data/keyvotes`, `texas/data/_osdata`,
+`texas/data/staff` and `texas/pdf-profiles` are intentionally **untracked** —
+they are working data and internal notes, and the repo root is publicly served.
+
+`kentucky/`, `skill/` and `_archive/` are untracked in full. The skill folder
+includes `GAPS.md`, which lists what is unverified on the live site; that is
+not something to publish alongside the site.
+
+### The one runtime dependency
+
+The page is otherwise self-contained, but district maps are drawn from
+`texas/data/geo/{house,senate}/<district>.json` and
+`texas/data/geo/state-outline.json`, fetched relative to the page. Move that
+folder and the maps go blank. Those paths appear in `index.html` as `loadGeo(...)`
+calls and one `dataRoot` option.
+
+## Kentucky
+
+Built by the same skill with no Kentucky-specific configuration written.
+`kentucky/extract/README.md` records what is there, how it was verified, and
+what is deliberately missing. Nothing about Kentucky is deployed.
 
 ## Editing
 
 Edit `index.html` and push. There is no bundler or template layer, so what is
-in the file is what ships.
+in the file is what ships. Before pushing, `git status` should show nothing
+from `kentucky/`, `skill/` or `_archive/`.

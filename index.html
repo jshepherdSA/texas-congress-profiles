@@ -415,8 +415,8 @@ async function drawMap(l,box){
   let d,st;
   try{
     [d,st]=await Promise.all([
-      loadGeo(`data/geo/${chamber}/${l.district}.json`),
-      loadGeo('data/geo/state-outline.json')
+      loadGeo(`texas/data/geo/${chamber}/${l.district}.json`),
+      loadGeo('texas/data/geo/state-outline.json')
     ]);
   }catch(e){
     if(tok!==mapTok)return;
@@ -445,7 +445,7 @@ async function drawMap(l,box){
    module's private fetch cache is aliased to the existing loadGeo. ===== */
 /* districtmap.js — standalone contextual district map.
    Plain ES module. Requires global `d3` (load d3.min.js before this).
-   Reads only from data/geo/. */
+   Reads only from texas/data/geo/. */
 
 const VB_W = 1600, VB_H = 1000;          // 16:10 viewBox
 const DIAG = Math.hypot(VB_W, VB_H);      // frame diagonal, in viewBox units
@@ -583,7 +583,7 @@ function makePlacer() {
 }
 
 async function drawDistrictMap(opts) {
-  const root = opts.dataRoot || '../data/geo';
+  const root = opts.dataRoot || 'texas/data/geo';
   const folder = opts.chamber === 'Senate' ? 'senate' : 'house';
   const total = opts.chamber === 'Senate' ? 31 : 150;
   const party = opts.party || 'R';
@@ -841,8 +841,8 @@ async function drawSectionMap(l,box){
        request is a GEOC cache hit; it supplies the key panel's point count. */
     [res,d]=await Promise.all([
       drawDistrictMap({chamber:l.chamber,district:l.district,
-                       party:l.party,dataRoot:'data/geo'}),
-      loadGeo(`data/geo/${l.chamber==='Senate'?'senate':'house'}/${l.district}.json`)
+                       party:l.party,dataRoot:'texas/data/geo'}),
+      loadGeo(`texas/data/geo/${l.chamber==='Senate'?'senate':'house'}/${l.district}.json`)
     ]);
   }catch(e){
     if(tok!==dmTok)return;
