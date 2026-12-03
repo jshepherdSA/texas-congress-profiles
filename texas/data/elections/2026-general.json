@@ -1,0 +1,5057 @@
+{
+ "meta": {
+  "election": "2026 Texas general election, November 3 2026",
+  "source": "Texas Secretary of State official results",
+  "url": "https://electionresults.sos.state.tx.us/results.html",
+  "captured": "2026-12-02",
+  "classification_rule": {
+   "Toss Up": "margin under 5 points",
+   "Competitive": "5 to 9.9 points",
+   "Leaning": "10 to 19.9 points",
+   "Safe": "20 points or more"
+  },
+  "note": "Totals are ballots cast in that race only. Turnout as a share of registered voters requires a registration denominator, which this source does not supply."
+ },
+ "state_house": {
+  "1": {
+   "office": "STATE REPRESENTATIVE DISTRICT 1",
+   "total_votes": 62713,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CHRIS SPENCER",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 71.59,
+   "runner_up": "SEAN HUFFMAN",
+   "runner_up_party": "D",
+   "runner_up_pct": 28.41,
+   "margin_pct": 43.18,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CHRIS SPENCER",
+     "incumbent": false,
+     "votes": 44895
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SEAN HUFFMAN",
+     "incumbent": false,
+     "votes": 17818
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "2": {
+   "office": "STATE REPRESENTATIVE DISTRICT 2",
+   "total_votes": 71789,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "BRENT A. MONEY",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 75.58,
+   "runner_up": "FATIMA LA'JUAN MUSE",
+   "runner_up_party": "D",
+   "runner_up_pct": 24.42,
+   "margin_pct": 51.16,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "BRENT A. MONEY",
+     "incumbent": true,
+     "votes": 54261
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "FATIMA LA'JUAN MUSE",
+     "incumbent": false,
+     "votes": 17528
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "3": {
+   "office": "STATE REPRESENTATIVE DISTRICT 3",
+   "total_votes": 84878,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "KRISTEN PLAISANCE",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 67.11,
+   "runner_up": "NICOLE KING",
+   "runner_up_party": "D",
+   "runner_up_pct": 32.89,
+   "margin_pct": 34.22,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "KRISTEN PLAISANCE",
+     "incumbent": false,
+     "votes": 56960
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "NICOLE KING",
+     "incumbent": false,
+     "votes": 27918
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "4": {
+   "office": "STATE REPRESENTATIVE DISTRICT 4",
+   "total_votes": 77309,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "KEITH BELL",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 57.52,
+   "runner_up": "MARK A. MOSELEY",
+   "runner_up_party": "D",
+   "runner_up_pct": 42.48,
+   "margin_pct": 15.04,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "KEITH BELL",
+     "incumbent": true,
+     "votes": 44465
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MARK A. MOSELEY",
+     "incumbent": false,
+     "votes": 32844
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "5": {
+   "office": "STATE REPRESENTATIVE DISTRICT 5",
+   "total_votes": 70421,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "COLE HEFNER",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 76.95,
+   "runner_up": "HECTOR GARZA",
+   "runner_up_party": "D",
+   "runner_up_pct": 23.05,
+   "margin_pct": 53.9,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "COLE HEFNER",
+     "incumbent": true,
+     "votes": 54192
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "HECTOR GARZA",
+     "incumbent": false,
+     "votes": 16229
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "6": {
+   "office": "STATE REPRESENTATIVE DISTRICT 6",
+   "total_votes": 69186,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "DANIEL ALDERS",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 64.22,
+   "runner_up": "LORENZO JOHNSON",
+   "runner_up_party": "D",
+   "runner_up_pct": 35.78,
+   "margin_pct": 28.44,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "DANIEL ALDERS",
+     "incumbent": true,
+     "votes": 44428
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "LORENZO JOHNSON",
+     "incumbent": false,
+     "votes": 24758
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "7": {
+   "office": "STATE REPRESENTATIVE DISTRICT 7",
+   "total_votes": 64994,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JAY DEAN",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 67.33,
+   "runner_up": "FANTASHA ALLEN",
+   "runner_up_party": "D",
+   "runner_up_pct": 32.67,
+   "margin_pct": 34.66,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JAY DEAN",
+     "incumbent": true,
+     "votes": 43758
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "FANTASHA ALLEN",
+     "incumbent": false,
+     "votes": 21236
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "8": {
+   "office": "STATE REPRESENTATIVE DISTRICT 8",
+   "total_votes": 61490,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CODY HARRIS",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 74.68,
+   "runner_up": "JEFF CHAVEZ",
+   "runner_up_party": "D",
+   "runner_up_pct": 25.32,
+   "margin_pct": 49.36,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CODY HARRIS",
+     "incumbent": true,
+     "votes": 45922
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JEFF CHAVEZ",
+     "incumbent": false,
+     "votes": 15568
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "9": {
+   "office": "STATE REPRESENTATIVE DISTRICT 9",
+   "total_votes": 67481,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ROCKY THIGPEN",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 73.95,
+   "runner_up": "SHELLEY TATUM",
+   "runner_up_party": "D",
+   "runner_up_pct": 26.05,
+   "margin_pct": 47.9,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "ROCKY THIGPEN",
+     "incumbent": false,
+     "votes": 49899
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SHELLEY TATUM",
+     "incumbent": false,
+     "votes": 17582
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "10": {
+   "office": "STATE REPRESENTATIVE DISTRICT 10",
+   "total_votes": 85497,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "BRIAN HARRISON",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 54.34,
+   "runner_up": "MICHAEL MYERS",
+   "runner_up_party": "D",
+   "runner_up_pct": 45.66,
+   "margin_pct": 8.68,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "BRIAN HARRISON",
+     "incumbent": true,
+     "votes": 46461
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MICHAEL MYERS",
+     "incumbent": false,
+     "votes": 39036
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "11": {
+   "office": "STATE REPRESENTATIVE DISTRICT 11",
+   "total_votes": 62193,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JOANNE SHOFNER",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 70.77,
+   "runner_up": "ROXANNE LATHAN",
+   "runner_up_party": "D",
+   "runner_up_pct": 29.23,
+   "margin_pct": 41.54,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JOANNE SHOFNER",
+     "incumbent": true,
+     "votes": 44012
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ROXANNE LATHAN",
+     "incumbent": false,
+     "votes": 18181
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "12": {
+   "office": "STATE REPRESENTATIVE DISTRICT 12",
+   "total_votes": 72690,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "TREY WHARTON",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 70.26,
+   "runner_up": "ANDIE HO",
+   "runner_up_party": "D",
+   "runner_up_pct": 29.74,
+   "margin_pct": 40.52,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "TREY WHARTON",
+     "incumbent": true,
+     "votes": 51069
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ANDIE HO",
+     "incumbent": false,
+     "votes": 21621
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "13": {
+   "office": "STATE REPRESENTATIVE DISTRICT 13",
+   "total_votes": 59441,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ANGELIA ORR",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 68.46,
+   "runner_up": "ALBERT HUNTER",
+   "runner_up_party": "D",
+   "runner_up_pct": 31.54,
+   "margin_pct": 36.92,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "ANGELIA ORR",
+     "incumbent": true,
+     "votes": 40694
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ALBERT HUNTER",
+     "incumbent": false,
+     "votes": 18747
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "14": {
+   "office": "STATE REPRESENTATIVE DISTRICT 14",
+   "total_votes": 62813,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 3,
+   "winner": "JANET TYCELIA DUDDING",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 49.0,
+   "runner_up": "PAUL DYSON",
+   "runner_up_party": "R",
+   "runner_up_pct": 48.5,
+   "margin_pct": 0.5,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "PAUL DYSON",
+     "incumbent": true,
+     "votes": 30465
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JANET TYCELIA DUDDING",
+     "incumbent": false,
+     "votes": 30780
+    },
+    {
+     "party_raw": "LIBERTARIAN",
+     "party": "L",
+     "name": "JEFF MILLER",
+     "incumbent": false,
+     "votes": 1568
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "15": {
+   "office": "STATE REPRESENTATIVE DISTRICT 15",
+   "total_votes": 79979,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 3,
+   "winner": "BRAD BAILEY",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 56.87,
+   "runner_up": "MONIQUA' S. SCOTT",
+   "runner_up_party": "D",
+   "runner_up_pct": 39.98,
+   "margin_pct": 16.89,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "BRAD BAILEY",
+     "incumbent": false,
+     "votes": 45484
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MONIQUA' S. SCOTT",
+     "incumbent": false,
+     "votes": 31979
+    },
+    {
+     "party_raw": "LIBERTARIAN",
+     "party": "L",
+     "name": "JESSI COWART",
+     "incumbent": false,
+     "votes": 2516
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "16": {
+   "office": "STATE REPRESENTATIVE DISTRICT 16",
+   "total_votes": 78132,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "WILL METCALF",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 71.34,
+   "runner_up": "BOBBIE CLAYTON",
+   "runner_up_party": "D",
+   "runner_up_pct": 28.66,
+   "margin_pct": 42.68,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "WILL METCALF",
+     "incumbent": true,
+     "votes": 55740
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "BOBBIE CLAYTON",
+     "incumbent": false,
+     "votes": 22392
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "17": {
+   "office": "STATE REPRESENTATIVE DISTRICT 17",
+   "total_votes": 73530,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "STAN GERDES",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 55.89,
+   "runner_up": "MARY ELIZABETH KLENZ",
+   "runner_up_party": "D",
+   "runner_up_pct": 44.11,
+   "margin_pct": 11.78,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "STAN GERDES",
+     "incumbent": true,
+     "votes": 41098
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MARY ELIZABETH KLENZ",
+     "incumbent": false,
+     "votes": 32432
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "18": {
+   "office": "STATE REPRESENTATIVE DISTRICT 18",
+   "total_votes": 67002,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JANIS HOLT",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 72.19,
+   "runner_up": "VALORIE BARTON",
+   "runner_up_party": "D",
+   "runner_up_pct": 27.81,
+   "margin_pct": 44.38,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JANIS HOLT",
+     "incumbent": true,
+     "votes": 48367
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "VALORIE BARTON",
+     "incumbent": false,
+     "votes": 18635
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "19": {
+   "office": "STATE REPRESENTATIVE DISTRICT 19",
+   "total_votes": 111037,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ELLEN TROXCLAIR",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 68.1,
+   "runner_up": "TOM LUCK",
+   "runner_up_party": "D",
+   "runner_up_pct": 31.9,
+   "margin_pct": 36.2,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "ELLEN TROXCLAIR",
+     "incumbent": true,
+     "votes": 75611
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "TOM LUCK",
+     "incumbent": false,
+     "votes": 35426
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "20": {
+   "office": "STATE REPRESENTATIVE DISTRICT 20",
+   "total_votes": 99252,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "TERRY M. WILSON",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 52.19,
+   "runner_up": "MATTHIAS-JONAH EARLY",
+   "runner_up_party": "D",
+   "runner_up_pct": 47.81,
+   "margin_pct": 4.38,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "TERRY M. WILSON",
+     "incumbent": true,
+     "votes": 51801
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MATTHIAS-JONAH EARLY",
+     "incumbent": false,
+     "votes": 47451
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "21": {
+   "office": "STATE REPRESENTATIVE DISTRICT 21",
+   "total_votes": 63428,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "RAY CALLAS",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 72.5,
+   "runner_up": "JACQUELINE 'JACKY' HERNANDEZ",
+   "runner_up_party": "D",
+   "runner_up_pct": 27.5,
+   "margin_pct": 45.0,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "RAY CALLAS",
+     "incumbent": false,
+     "votes": 45987
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JACQUELINE 'JACKY' HERNANDEZ",
+     "incumbent": false,
+     "votes": 17441
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "22": {
+   "office": "STATE REPRESENTATIVE DISTRICT 22",
+   "total_votes": 32238,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "CHRISTIAN MANUEL",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CHRISTIAN MANUEL",
+     "incumbent": true,
+     "votes": 32238
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "23": {
+   "office": "STATE REPRESENTATIVE DISTRICT 23",
+   "total_votes": 67797,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "TERRI LEO WILSON",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 56.04,
+   "runner_up": "CHERYL LYNN CLARK",
+   "runner_up_party": "D",
+   "runner_up_pct": 43.96,
+   "margin_pct": 12.08,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "TERRI LEO WILSON",
+     "incumbent": true,
+     "votes": 37996
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CHERYL LYNN CLARK",
+     "incumbent": false,
+     "votes": 29801
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "24": {
+   "office": "STATE REPRESENTATIVE DISTRICT 24",
+   "total_votes": 83500,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "GREG BONNEN",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 61.56,
+   "runner_up": "FRANK N CARR",
+   "runner_up_party": "D",
+   "runner_up_pct": 38.44,
+   "margin_pct": 23.12,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "GREG BONNEN",
+     "incumbent": true,
+     "votes": 51402
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "FRANK N CARR",
+     "incumbent": false,
+     "votes": 32098
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "25": {
+   "office": "STATE REPRESENTATIVE DISTRICT 25",
+   "total_votes": 68180,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CODY THANE VASUT",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 50.84,
+   "runner_up": "MIKE MEADORS",
+   "runner_up_party": "D",
+   "runner_up_pct": 49.16,
+   "margin_pct": 1.68,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CODY THANE VASUT",
+     "incumbent": true,
+     "votes": 34663
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MIKE MEADORS",
+     "incumbent": false,
+     "votes": 33517
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "26": {
+   "office": "STATE REPRESENTATIVE DISTRICT 26",
+   "total_votes": 73300,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "MATT MORGAN",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 50.09,
+   "runner_up": "ELIZABETH 'ELIZ' MARKOWITZ",
+   "runner_up_party": "D",
+   "runner_up_pct": 49.91,
+   "margin_pct": 0.18,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MATT MORGAN",
+     "incumbent": true,
+     "votes": 36717
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ELIZABETH 'ELIZ' MARKOWITZ",
+     "incumbent": false,
+     "votes": 36583
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "27": {
+   "office": "STATE REPRESENTATIVE DISTRICT 27",
+   "total_votes": 79279,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "RON REYNOLDS",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 76.22,
+   "runner_up": "MAX ALALIBO",
+   "runner_up_party": "R",
+   "runner_up_pct": 23.78,
+   "margin_pct": 52.44,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MAX ALALIBO",
+     "incumbent": false,
+     "votes": 18851
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "RON REYNOLDS",
+     "incumbent": true,
+     "votes": 60428
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "28": {
+   "office": "STATE REPRESENTATIVE DISTRICT 28",
+   "total_votes": 89189,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "SANDY IBANEZ",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 50.88,
+   "runner_up": "GARY GATES",
+   "runner_up_party": "R",
+   "runner_up_pct": 49.12,
+   "margin_pct": 1.76,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "GARY GATES",
+     "incumbent": true,
+     "votes": 43811
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SANDY IBANEZ",
+     "incumbent": false,
+     "votes": 45378
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "29": {
+   "office": "STATE REPRESENTATIVE DISTRICT 29",
+   "total_votes": 71626,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JEFF BARRY",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 50.86,
+   "runner_up": "KAREN REEDER",
+   "runner_up_party": "D",
+   "runner_up_pct": 49.14,
+   "margin_pct": 1.72,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JEFF BARRY",
+     "incumbent": true,
+     "votes": 36431
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "KAREN REEDER",
+     "incumbent": false,
+     "votes": 35195
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "30": {
+   "office": "STATE REPRESENTATIVE DISTRICT 30",
+   "total_votes": 61342,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "AJ LOUDERBACK",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 71.67,
+   "runner_up": "CRYSTAL SEDILLO",
+   "runner_up_party": "D",
+   "runner_up_pct": 28.33,
+   "margin_pct": 43.34,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "AJ LOUDERBACK",
+     "incumbent": true,
+     "votes": 43962
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CRYSTAL SEDILLO",
+     "incumbent": false,
+     "votes": 17380
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "31": {
+   "office": "STATE REPRESENTATIVE DISTRICT 31",
+   "total_votes": 54391,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "RYAN GUILLEN",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 62.03,
+   "runner_up": "JENNIFER 'JJ' DOMINGUEZ",
+   "runner_up_party": "D",
+   "runner_up_pct": 37.97,
+   "margin_pct": 24.06,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "RYAN GUILLEN",
+     "incumbent": true,
+     "votes": 33740
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JENNIFER 'JJ' DOMINGUEZ",
+     "incumbent": false,
+     "votes": 20651
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "32": {
+   "office": "STATE REPRESENTATIVE DISTRICT 32",
+   "total_votes": 65585,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "TODD HUNTER",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 60.18,
+   "runner_up": "GABRIEL 'GABE' LOZANO MARROQUIN",
+   "runner_up_party": "D",
+   "runner_up_pct": 39.82,
+   "margin_pct": 20.36,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "TODD HUNTER",
+     "incumbent": true,
+     "votes": 39469
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "GABRIEL 'GABE' LOZANO MARROQUIN",
+     "incumbent": false,
+     "votes": 26116
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "33": {
+   "office": "STATE REPRESENTATIVE DISTRICT 33",
+   "total_votes": 83974,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "KATRINA PIERSON",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 55.38,
+   "runner_up": "ORLANDO LOPEZ",
+   "runner_up_party": "D",
+   "runner_up_pct": 44.62,
+   "margin_pct": 10.76,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "KATRINA PIERSON",
+     "incumbent": true,
+     "votes": 46507
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ORLANDO LOPEZ",
+     "incumbent": false,
+     "votes": 37467
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "34": {
+   "office": "STATE REPRESENTATIVE DISTRICT 34",
+   "total_votes": 42765,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "STEPHANIE GUERRERO SAENZ",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 55.57,
+   "runner_up": "DENISE VILLALOBOS",
+   "runner_up_party": "R",
+   "runner_up_pct": 44.43,
+   "margin_pct": 11.14,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "DENISE VILLALOBOS",
+     "incumbent": true,
+     "votes": 19000
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "STEPHANIE GUERRERO SAENZ",
+     "incumbent": false,
+     "votes": 23765
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "35": {
+   "office": "STATE REPRESENTATIVE DISTRICT 35",
+   "total_votes": 34905,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "OSCAR LONGORIA",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 75.0,
+   "runner_up": "OSCAR ROSA",
+   "runner_up_party": "R",
+   "runner_up_pct": 25.0,
+   "margin_pct": 50.0,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "OSCAR ROSA",
+     "incumbent": false,
+     "votes": 8725
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "OSCAR LONGORIA",
+     "incumbent": true,
+     "votes": 26180
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "36": {
+   "office": "STATE REPRESENTATIVE DISTRICT 36",
+   "total_votes": 33235,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "SERGIO MUÑOZ, JR",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SERGIO MUÑOZ, JR",
+     "incumbent": true,
+     "votes": 33235
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "37": {
+   "office": "STATE REPRESENTATIVE DISTRICT 37",
+   "total_votes": 48717,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "OZIEL 'OZZIE' OCHOA, JR",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 57.98,
+   "runner_up": "JANIE LOPEZ",
+   "runner_up_party": "R",
+   "runner_up_pct": 42.02,
+   "margin_pct": 15.96,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JANIE LOPEZ",
+     "incumbent": false,
+     "votes": 20470
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "OZIEL 'OZZIE' OCHOA, JR",
+     "incumbent": false,
+     "votes": 28247
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "38": {
+   "office": "STATE REPRESENTATIVE DISTRICT 38",
+   "total_votes": 40597,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ERIN ELIZABETH GAMEZ",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 75.07,
+   "runner_up": "LAURA E. CISNEROS",
+   "runner_up_party": "R",
+   "runner_up_pct": 24.93,
+   "margin_pct": 50.14,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "LAURA E. CISNEROS",
+     "incumbent": false,
+     "votes": 10121
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ERIN ELIZABETH GAMEZ",
+     "incumbent": true,
+     "votes": 30476
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "39": {
+   "office": "STATE REPRESENTATIVE DISTRICT 39",
+   "total_votes": 36211,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "ARMANDO MANDO MARTINEZ",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ARMANDO MANDO MARTINEZ",
+     "incumbent": true,
+     "votes": 36211
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "40": {
+   "office": "STATE REPRESENTATIVE DISTRICT 40",
+   "total_votes": 43067,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "TERRY CANALES",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 74.62,
+   "runner_up": "CELESTE CABRERA-HUFF",
+   "runner_up_party": "R",
+   "runner_up_pct": 25.38,
+   "margin_pct": 49.24,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CELESTE CABRERA-HUFF",
+     "incumbent": false,
+     "votes": 10929
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "TERRY CANALES",
+     "incumbent": true,
+     "votes": 32138
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "41": {
+   "office": "STATE REPRESENTATIVE DISTRICT 41",
+   "total_votes": 52970,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JULIO SALINAS",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 68.02,
+   "runner_up": "GARY GROVES",
+   "runner_up_party": "R",
+   "runner_up_pct": 31.98,
+   "margin_pct": 36.04,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "GARY GROVES",
+     "incumbent": false,
+     "votes": 16942
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JULIO SALINAS",
+     "incumbent": false,
+     "votes": 36028
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "42": {
+   "office": "STATE REPRESENTATIVE DISTRICT 42",
+   "total_votes": 42987,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "RICHARD PENA RAYMOND",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 71.27,
+   "runner_up": "TERESA JOHNSON-HERNANDEZ",
+   "runner_up_party": "R",
+   "runner_up_pct": 28.73,
+   "margin_pct": 42.54,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "TERESA JOHNSON-HERNANDEZ",
+     "incumbent": false,
+     "votes": 12351
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "RICHARD PENA RAYMOND",
+     "incumbent": true,
+     "votes": 30636
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "43": {
+   "office": "STATE REPRESENTATIVE DISTRICT 43",
+   "total_votes": 53539,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "J.M. LOZANO",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 58.95,
+   "runner_up": "JEFFREY T JACKSON",
+   "runner_up_party": "D",
+   "runner_up_pct": 41.05,
+   "margin_pct": 17.9,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "J.M. LOZANO",
+     "incumbent": true,
+     "votes": 31562
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JEFFREY T JACKSON",
+     "incumbent": false,
+     "votes": 21977
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "44": {
+   "office": "STATE REPRESENTATIVE DISTRICT 44",
+   "total_votes": 75247,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ALAN SCHOOLCRAFT",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 56.73,
+   "runner_up": "ERIC NORMAN",
+   "runner_up_party": "D",
+   "runner_up_pct": 43.27,
+   "margin_pct": 13.46,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "ALAN SCHOOLCRAFT",
+     "incumbent": true,
+     "votes": 42690
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ERIC NORMAN",
+     "incumbent": false,
+     "votes": 32557
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "45": {
+   "office": "STATE REPRESENTATIVE DISTRICT 45",
+   "total_votes": 91631,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ERIN ZWIENER",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 67.95,
+   "runner_up": "TENNYSON G. MORENO",
+   "runner_up_party": "R",
+   "runner_up_pct": 32.05,
+   "margin_pct": 35.9,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "TENNYSON G. MORENO",
+     "incumbent": false,
+     "votes": 29370
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ERIN ZWIENER",
+     "incumbent": true,
+     "votes": 62261
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "46": {
+   "office": "STATE REPRESENTATIVE DISTRICT 46",
+   "total_votes": 69136,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "SHERYL COLE",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SHERYL COLE",
+     "incumbent": true,
+     "votes": 69136
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "47": {
+   "office": "STATE REPRESENTATIVE DISTRICT 47",
+   "total_votes": 90834,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "POOJA SETHI",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 63.35,
+   "runner_up": "JENNIFER MUSHTALER",
+   "runner_up_party": "R",
+   "runner_up_pct": 36.65,
+   "margin_pct": 26.7,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JENNIFER MUSHTALER",
+     "incumbent": false,
+     "votes": 33291
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "POOJA SETHI",
+     "incumbent": false,
+     "votes": 57543
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "48": {
+   "office": "STATE REPRESENTATIVE DISTRICT 48",
+   "total_votes": 95255,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "DONNA HOWARD",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 75.92,
+   "runner_up": "ANTHONY GUPTA",
+   "runner_up_party": "R",
+   "runner_up_pct": 24.08,
+   "margin_pct": 51.84,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "ANTHONY GUPTA",
+     "incumbent": false,
+     "votes": 22939
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "DONNA HOWARD",
+     "incumbent": true,
+     "votes": 72316
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "49": {
+   "office": "STATE REPRESENTATIVE DISTRICT 49",
+   "total_votes": 87487,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "MONTSERRAT GARIBAY",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 89.94,
+   "runner_up": "ARSHIA PAPARI",
+   "runner_up_party": "G",
+   "runner_up_pct": 10.06,
+   "margin_pct": 79.88,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MONTSERRAT GARIBAY",
+     "incumbent": false,
+     "votes": 78685
+    },
+    {
+     "party_raw": "GREEN",
+     "party": "G",
+     "name": "ARSHIA PAPARI",
+     "incumbent": false,
+     "votes": 8802
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "50": {
+   "office": "STATE REPRESENTATIVE DISTRICT 50",
+   "total_votes": 59336,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "SAMANTHA LOPEZ-RESENDEZ",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 82.25,
+   "runner_up": "HOWARD OLSEN",
+   "runner_up_party": "R",
+   "runner_up_pct": 17.75,
+   "margin_pct": 64.5,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "HOWARD OLSEN",
+     "incumbent": false,
+     "votes": 10532
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SAMANTHA LOPEZ-RESENDEZ",
+     "incumbent": false,
+     "votes": 48804
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "51": {
+   "office": "STATE REPRESENTATIVE DISTRICT 51",
+   "total_votes": 64131,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "MARIA LUISA 'LULU' FLORES",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 85.49,
+   "runner_up": "JESSICA MARTINEZ",
+   "runner_up_party": "R",
+   "runner_up_pct": 14.51,
+   "margin_pct": 70.98,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JESSICA MARTINEZ",
+     "incumbent": false,
+     "votes": 9306
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MARIA LUISA 'LULU' FLORES",
+     "incumbent": true,
+     "votes": 54825
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "52": {
+   "office": "STATE REPRESENTATIVE DISTRICT 52",
+   "total_votes": 104939,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CHRIS JIMENEZ",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 53.87,
+   "runner_up": "CAROLINE HARRIS DAVILA",
+   "runner_up_party": "R",
+   "runner_up_pct": 46.13,
+   "margin_pct": 7.74,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CAROLINE HARRIS DAVILA",
+     "incumbent": true,
+     "votes": 48404
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CHRIS JIMENEZ",
+     "incumbent": false,
+     "votes": 56535
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "53": {
+   "office": "STATE REPRESENTATIVE DISTRICT 53",
+   "total_votes": 83305,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "WES VIRDELL",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 72.94,
+   "runner_up": "KATHRYN HARTMANN",
+   "runner_up_party": "D",
+   "runner_up_pct": 27.06,
+   "margin_pct": 45.88,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "WES VIRDELL",
+     "incumbent": true,
+     "votes": 60766
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "KATHRYN HARTMANN",
+     "incumbent": false,
+     "votes": 22539
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "54": {
+   "office": "STATE REPRESENTATIVE DISTRICT 54",
+   "total_votes": 48518,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "BRAD BUCKLEY",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 53.89,
+   "runner_up": "DAWN RICHARDSON",
+   "runner_up_party": "D",
+   "runner_up_pct": 46.11,
+   "margin_pct": 7.78,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "BRAD BUCKLEY",
+     "incumbent": true,
+     "votes": 26146
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "DAWN RICHARDSON",
+     "incumbent": false,
+     "votes": 22372
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "55": {
+   "office": "STATE REPRESENTATIVE DISTRICT 55",
+   "total_votes": 60337,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "AMELIA RABROKER",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 50.35,
+   "runner_up": "HILLARY HICKLAND",
+   "runner_up_party": "R",
+   "runner_up_pct": 49.65,
+   "margin_pct": 0.7,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "HILLARY HICKLAND",
+     "incumbent": true,
+     "votes": 29959
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "AMELIA RABROKER",
+     "incumbent": false,
+     "votes": 30378
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "56": {
+   "office": "STATE REPRESENTATIVE DISTRICT 56",
+   "total_votes": 69024,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "PAT CURRY",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 61.03,
+   "runner_up": "ASHLEY BEAN THORNTON",
+   "runner_up_party": "D",
+   "runner_up_pct": 38.97,
+   "margin_pct": 22.06,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "PAT CURRY",
+     "incumbent": true,
+     "votes": 42125
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ASHLEY BEAN THORNTON",
+     "incumbent": false,
+     "votes": 26899
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "57": {
+   "office": "STATE REPRESENTATIVE DISTRICT 57",
+   "total_votes": 79489,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 3,
+   "winner": "RICHARD HAYES",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 50.64,
+   "runner_up": "RAY STITH",
+   "runner_up_party": "D",
+   "runner_up_pct": 46.97,
+   "margin_pct": 3.67,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "RICHARD HAYES",
+     "incumbent": true,
+     "votes": 40254
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "RAY STITH",
+     "incumbent": false,
+     "votes": 37335
+    },
+    {
+     "party_raw": "LIBERTARIAN",
+     "party": "L",
+     "name": "DARREN HAMILTON",
+     "incumbent": false,
+     "votes": 1900
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "58": {
+   "office": "STATE REPRESENTATIVE DISTRICT 58",
+   "total_votes": 72491,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "HELEN KERWIN",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 67.78,
+   "runner_up": "CHRIS OLDHAM",
+   "runner_up_party": "D",
+   "runner_up_pct": 32.22,
+   "margin_pct": 35.56,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "HELEN KERWIN",
+     "incumbent": true,
+     "votes": 49133
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CHRIS OLDHAM",
+     "incumbent": false,
+     "votes": 23358
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "59": {
+   "office": "STATE REPRESENTATIVE DISTRICT 59",
+   "total_votes": 65618,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "SHELBY SLAWSON",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 74.69,
+   "runner_up": "ANDREW TURNER",
+   "runner_up_party": "D",
+   "runner_up_pct": 25.31,
+   "margin_pct": 49.38,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "SHELBY SLAWSON",
+     "incumbent": true,
+     "votes": 49009
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ANDREW TURNER",
+     "incumbent": false,
+     "votes": 16609
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "60": {
+   "office": "STATE REPRESENTATIVE DISTRICT 60",
+   "total_votes": 88108,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "MIKE OLCOTT",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 78.77,
+   "runner_up": "KRISSY GUESS",
+   "runner_up_party": "D",
+   "runner_up_pct": 21.23,
+   "margin_pct": 57.54,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MIKE OLCOTT",
+     "incumbent": true,
+     "votes": 69404
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "KRISSY GUESS",
+     "incumbent": false,
+     "votes": 18704
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "61": {
+   "office": "STATE REPRESENTATIVE DISTRICT 61",
+   "total_votes": 91078,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 3,
+   "winner": "KERESA RICHARDSON",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 49.14,
+   "runner_up": "BRITTANY BLACK",
+   "runner_up_party": "D",
+   "runner_up_pct": 49.0,
+   "margin_pct": 0.14,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "KERESA RICHARDSON",
+     "incumbent": true,
+     "votes": 44760
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "BRITTANY BLACK",
+     "incumbent": false,
+     "votes": 44626
+    },
+    {
+     "party_raw": "GREEN",
+     "party": "G",
+     "name": "ANISSA CHILMERAN",
+     "incumbent": false,
+     "votes": 1692
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "62": {
+   "office": "STATE REPRESENTATIVE DISTRICT 62",
+   "total_votes": 71660,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "SHELLEY LUTHER",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 73.54,
+   "runner_up": "CATHERINE THORNE",
+   "runner_up_party": "D",
+   "runner_up_pct": 26.46,
+   "margin_pct": 47.08,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "SHELLEY LUTHER",
+     "incumbent": false,
+     "votes": 52697
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CATHERINE THORNE",
+     "incumbent": false,
+     "votes": 18963
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "63": {
+   "office": "STATE REPRESENTATIVE DISTRICT 63",
+   "total_votes": 73030,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "DENISE WOOTEN",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 51.06,
+   "runner_up": "BEN BUMGARNER",
+   "runner_up_party": "R",
+   "runner_up_pct": 48.94,
+   "margin_pct": 2.12,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "BEN BUMGARNER",
+     "incumbent": true,
+     "votes": 35738
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "DENISE WOOTEN",
+     "incumbent": false,
+     "votes": 37292
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "64": {
+   "office": "STATE REPRESENTATIVE DISTRICT 64",
+   "total_votes": 83542,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ANDY HOPPER",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 54.55,
+   "runner_up": "JULIE EVANS",
+   "runner_up_party": "D",
+   "runner_up_pct": 45.45,
+   "margin_pct": 9.1,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "ANDY HOPPER",
+     "incumbent": true,
+     "votes": 45572
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JULIE EVANS",
+     "incumbent": false,
+     "votes": 37970
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "65": {
+   "office": "STATE REPRESENTATIVE DISTRICT 65",
+   "total_votes": 89182,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "MITCH LITTLE",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 52.99,
+   "runner_up": "DETRICK DEBURR",
+   "runner_up_party": "D",
+   "runner_up_pct": 47.01,
+   "margin_pct": 5.98,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MITCH LITTLE",
+     "incumbent": true,
+     "votes": 47256
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "DETRICK DEBURR",
+     "incumbent": false,
+     "votes": 41926
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "66": {
+   "office": "STATE REPRESENTATIVE DISTRICT 66",
+   "total_votes": 85432,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "MATT SHAHEEN",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 55.45,
+   "runner_up": "SANDEEP SRIVASTAVA",
+   "runner_up_party": "D",
+   "runner_up_pct": 44.55,
+   "margin_pct": 10.9,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MATT SHAHEEN",
+     "incumbent": true,
+     "votes": 47373
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SANDEEP SRIVASTAVA",
+     "incumbent": false,
+     "votes": 38059
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "67": {
+   "office": "STATE REPRESENTATIVE DISTRICT 67",
+   "total_votes": 84929,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JEFF LEACH",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 50.12,
+   "runner_up": "JORDAN WHEATLEY",
+   "runner_up_party": "D",
+   "runner_up_pct": 49.88,
+   "margin_pct": 0.24,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JEFF LEACH",
+     "incumbent": true,
+     "votes": 42566
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JORDAN WHEATLEY",
+     "incumbent": false,
+     "votes": 42363
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "68": {
+   "office": "STATE REPRESENTATIVE DISTRICT 68",
+   "total_votes": 74606,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "DAVID SPILLER",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 82.79,
+   "runner_up": "JASMINE HENDERSON",
+   "runner_up_party": "D",
+   "runner_up_pct": 17.21,
+   "margin_pct": 65.58,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "DAVID SPILLER",
+     "incumbent": true,
+     "votes": 61765
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JASMINE HENDERSON",
+     "incumbent": false,
+     "votes": 12841
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "69": {
+   "office": "STATE REPRESENTATIVE DISTRICT 69",
+   "total_votes": 53994,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JAMES B. FRANK",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 71.8,
+   "runner_up": "LEILANI BARNETT",
+   "runner_up_party": "D",
+   "runner_up_pct": 28.2,
+   "margin_pct": 43.6,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JAMES B. FRANK",
+     "incumbent": true,
+     "votes": 38766
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "LEILANI BARNETT",
+     "incumbent": false,
+     "votes": 15228
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "70": {
+   "office": "STATE REPRESENTATIVE DISTRICT 70",
+   "total_votes": 65068,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "MIHAELA ELIZABETH PLESA",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 58.32,
+   "runner_up": "GEORGE FLINT",
+   "runner_up_party": "R",
+   "runner_up_pct": 41.68,
+   "margin_pct": 16.64,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "GEORGE FLINT",
+     "incumbent": false,
+     "votes": 27120
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MIHAELA ELIZABETH PLESA",
+     "incumbent": true,
+     "votes": 37948
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "71": {
+   "office": "STATE REPRESENTATIVE DISTRICT 71",
+   "total_votes": 56455,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JAY HARDAWAY",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 73.68,
+   "runner_up": "DIANA LUNA",
+   "runner_up_party": "D",
+   "runner_up_pct": 26.32,
+   "margin_pct": 47.36,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JAY HARDAWAY",
+     "incumbent": false,
+     "votes": 41595
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "DIANA LUNA",
+     "incumbent": false,
+     "votes": 14860
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "72": {
+   "office": "STATE REPRESENTATIVE DISTRICT 72",
+   "total_votes": 53273,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "DREW DARBY",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 73.13,
+   "runner_up": "SHILOH SALAZAR",
+   "runner_up_party": "D",
+   "runner_up_pct": 26.87,
+   "margin_pct": 46.26,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "DREW DARBY",
+     "incumbent": true,
+     "votes": 38959
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SHILOH SALAZAR",
+     "incumbent": false,
+     "votes": 14314
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "73": {
+   "office": "STATE REPRESENTATIVE DISTRICT 73",
+   "total_votes": 112730,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CARRIE ISAAC",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 65.07,
+   "runner_up": "MERRIE FOX",
+   "runner_up_party": "D",
+   "runner_up_pct": 34.93,
+   "margin_pct": 30.14,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CARRIE ISAAC",
+     "incumbent": true,
+     "votes": 73350
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MERRIE FOX",
+     "incumbent": false,
+     "votes": 39380
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "74": {
+   "office": "STATE REPRESENTATIVE DISTRICT 74",
+   "total_votes": 48271,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "EDDIE MORALES, JR",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 64.65,
+   "runner_up": "ROBERT GARZA",
+   "runner_up_party": "R",
+   "runner_up_pct": 35.35,
+   "margin_pct": 29.3,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "ROBERT GARZA",
+     "incumbent": false,
+     "votes": 17066
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "EDDIE MORALES, JR",
+     "incumbent": true,
+     "votes": 31205
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "75": {
+   "office": "STATE REPRESENTATIVE DISTRICT 75",
+   "total_votes": 36534,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "MARY E GONZALEZ",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MARY E GONZALEZ",
+     "incumbent": true,
+     "votes": 36534
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "76": {
+   "office": "STATE REPRESENTATIVE DISTRICT 76",
+   "total_votes": 66823,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "SULEMAN LALANI",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 66.18,
+   "runner_up": "LINDA HOWELL",
+   "runner_up_party": "R",
+   "runner_up_pct": 33.82,
+   "margin_pct": 32.36,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "LINDA HOWELL",
+     "incumbent": false,
+     "votes": 22602
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SULEMAN LALANI",
+     "incumbent": true,
+     "votes": 44221
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "77": {
+   "office": "STATE REPRESENTATIVE DISTRICT 77",
+   "total_votes": 42358,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "VINCENT 'VINCE' PEREZ",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 79.32,
+   "runner_up": "HUMBERTO PEREZ",
+   "runner_up_party": "R",
+   "runner_up_pct": 20.68,
+   "margin_pct": 58.64,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "HUMBERTO PEREZ",
+     "incumbent": false,
+     "votes": 8760
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "VINCENT 'VINCE' PEREZ",
+     "incumbent": true,
+     "votes": 33598
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "78": {
+   "office": "STATE REPRESENTATIVE DISTRICT 78",
+   "total_votes": 42758,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "JOE MOODY",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JOE MOODY",
+     "incumbent": true,
+     "votes": 42758
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "79": {
+   "office": "STATE REPRESENTATIVE DISTRICT 79",
+   "total_votes": 52976,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CLAUDIA ORDAZ",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 71.73,
+   "runner_up": "JESSE ROMERO",
+   "runner_up_party": "R",
+   "runner_up_pct": 28.27,
+   "margin_pct": 43.46,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JESSE ROMERO",
+     "incumbent": false,
+     "votes": 14977
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CLAUDIA ORDAZ",
+     "incumbent": true,
+     "votes": 37999
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "80": {
+   "office": "STATE REPRESENTATIVE DISTRICT 80",
+   "total_votes": 45547,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CECILIA CASTELLANO",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 52.75,
+   "runner_up": "DON MCLAUGHLIN",
+   "runner_up_party": "R",
+   "runner_up_pct": 47.25,
+   "margin_pct": 5.5,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "DON MCLAUGHLIN",
+     "incumbent": true,
+     "votes": 21519
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CECILIA CASTELLANO",
+     "incumbent": false,
+     "votes": 24028
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "81": {
+   "office": "STATE REPRESENTATIVE DISTRICT 81",
+   "total_votes": 33014,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "BROOKS LANDGRAF",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 67.54,
+   "runner_up": "CEASAR SANCHEZ",
+   "runner_up_party": "D",
+   "runner_up_pct": 32.46,
+   "margin_pct": 35.08,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "BROOKS LANDGRAF",
+     "incumbent": true,
+     "votes": 22297
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CEASAR SANCHEZ",
+     "incumbent": false,
+     "votes": 10717
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "82": {
+   "office": "STATE REPRESENTATIVE DISTRICT 82",
+   "total_votes": 46858,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "TOM CRADDICK",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 73.43,
+   "runner_up": "CATHY BROADRICK",
+   "runner_up_party": "D",
+   "runner_up_pct": 26.57,
+   "margin_pct": 46.86,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "TOM CRADDICK",
+     "incumbent": true,
+     "votes": 34410
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CATHY BROADRICK",
+     "incumbent": false,
+     "votes": 12448
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "83": {
+   "office": "STATE REPRESENTATIVE DISTRICT 83",
+   "total_votes": 68453,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "DUSTIN BURROWS",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 73.5,
+   "runner_up": "MALIK WILLIAMS",
+   "runner_up_party": "D",
+   "runner_up_pct": 26.5,
+   "margin_pct": 47.0,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "DUSTIN BURROWS",
+     "incumbent": true,
+     "votes": 50310
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MALIK WILLIAMS",
+     "incumbent": false,
+     "votes": 18143
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "84": {
+   "office": "STATE REPRESENTATIVE DISTRICT 84",
+   "total_votes": 48893,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CARL TEPPER",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 53.22,
+   "runner_up": "MARGARET DURHAM",
+   "runner_up_party": "D",
+   "runner_up_pct": 46.78,
+   "margin_pct": 6.44,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CARL TEPPER",
+     "incumbent": true,
+     "votes": 26023
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MARGARET DURHAM",
+     "incumbent": false,
+     "votes": 22870
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "85": {
+   "office": "STATE REPRESENTATIVE DISTRICT 85",
+   "total_votes": 79728,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "DENNIS 'GOOSE' GEESAMAN",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 64.11,
+   "runner_up": "LAWRENCE BRANDYBURG",
+   "runner_up_party": "D",
+   "runner_up_pct": 35.89,
+   "margin_pct": 28.22,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "DENNIS 'GOOSE' GEESAMAN",
+     "incumbent": false,
+     "votes": 51115
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "LAWRENCE BRANDYBURG",
+     "incumbent": false,
+     "votes": 28613
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "86": {
+   "office": "STATE REPRESENTATIVE DISTRICT 86",
+   "total_votes": 62258,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "HOLLY JEFFREYS",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 75.75,
+   "runner_up": "CULLIN KNUTSON",
+   "runner_up_party": "D",
+   "runner_up_pct": 24.25,
+   "margin_pct": 51.5,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "HOLLY JEFFREYS",
+     "incumbent": false,
+     "votes": 47159
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CULLIN KNUTSON",
+     "incumbent": false,
+     "votes": 15099
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "87": {
+   "office": "STATE REPRESENTATIVE DISTRICT 87",
+   "total_votes": 43149,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CAROLINE FAIRLY",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 69.99,
+   "runner_up": "DIANA LOYA",
+   "runner_up_party": "D",
+   "runner_up_pct": 30.01,
+   "margin_pct": 39.98,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CAROLINE FAIRLY",
+     "incumbent": true,
+     "votes": 30200
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "DIANA LOYA",
+     "incumbent": false,
+     "votes": 12949
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "88": {
+   "office": "STATE REPRESENTATIVE DISTRICT 88",
+   "total_votes": 46747,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "KEN KING",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 78.05,
+   "runner_up": "HEATHER J. WALLACE",
+   "runner_up_party": "D",
+   "runner_up_pct": 21.95,
+   "margin_pct": 56.1,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "KEN KING",
+     "incumbent": true,
+     "votes": 36488
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "HEATHER J. WALLACE",
+     "incumbent": false,
+     "votes": 10259
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "89": {
+   "office": "STATE REPRESENTATIVE DISTRICT 89",
+   "total_votes": 86920,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ANGIE CARRAWAY",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 50.8,
+   "runner_up": "CANDY NOBLE",
+   "runner_up_party": "R",
+   "runner_up_pct": 49.2,
+   "margin_pct": 1.6,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CANDY NOBLE",
+     "incumbent": true,
+     "votes": 42764
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ANGIE CARRAWAY",
+     "incumbent": false,
+     "votes": 44156
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "90": {
+   "office": "STATE REPRESENTATIVE DISTRICT 90",
+   "total_votes": 37460,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "RAMON ROMERO, JR",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "RAMON ROMERO, JR",
+     "incumbent": true,
+     "votes": 37460
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "91": {
+   "office": "STATE REPRESENTATIVE DISTRICT 91",
+   "total_votes": 62678,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "DAVID LOWE",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 52.66,
+   "runner_up": "YISAK WORKU",
+   "runner_up_party": "D",
+   "runner_up_pct": 47.34,
+   "margin_pct": 5.32,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "DAVID LOWE",
+     "incumbent": true,
+     "votes": 33009
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "YISAK WORKU",
+     "incumbent": false,
+     "votes": 29669
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "92": {
+   "office": "STATE REPRESENTATIVE DISTRICT 92",
+   "total_votes": 45565,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "SALMAN BHOJANI",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 66.94,
+   "runner_up": "JP WOODRUFF",
+   "runner_up_party": "R",
+   "runner_up_pct": 33.06,
+   "margin_pct": 33.88,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JP WOODRUFF",
+     "incumbent": false,
+     "votes": 15064
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SALMAN BHOJANI",
+     "incumbent": true,
+     "votes": 30501
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "93": {
+   "office": "STATE REPRESENTATIVE DISTRICT 93",
+   "total_votes": 77134,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ERICKA LOMICK",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 50.53,
+   "runner_up": "ALAN BLAYLOCK",
+   "runner_up_party": "R",
+   "runner_up_pct": 49.47,
+   "margin_pct": 1.06,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "ALAN BLAYLOCK",
+     "incumbent": false,
+     "votes": 38162
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ERICKA LOMICK",
+     "incumbent": false,
+     "votes": 38972
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "94": {
+   "office": "STATE REPRESENTATIVE DISTRICT 94",
+   "total_votes": 69972,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "KATIE O'BRIEN DUZAN",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 52.47,
+   "runner_up": "CHERYL BEAN",
+   "runner_up_party": "R",
+   "runner_up_pct": 47.53,
+   "margin_pct": 4.94,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CHERYL BEAN",
+     "incumbent": false,
+     "votes": 33259
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "KATIE O'BRIEN DUZAN",
+     "incumbent": false,
+     "votes": 36713
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "95": {
+   "office": "STATE REPRESENTATIVE DISTRICT 95",
+   "total_votes": 43460,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "NICOLE COLLIER",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "NICOLE COLLIER",
+     "incumbent": true,
+     "votes": 43460
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "96": {
+   "office": "STATE REPRESENTATIVE DISTRICT 96",
+   "total_votes": 74944,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "EBONY M. TURNER",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 52.73,
+   "runner_up": "ELLEN FLEISCHMANN",
+   "runner_up_party": "R",
+   "runner_up_pct": 47.27,
+   "margin_pct": 5.46,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "ELLEN FLEISCHMANN",
+     "incumbent": false,
+     "votes": 35429
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "EBONY M. TURNER",
+     "incumbent": false,
+     "votes": 39515
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "97": {
+   "office": "STATE REPRESENTATIVE DISTRICT 97",
+   "total_votes": 80531,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "BETH LLEWELLYN MCLAUGHLIN",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 50.89,
+   "runner_up": "JOHN W. MCQUEENEY",
+   "runner_up_party": "R",
+   "runner_up_pct": 49.11,
+   "margin_pct": 1.78,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JOHN W. MCQUEENEY",
+     "incumbent": true,
+     "votes": 39546
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "BETH LLEWELLYN MCLAUGHLIN",
+     "incumbent": false,
+     "votes": 40985
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "98": {
+   "office": "STATE REPRESENTATIVE DISTRICT 98",
+   "total_votes": 86439,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ARMIN MIZANI",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 59.92,
+   "runner_up": "CATE BRENNAN",
+   "runner_up_party": "D",
+   "runner_up_pct": 40.08,
+   "margin_pct": 19.84,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "ARMIN MIZANI",
+     "incumbent": false,
+     "votes": 51794
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CATE BRENNAN",
+     "incumbent": false,
+     "votes": 34645
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "99": {
+   "office": "STATE REPRESENTATIVE DISTRICT 99",
+   "total_votes": 66332,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CHARLIE GEREN",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 52.93,
+   "runner_up": "MICHELLE WINDER",
+   "runner_up_party": "D",
+   "runner_up_pct": 47.07,
+   "margin_pct": 5.86,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CHARLIE GEREN",
+     "incumbent": true,
+     "votes": 35109
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MICHELLE WINDER",
+     "incumbent": false,
+     "votes": 31223
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "100": {
+   "office": "STATE REPRESENTATIVE DISTRICT 100",
+   "total_votes": 38788,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "VENTON JONES",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 87.58,
+   "runner_up": "JORDAN SCOTT HOFFNAGLE",
+   "runner_up_party": "R",
+   "runner_up_pct": 12.42,
+   "margin_pct": 75.16,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JORDAN SCOTT HOFFNAGLE",
+     "incumbent": false,
+     "votes": 4817
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "VENTON JONES",
+     "incumbent": true,
+     "votes": 33971
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "101": {
+   "office": "STATE REPRESENTATIVE DISTRICT 101",
+   "total_votes": 46763,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "JUNIOR EZEONU",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JUNIOR EZEONU",
+     "incumbent": false,
+     "votes": 46763
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "102": {
+   "office": "STATE REPRESENTATIVE DISTRICT 102",
+   "total_votes": 45696,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ANA-MARIA RODRIGUEZ RAMOS",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 68.86,
+   "runner_up": "BONNIE ABADIE",
+   "runner_up_party": "R",
+   "runner_up_pct": 31.14,
+   "margin_pct": 37.72,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "BONNIE ABADIE",
+     "incumbent": false,
+     "votes": 14228
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ANA-MARIA RODRIGUEZ RAMOS",
+     "incumbent": true,
+     "votes": 31468
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "103": {
+   "office": "STATE REPRESENTATIVE DISTRICT 103",
+   "total_votes": 48657,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "RAFAEL ANCHIA",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 77.75,
+   "runner_up": "MELANIE MEDLEY-THOMAS",
+   "runner_up_party": "R",
+   "runner_up_pct": 22.25,
+   "margin_pct": 55.5,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MELANIE MEDLEY-THOMAS",
+     "incumbent": false,
+     "votes": 10825
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "RAFAEL ANCHIA",
+     "incumbent": true,
+     "votes": 37832
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "104": {
+   "office": "STATE REPRESENTATIVE DISTRICT 104",
+   "total_votes": 35203,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "JESSICA GONZALEZ",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JESSICA GONZALEZ",
+     "incumbent": true,
+     "votes": 35203
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "105": {
+   "office": "STATE REPRESENTATIVE DISTRICT 105",
+   "total_votes": 30270,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "TERRY MEZA",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "TERRY MEZA",
+     "incumbent": true,
+     "votes": 30270
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "106": {
+   "office": "STATE REPRESENTATIVE DISTRICT 106",
+   "total_votes": 91349,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JARED PATTERSON",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 51.54,
+   "runner_up": "JOE MAYES",
+   "runner_up_party": "D",
+   "runner_up_pct": 48.46,
+   "margin_pct": 3.08,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JARED PATTERSON",
+     "incumbent": true,
+     "votes": 47082
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JOE MAYES",
+     "incumbent": false,
+     "votes": 44267
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "107": {
+   "office": "STATE REPRESENTATIVE DISTRICT 107",
+   "total_votes": 31529,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "LINDA GARCIA",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "LINDA GARCIA",
+     "incumbent": true,
+     "votes": 31529
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "108": {
+   "office": "STATE REPRESENTATIVE DISTRICT 108",
+   "total_votes": 92306,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "MORGAN MEYER",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 56.09,
+   "runner_up": "ALLISON MITCHELL",
+   "runner_up_party": "D",
+   "runner_up_pct": 43.91,
+   "margin_pct": 12.18,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MORGAN MEYER",
+     "incumbent": true,
+     "votes": 51775
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ALLISON MITCHELL",
+     "incumbent": false,
+     "votes": 40531
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "109": {
+   "office": "STATE REPRESENTATIVE DISTRICT 109",
+   "total_votes": 64487,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "AICHA DAVIS",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 83.93,
+   "runner_up": "WILL CAMPBELL",
+   "runner_up_party": "R",
+   "runner_up_pct": 16.07,
+   "margin_pct": 67.86,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "WILL CAMPBELL",
+     "incumbent": false,
+     "votes": 10362
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "AICHA DAVIS",
+     "incumbent": true,
+     "votes": 54125
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "110": {
+   "office": "STATE REPRESENTATIVE DISTRICT 110",
+   "total_votes": 32329,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "TONI ROSE",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "TONI ROSE",
+     "incumbent": true,
+     "votes": 32329
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "111": {
+   "office": "STATE REPRESENTATIVE DISTRICT 111",
+   "total_votes": 51954,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "YVONNE DAVIS",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "YVONNE DAVIS",
+     "incumbent": true,
+     "votes": 51954
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "112": {
+   "office": "STATE REPRESENTATIVE DISTRICT 112",
+   "total_votes": 80750,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ZACH HERBERT",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 53.56,
+   "runner_up": "ANGIE CHEN BUTTON",
+   "runner_up_party": "R",
+   "runner_up_pct": 46.44,
+   "margin_pct": 7.12,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "ANGIE CHEN BUTTON",
+     "incumbent": true,
+     "votes": 37499
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ZACH HERBERT",
+     "incumbent": false,
+     "votes": 43251
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "113": {
+   "office": "STATE REPRESENTATIVE DISTRICT 113",
+   "total_votes": 55865,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "RHETTA ANDREWS BOWERS",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 67.32,
+   "runner_up": "STEPHEN W. STANLEY",
+   "runner_up_party": "R",
+   "runner_up_pct": 32.68,
+   "margin_pct": 34.64,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "STEPHEN W. STANLEY",
+     "incumbent": false,
+     "votes": 18254
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "RHETTA ANDREWS BOWERS",
+     "incumbent": true,
+     "votes": 37611
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "114": {
+   "office": "STATE REPRESENTATIVE DISTRICT 114",
+   "total_votes": 62503,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JOHN BRYANT",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 70.22,
+   "runner_up": "TIM MCDONOUGH",
+   "runner_up_party": "R",
+   "runner_up_pct": 29.78,
+   "margin_pct": 40.44,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "TIM MCDONOUGH",
+     "incumbent": false,
+     "votes": 18612
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JOHN BRYANT",
+     "incumbent": true,
+     "votes": 43891
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "115": {
+   "office": "STATE REPRESENTATIVE DISTRICT 115",
+   "total_votes": 62479,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CASSANDRA HERNANDEZ",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 64.5,
+   "runner_up": "DANNY ROSELLINI",
+   "runner_up_party": "R",
+   "runner_up_pct": 35.5,
+   "margin_pct": 29.0,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "DANNY ROSELLINI",
+     "incumbent": false,
+     "votes": 22179
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CASSANDRA HERNANDEZ",
+     "incumbent": true,
+     "votes": 40300
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "116": {
+   "office": "STATE REPRESENTATIVE DISTRICT 116",
+   "total_votes": 51754,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "TREY MARTINEZ FISCHER",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 75.79,
+   "runner_up": "RHETT ROSENQUEST SMITH",
+   "runner_up_party": "R",
+   "runner_up_pct": 24.21,
+   "margin_pct": 51.58,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "RHETT ROSENQUEST SMITH",
+     "incumbent": false,
+     "votes": 12529
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "TREY MARTINEZ FISCHER",
+     "incumbent": true,
+     "votes": 39225
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "117": {
+   "office": "STATE REPRESENTATIVE DISTRICT 117",
+   "total_votes": 64198,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "PHILIP CORTEZ",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 69.33,
+   "runner_up": "BEN MOSTYN",
+   "runner_up_party": "R",
+   "runner_up_pct": 30.67,
+   "margin_pct": 38.66,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "BEN MOSTYN",
+     "incumbent": false,
+     "votes": 19692
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "PHILIP CORTEZ",
+     "incumbent": true,
+     "votes": 44506
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "118": {
+   "office": "STATE REPRESENTATIVE DISTRICT 118",
+   "total_votes": 69048,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "KRISTIAN CARRANZA",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 61.69,
+   "runner_up": "JORGE BORREGO",
+   "runner_up_party": "R",
+   "runner_up_pct": 38.31,
+   "margin_pct": 23.38,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JORGE BORREGO",
+     "incumbent": false,
+     "votes": 26451
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "KRISTIAN CARRANZA",
+     "incumbent": false,
+     "votes": 42597
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "119": {
+   "office": "STATE REPRESENTATIVE DISTRICT 119",
+   "total_votes": 54142,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ELIZABETH 'LIZ' CAMPOS",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 72.1,
+   "runner_up": "MELVA PEREZ",
+   "runner_up_party": "R",
+   "runner_up_pct": 27.9,
+   "margin_pct": 44.2,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MELVA PEREZ",
+     "incumbent": false,
+     "votes": 15103
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ELIZABETH 'LIZ' CAMPOS",
+     "incumbent": true,
+     "votes": 39039
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "120": {
+   "office": "STATE REPRESENTATIVE DISTRICT 120",
+   "total_votes": 37296,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "BARBARA GERVIN HAWKINS",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "BARBARA GERVIN HAWKINS",
+     "incumbent": true,
+     "votes": 37296
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "121": {
+   "office": "STATE REPRESENTATIVE DISTRICT 121",
+   "total_votes": 85066,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ZACK DUNN",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 54.06,
+   "runner_up": "MARC LAHOOD",
+   "runner_up_party": "R",
+   "runner_up_pct": 45.94,
+   "margin_pct": 8.12,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MARC LAHOOD",
+     "incumbent": true,
+     "votes": 39076
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ZACK DUNN",
+     "incumbent": false,
+     "votes": 45990
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "122": {
+   "office": "STATE REPRESENTATIVE DISTRICT 122",
+   "total_votes": 98534,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "MARK DORAZIO",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 50.9,
+   "runner_up": "SHELLY NICKELS",
+   "runner_up_party": "D",
+   "runner_up_pct": 49.1,
+   "margin_pct": 1.8,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MARK DORAZIO",
+     "incumbent": true,
+     "votes": 50153
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SHELLY NICKELS",
+     "incumbent": false,
+     "votes": 48381
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "123": {
+   "office": "STATE REPRESENTATIVE DISTRICT 123",
+   "total_votes": 44129,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "DIEGO BERNAL",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "DIEGO BERNAL",
+     "incumbent": true,
+     "votes": 44129
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "124": {
+   "office": "STATE REPRESENTATIVE DISTRICT 124",
+   "total_votes": 43949,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JOSEY GARCIA",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 73.19,
+   "runner_up": "SYLVIA SOTO",
+   "runner_up_party": "R",
+   "runner_up_pct": 26.81,
+   "margin_pct": 46.38,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "SYLVIA SOTO",
+     "incumbent": false,
+     "votes": 11781
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JOSEY GARCIA",
+     "incumbent": true,
+     "votes": 32168
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "125": {
+   "office": "STATE REPRESENTATIVE DISTRICT 125",
+   "total_votes": 66702,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ADRIAN REYNA",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 67.53,
+   "runner_up": "RICARDO 'RICK' MARTINEZ",
+   "runner_up_party": "R",
+   "runner_up_pct": 32.47,
+   "margin_pct": 35.06,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "RICARDO 'RICK' MARTINEZ",
+     "incumbent": false,
+     "votes": 21656
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ADRIAN REYNA",
+     "incumbent": false,
+     "votes": 45046
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "126": {
+   "office": "STATE REPRESENTATIVE DISTRICT 126",
+   "total_votes": 67687,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "STEFANIE BORD",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 50.2,
+   "runner_up": "STAN STANART",
+   "runner_up_party": "R",
+   "runner_up_pct": 49.8,
+   "margin_pct": 0.4,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "STAN STANART",
+     "incumbent": false,
+     "votes": 33711
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "STEFANIE BORD",
+     "incumbent": false,
+     "votes": 33976
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "127": {
+   "office": "STATE REPRESENTATIVE DISTRICT 127",
+   "total_votes": 79474,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "MICHELLE WILLIAMS",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 51.17,
+   "runner_up": "CHARLES CUNNINGHAM",
+   "runner_up_party": "R",
+   "runner_up_pct": 48.83,
+   "margin_pct": 2.34,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CHARLES CUNNINGHAM",
+     "incumbent": true,
+     "votes": 38810
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MICHELLE WILLIAMS",
+     "incumbent": false,
+     "votes": 40664
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "128": {
+   "office": "STATE REPRESENTATIVE DISTRICT 128",
+   "total_votes": 54634,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "TOM BUTLER",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 57.19,
+   "runner_up": "DESIREE KLAUS",
+   "runner_up_party": "D",
+   "runner_up_pct": 42.81,
+   "margin_pct": 14.38,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "TOM BUTLER",
+     "incumbent": false,
+     "votes": 31245
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "DESIREE KLAUS",
+     "incumbent": false,
+     "votes": 23389
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "129": {
+   "office": "STATE REPRESENTATIVE DISTRICT 129",
+   "total_votes": 74150,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "SCOTT BOWEN",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 50.56,
+   "runner_up": "ALBERT WITTLIFF",
+   "runner_up_party": "D",
+   "runner_up_pct": 49.44,
+   "margin_pct": 1.12,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "SCOTT BOWEN",
+     "incumbent": false,
+     "votes": 37491
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ALBERT WITTLIFF",
+     "incumbent": false,
+     "votes": 36659
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "130": {
+   "office": "STATE REPRESENTATIVE DISTRICT 130",
+   "total_votes": 79720,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "TOM OLIVERSON",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 58.56,
+   "runner_up": "BRETT ROBINSON",
+   "runner_up_party": "D",
+   "runner_up_pct": 41.44,
+   "margin_pct": 17.12,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "TOM OLIVERSON",
+     "incumbent": false,
+     "votes": 46688
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "BRETT ROBINSON",
+     "incumbent": false,
+     "votes": 33032
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "131": {
+   "office": "STATE REPRESENTATIVE DISTRICT 131",
+   "total_votes": 42438,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "STACI CHILDS",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 85.39,
+   "runner_up": "SCOTT WHITMARSH",
+   "runner_up_party": "R",
+   "runner_up_pct": 14.61,
+   "margin_pct": 70.78,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "SCOTT WHITMARSH",
+     "incumbent": false,
+     "votes": 6200
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "STACI CHILDS",
+     "incumbent": false,
+     "votes": 36238
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "132": {
+   "office": "STATE REPRESENTATIVE DISTRICT 132",
+   "total_votes": 84563,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "SARA MCGEE",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 53.8,
+   "runner_up": "MIKE SCHOFIELD",
+   "runner_up_party": "R",
+   "runner_up_pct": 46.2,
+   "margin_pct": 7.6,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MIKE SCHOFIELD",
+     "incumbent": true,
+     "votes": 39065
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SARA MCGEE",
+     "incumbent": false,
+     "votes": 45498
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "133": {
+   "office": "STATE REPRESENTATIVE DISTRICT 133",
+   "total_votes": 66937,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "MANO DEAYALA",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 53.1,
+   "runner_up": "JOSH WALLENSTEIN",
+   "runner_up_party": "D",
+   "runner_up_pct": 46.9,
+   "margin_pct": 6.2,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MANO DEAYALA",
+     "incumbent": true,
+     "votes": 35546
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JOSH WALLENSTEIN",
+     "incumbent": false,
+     "votes": 31391
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "134": {
+   "office": "STATE REPRESENTATIVE DISTRICT 134",
+   "total_votes": 89522,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ANN JOHNSON",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 66.81,
+   "runner_up": "MIKE MICHNA",
+   "runner_up_party": "R",
+   "runner_up_pct": 33.19,
+   "margin_pct": 33.62,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MIKE MICHNA",
+     "incumbent": false,
+     "votes": 29712
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ANN JOHNSON",
+     "incumbent": true,
+     "votes": 59810
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "135": {
+   "office": "STATE REPRESENTATIVE DISTRICT 135",
+   "total_votes": 55994,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ODUS E. EVBAGHARU",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 67.38,
+   "runner_up": "LIZ RAMOS",
+   "runner_up_party": "R",
+   "runner_up_pct": 32.62,
+   "margin_pct": 34.76,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "LIZ RAMOS",
+     "incumbent": false,
+     "votes": 18267
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ODUS E. EVBAGHARU",
+     "incumbent": false,
+     "votes": 37727
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "136": {
+   "office": "STATE REPRESENTATIVE DISTRICT 136",
+   "total_votes": 67323,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JOHN H. BUCY, III",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 70.08,
+   "runner_up": "THEODORE SCHRAMM",
+   "runner_up_party": "R",
+   "runner_up_pct": 29.92,
+   "margin_pct": 40.16,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "THEODORE SCHRAMM",
+     "incumbent": false,
+     "votes": 20143
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JOHN H. BUCY, III",
+     "incumbent": true,
+     "votes": 47180
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "137": {
+   "office": "STATE REPRESENTATIVE DISTRICT 137",
+   "total_votes": 25907,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "GENE WU",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 70.35,
+   "runner_up": "HELEN ZHOU",
+   "runner_up_party": "R",
+   "runner_up_pct": 29.65,
+   "margin_pct": 40.7,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "HELEN ZHOU",
+     "incumbent": false,
+     "votes": 7682
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "GENE WU",
+     "incumbent": true,
+     "votes": 18225
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "138": {
+   "office": "STATE REPRESENTATIVE DISTRICT 138",
+   "total_votes": 65955,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "TYLER SMITH",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 51.92,
+   "runner_up": "LACEY HULL",
+   "runner_up_party": "R",
+   "runner_up_pct": 48.08,
+   "margin_pct": 3.84,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "LACEY HULL",
+     "incumbent": true,
+     "votes": 31713
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "TYLER SMITH",
+     "incumbent": false,
+     "votes": 34242
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "139": {
+   "office": "STATE REPRESENTATIVE DISTRICT 139",
+   "total_votes": 55986,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CHARLENE WARD JOHNSON",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 78.27,
+   "runner_up": "KYLE HARDING",
+   "runner_up_party": "R",
+   "runner_up_pct": 21.73,
+   "margin_pct": 56.54,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "KYLE HARDING",
+     "incumbent": false,
+     "votes": 12168
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CHARLENE WARD JOHNSON",
+     "incumbent": true,
+     "votes": 43818
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "140": {
+   "office": "STATE REPRESENTATIVE DISTRICT 140",
+   "total_votes": 29841,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ARMANDO LUCIO WALLE",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 81.23,
+   "runner_up": "LAURA GARCIA DELEON",
+   "runner_up_party": "R",
+   "runner_up_pct": 18.77,
+   "margin_pct": 62.46,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "LAURA GARCIA DELEON",
+     "incumbent": false,
+     "votes": 5602
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ARMANDO LUCIO WALLE",
+     "incumbent": true,
+     "votes": 24239
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "141": {
+   "office": "STATE REPRESENTATIVE DISTRICT 141",
+   "total_votes": 36179,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "SENFRONIA THOMPSON",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 86.95,
+   "runner_up": "JULIE HUNT",
+   "runner_up_party": "R",
+   "runner_up_pct": 13.05,
+   "margin_pct": 73.9,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JULIE HUNT",
+     "incumbent": false,
+     "votes": 4722
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SENFRONIA THOMPSON",
+     "incumbent": true,
+     "votes": 31457
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "142": {
+   "office": "STATE REPRESENTATIVE DISTRICT 142",
+   "total_votes": 49089,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "HAROLD V. DUTTON, JR",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 80.91,
+   "runner_up": "HEIDI HALL",
+   "runner_up_party": "R",
+   "runner_up_pct": 19.09,
+   "margin_pct": 61.82,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "HEIDI HALL",
+     "incumbent": false,
+     "votes": 9373
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "HAROLD V. DUTTON, JR",
+     "incumbent": true,
+     "votes": 39716
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "143": {
+   "office": "STATE REPRESENTATIVE DISTRICT 143",
+   "total_votes": 34844,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ANA HERNANDEZ",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 77.78,
+   "runner_up": "FRANK SALAZAR",
+   "runner_up_party": "R",
+   "runner_up_pct": 22.22,
+   "margin_pct": 55.56,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "FRANK SALAZAR",
+     "incumbent": false,
+     "votes": 7743
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ANA HERNANDEZ",
+     "incumbent": true,
+     "votes": 27101
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "144": {
+   "office": "STATE REPRESENTATIVE DISTRICT 144",
+   "total_votes": 37291,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "MARY ANN PEREZ",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 70.3,
+   "runner_up": "DAVID FLORES",
+   "runner_up_party": "R",
+   "runner_up_pct": 29.7,
+   "margin_pct": 40.6,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "DAVID FLORES",
+     "incumbent": false,
+     "votes": 11077
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "MARY ANN PEREZ",
+     "incumbent": true,
+     "votes": 26214
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "145": {
+   "office": "STATE REPRESENTATIVE DISTRICT 145",
+   "total_votes": 55877,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CHRISTINA MORALES",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 77.57,
+   "runner_up": "INOCENSIA MORENO",
+   "runner_up_party": "R",
+   "runner_up_pct": 22.43,
+   "margin_pct": 55.14,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "INOCENSIA MORENO",
+     "incumbent": false,
+     "votes": 12532
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "CHRISTINA MORALES",
+     "incumbent": true,
+     "votes": 43345
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "146": {
+   "office": "STATE REPRESENTATIVE DISTRICT 146",
+   "total_votes": 51496,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "LAUREN ASHLEY SIMMONS",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 83.08,
+   "runner_up": "ALEXANDRIA NICOLE BUTLER",
+   "runner_up_party": "R",
+   "runner_up_pct": 16.92,
+   "margin_pct": 66.16,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "ALEXANDRIA NICOLE BUTLER",
+     "incumbent": false,
+     "votes": 8714
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "LAUREN ASHLEY SIMMONS",
+     "incumbent": true,
+     "votes": 42782
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "147": {
+   "office": "STATE REPRESENTATIVE DISTRICT 147",
+   "total_votes": 60033,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JOLANDA JONES",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 84.29,
+   "runner_up": "THEODIS DANIEL",
+   "runner_up_party": "R",
+   "runner_up_pct": 15.71,
+   "margin_pct": 68.58,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "THEODIS DANIEL",
+     "incumbent": false,
+     "votes": 9432
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JOLANDA JONES",
+     "incumbent": true,
+     "votes": 50601
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "148": {
+   "office": "STATE REPRESENTATIVE DISTRICT 148",
+   "total_votes": 47562,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "PENNY MORALES SHAW",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 67.71,
+   "runner_up": "AMANDA LABRIE",
+   "runner_up_party": "R",
+   "runner_up_pct": 32.29,
+   "margin_pct": 35.42,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "AMANDA LABRIE",
+     "incumbent": false,
+     "votes": 15360
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "PENNY MORALES SHAW",
+     "incumbent": true,
+     "votes": 32202
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "149": {
+   "office": "STATE REPRESENTATIVE DISTRICT 149",
+   "total_votes": 42031,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "DARLENE BREAUX",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 68.52,
+   "runner_up": "DAVE BENNETT",
+   "runner_up_party": "R",
+   "runner_up_pct": 31.48,
+   "margin_pct": 37.04,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "DAVE BENNETT",
+     "incumbent": false,
+     "votes": 13232
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "DARLENE BREAUX",
+     "incumbent": false,
+     "votes": 28799
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "150": {
+   "office": "STATE REPRESENTATIVE DISTRICT 150",
+   "total_votes": 68701,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "A'YONNA KELLUM",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 50.6,
+   "runner_up": "VALOREE SWANSON",
+   "runner_up_party": "R",
+   "runner_up_pct": 49.4,
+   "margin_pct": 1.2,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "VALOREE SWANSON",
+     "incumbent": true,
+     "votes": 33935
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "A'YONNA KELLUM",
+     "incumbent": false,
+     "votes": 34766
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  }
+ },
+ "state_senate": {
+  "1": {
+   "office": "STATE SENATOR, DISTRICT 1",
+   "total_votes": 320567,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "BRYAN HUGHES",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 71.61,
+   "runner_up": "LATICIA AMBROZ",
+   "runner_up_party": "D",
+   "runner_up_pct": 28.39,
+   "margin_pct": 43.22,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "BRYAN HUGHES",
+     "incumbent": true,
+     "votes": 229545
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "LATICIA AMBROZ",
+     "incumbent": false,
+     "votes": 91022
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "2": {
+   "office": "STATE SENATOR, DISTRICT 2",
+   "total_votes": 351187,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "BOB HALL",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 51.36,
+   "runner_up": "KEENEN COLBERT",
+   "runner_up_party": "D",
+   "runner_up_pct": 48.64,
+   "margin_pct": 2.72,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "BOB HALL",
+     "incumbent": true,
+     "votes": 180363
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "KEENEN COLBERT",
+     "incumbent": false,
+     "votes": 170824
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "3": {
+   "office": "STATE SENATOR, DISTRICT 3",
+   "total_votes": 304904,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "TRENT ASHBY",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 69.49,
+   "runner_up": "BOBBY TILLMAN",
+   "runner_up_party": "D",
+   "runner_up_pct": 30.51,
+   "margin_pct": 38.98,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "TRENT ASHBY",
+     "incumbent": false,
+     "votes": 211888
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "BOBBY TILLMAN",
+     "incumbent": false,
+     "votes": 93016
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "4": {
+   "office": "STATE SENATOR, DISTRICT 4",
+   "total_votes": 352547,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "BRETT W. LIGON",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 58.3,
+   "runner_up": "RON C. ANGELETTI",
+   "runner_up_party": "D",
+   "runner_up_pct": 41.7,
+   "margin_pct": 16.6,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "BRETT W. LIGON",
+     "incumbent": true,
+     "votes": 205530
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "RON C. ANGELETTI",
+     "incumbent": false,
+     "votes": 147017
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "5": {
+   "office": "STATE SENATOR, DISTRICT 5",
+   "total_votes": 371292,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CHARLES SCHWERTNER",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 53.3,
+   "runner_up": "PAUL THOMASSON",
+   "runner_up_party": "D",
+   "runner_up_pct": 46.7,
+   "margin_pct": 6.6,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CHARLES SCHWERTNER",
+     "incumbent": true,
+     "votes": 197912
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "PAUL THOMASSON",
+     "incumbent": false,
+     "votes": 173380
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "9": {
+   "office": "STATE SENATOR, DISTRICT 9",
+   "total_votes": 341999,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "TAYLOR REHMET",
+   "winner_party": "D",
+   "winner_incumbent": false,
+   "winner_pct": 51.25,
+   "runner_up": "LEIGH WAMBSGANSS",
+   "runner_up_party": "R",
+   "runner_up_pct": 48.75,
+   "margin_pct": 2.5,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "LEIGH WAMBSGANSS",
+     "incumbent": false,
+     "votes": 166711
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "TAYLOR REHMET",
+     "incumbent": false,
+     "votes": 175288
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "11": {
+   "office": "STATE SENATOR, DISTRICT 11",
+   "total_votes": 339712,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "DENNIS PAUL",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 51.5,
+   "runner_up": "SHANNON DICELY",
+   "runner_up_party": "D",
+   "runner_up_pct": 48.5,
+   "margin_pct": 3.0,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "DENNIS PAUL",
+     "incumbent": false,
+     "votes": 174935
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "SHANNON DICELY",
+     "incumbent": false,
+     "votes": 164777
+    }
+   ],
+   "competitiveness_2026": "Toss Up"
+  },
+  "13": {
+   "office": "STATE SENATOR, DISTRICT 13",
+   "total_votes": 202234,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 1,
+   "winner": "BORRIS L. MILES",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 100.0,
+   "runner_up": null,
+   "margin_pct": 100.0,
+   "unopposed": true,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "BORRIS L. MILES",
+     "incumbent": true,
+     "votes": 202234
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "18": {
+   "office": "STATE SENATOR, DISTRICT 18",
+   "total_votes": 361218,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "LOIS W. KOLKHORST",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 54.3,
+   "runner_up": "ERICA GILLUM",
+   "runner_up_party": "D",
+   "runner_up_pct": 45.7,
+   "margin_pct": 8.6,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "LOIS W. KOLKHORST",
+     "incumbent": true,
+     "votes": 196125
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ERICA GILLUM",
+     "incumbent": false,
+     "votes": 165093
+    }
+   ],
+   "competitiveness_2026": "Competitive"
+  },
+  "19": {
+   "office": "STATE SENATOR, DISTRICT 19",
+   "total_votes": 279369,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "ROLAND GUTIERREZ",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 63.98,
+   "runner_up": "MARCUS CARDENAS",
+   "runner_up_party": "R",
+   "runner_up_pct": 36.02,
+   "margin_pct": 27.96,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "MARCUS CARDENAS",
+     "incumbent": false,
+     "votes": 100630
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "ROLAND GUTIERREZ",
+     "incumbent": true,
+     "votes": 178739
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "21": {
+   "office": "STATE SENATOR, DISTRICT 21",
+   "total_votes": 272243,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JUDITH ZAFFIRINI",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 69.08,
+   "runner_up": "JULIE DAHLBERG",
+   "runner_up_party": "R",
+   "runner_up_pct": 30.92,
+   "margin_pct": 38.16,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "JULIE DAHLBERG",
+     "incumbent": false,
+     "votes": 84190
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JUDITH ZAFFIRINI",
+     "incumbent": true,
+     "votes": 188053
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "22": {
+   "office": "STATE SENATOR, DISTRICT 22",
+   "total_votes": 333044,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "DAVID COOK",
+   "winner_party": "R",
+   "winner_incumbent": false,
+   "winner_pct": 55.98,
+   "runner_up": "AMY MARTINEZ-SALAS",
+   "runner_up_party": "D",
+   "runner_up_pct": 44.02,
+   "margin_pct": 11.96,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "DAVID COOK",
+     "incumbent": false,
+     "votes": 186433
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "AMY MARTINEZ-SALAS",
+     "incumbent": false,
+     "votes": 146611
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "24": {
+   "office": "STATE SENATOR, DISTRICT 24",
+   "total_votes": 339080,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "PETE FLORES",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 56.64,
+   "runner_up": "JOE PAZ HERRERA",
+   "runner_up_party": "D",
+   "runner_up_pct": 43.36,
+   "margin_pct": 13.28,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "PETE FLORES",
+     "incumbent": true,
+     "votes": 192054
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JOE PAZ HERRERA",
+     "incumbent": false,
+     "votes": 147026
+    }
+   ],
+   "competitiveness_2026": "Leaning"
+  },
+  "26": {
+   "office": "STATE SENATOR, DISTRICT 26",
+   "total_votes": 213318,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "JOSE MENENDEZ",
+   "winner_party": "D",
+   "winner_incumbent": true,
+   "winner_pct": 84.07,
+   "runner_up": "JULIÁN VILLARREAL",
+   "runner_up_party": "G",
+   "runner_up_pct": 15.93,
+   "margin_pct": 68.14,
+   "candidates": [
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JOSE MENENDEZ",
+     "incumbent": true,
+     "votes": 179332
+    },
+    {
+     "party_raw": "GREEN",
+     "party": "G",
+     "name": "JULIÁN VILLARREAL",
+     "incumbent": false,
+     "votes": 33986
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "28": {
+   "office": "STATE SENATOR, DISTRICT 28",
+   "total_votes": 277121,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "CHARLES PERRY",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 69.71,
+   "runner_up": "RILEY RODRIQUEZ",
+   "runner_up_party": "D",
+   "runner_up_pct": 30.29,
+   "margin_pct": 39.42,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "CHARLES PERRY",
+     "incumbent": true,
+     "votes": 193190
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "RILEY RODRIQUEZ",
+     "incumbent": false,
+     "votes": 83931
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  },
+  "31": {
+   "office": "STATE SENATOR, DISTRICT 31",
+   "total_votes": 223511,
+   "polling": "Polling Locations Reporting: 100%",
+   "n_candidates": 2,
+   "winner": "KEVIN SPARKS",
+   "winner_party": "R",
+   "winner_incumbent": true,
+   "winner_pct": 73.15,
+   "runner_up": "JOHN BETANCOURT",
+   "runner_up_party": "D",
+   "runner_up_pct": 26.85,
+   "margin_pct": 46.3,
+   "candidates": [
+    {
+     "party_raw": "REPUBLICAN",
+     "party": "R",
+     "name": "KEVIN SPARKS",
+     "incumbent": true,
+     "votes": 163490
+    },
+    {
+     "party_raw": "DEMOCRATIC",
+     "party": "D",
+     "name": "JOHN BETANCOURT",
+     "incumbent": false,
+     "votes": 60021
+    }
+   ],
+   "competitiveness_2026": "Safe"
+  }
+ }
+}

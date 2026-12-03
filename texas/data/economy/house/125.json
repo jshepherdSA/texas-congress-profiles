@@ -1,0 +1,154 @@
+{
+ "chamber": "House",
+ "district": 125,
+ "summary_level": "620",
+ "acs_dataset": "acs5",
+ "acs_vintage": "2024",
+ "employment": {
+  "population_16_plus": 160313,
+  "in_labor_force": 105080,
+  "labor_force_participation_pct": 65.5,
+  "employed": 97749,
+  "unemployed": 6316,
+  "unemployment_rate_pct": 6.1,
+  "armed_forces": 1015,
+  "not_in_labor_force": 55233,
+  "unemployment_note": "Share of the civilian labor force, the ACS definition. Not comparable with the state monthly rate from BLS."
+ },
+ "class_of_worker": {
+  "civilian_employed_16_plus": 97749,
+  "categories": [
+   {
+    "label": "Private sector",
+    "estimate": 75089,
+    "pct": 76.8
+   },
+   {
+    "label": "Government",
+    "estimate": 16404,
+    "pct": 16.8
+   },
+   {
+    "label": "Self-employed, unincorporated",
+    "estimate": 6056,
+    "pct": 6.2
+   },
+   {
+    "label": "Unpaid family workers",
+    "estimate": 200,
+    "pct": 0.2
+   }
+  ]
+ },
+ "commuting": {
+  "workers_16_plus": 96189,
+  "mean_travel_time_minutes": 27.2,
+  "mean_travel_time_basis": "Workers who did not work at home (B08012 universe)",
+  "modes": [
+   {
+    "label": "Drove alone",
+    "estimate": 66302,
+    "pct": 68.9
+   },
+   {
+    "label": "Carpooled",
+    "estimate": 11692,
+    "pct": 12.2
+   },
+   {
+    "label": "Public transportation",
+    "estimate": 1406,
+    "pct": 1.5
+   },
+   {
+    "label": "Walked",
+    "estimate": 1454,
+    "pct": 1.5
+   },
+   {
+    "label": "Bicycle, motorcycle, taxi or other",
+    "estimate": 1594,
+    "pct": 1.7
+   },
+   {
+    "label": "Worked from home",
+    "estimate": 13741,
+    "pct": 14.3
+   }
+  ]
+ },
+ "housing": {
+  "occupied_units": 71481,
+  "owner_occupied": 46834,
+  "renter_occupied": 24647,
+  "owner_occupied_pct": 65.5,
+  "median_home_value": 245400,
+  "median_gross_rent": 1344,
+  "suppressed": []
+ },
+ "veterans": {
+  "civilian_population_18_plus": 153005,
+  "veterans": 14788,
+  "veteran_pct": 9.7
+ },
+ "households": {
+  "total": 71481,
+  "family": 49463,
+  "married_couple": 32514,
+  "other_family": 16949,
+  "nonfamily": 22018,
+  "living_alone": 17550,
+  "family_pct": 69.2,
+  "living_alone_pct": 24.6
+ },
+ "source": "U.S. Census Bureau, American Community Survey 2024 5-Year Estimates, tables B23025, B24080, B08301, B08012, B08013, B25003, B25077, B25064, B21001, B11001",
+ "raw_variables": {
+  "B23025_001E": "160313",
+  "B23025_002E": "105080",
+  "B23025_003E": "104065",
+  "B23025_004E": "97749",
+  "B23025_005E": "6316",
+  "B23025_006E": "1015",
+  "B23025_007E": "55233",
+  "B24080_001E": "97749",
+  "B24080_003E": "37816",
+  "B24080_006E": "2079",
+  "B24080_007E": "3488",
+  "B24080_008E": "1342",
+  "B24080_009E": "2483",
+  "B24080_010E": "4206",
+  "B24080_011E": "178",
+  "B24080_013E": "30985",
+  "B24080_016E": "4209",
+  "B24080_017E": "5599",
+  "B24080_018E": "1980",
+  "B24080_019E": "1512",
+  "B24080_020E": "1850",
+  "B24080_021E": "22",
+  "B08301_001E": "96189",
+  "B08301_003E": "66302",
+  "B08301_004E": "11692",
+  "B08301_010E": "1406",
+  "B08301_017E": "82",
+  "B08301_018E": "116",
+  "B08301_019E": "1454",
+  "B08301_020E": "1088",
+  "B08301_021E": "13741",
+  "B08301_016E": "308",
+  "B08012_001E": "82448",
+  "B08013_001E": "2245890",
+  "B25003_001E": "71481",
+  "B25003_002E": "46834",
+  "B25003_003E": "24647",
+  "B25077_001E": "245400",
+  "B25064_001E": "1344",
+  "B21001_001E": "153005",
+  "B21001_002E": "14788",
+  "B11001_001E": "71481",
+  "B11001_002E": "49463",
+  "B11001_003E": "32514",
+  "B11001_004E": "16949",
+  "B11001_007E": "22018",
+  "B11001_008E": "17550"
+ }
+}

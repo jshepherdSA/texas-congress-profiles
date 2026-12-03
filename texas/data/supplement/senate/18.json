@@ -1,0 +1,25 @@
+{
+ "chamber": "Senate",
+ "district": 18,
+ "acs_vintage": "2024",
+ "acs_dataset": "acs5",
+ "median_age": 37.1,
+ "housing_cost_burden": {
+  "households_with_cost_ratio_computed": 344541,
+  "burdened_30pct_or_more": 101110,
+  "burdened_pct": 29.3,
+  "owner_burdened": 58549,
+  "renter_burdened": 42561,
+  "excluded_not_computed": 10581,
+  "definition": "Share of households paying 30% or more of household income on housing costs. Households whose ratio the Census could not compute are excluded from the denominator, not counted as unburdened.",
+  "table": "B25106"
+ },
+ "density": {
+  "population": 1018458,
+  "land_area_sq_mi": 11412.69,
+  "water_area_sq_mi": 956.88,
+  "people_per_sq_mi": 89.2,
+  "basis": "Land area is the Census Bureau's official figure (2024 Gazetteer), water excluded; density is total population divided by that land area.",
+  "source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/"
+ }
+}

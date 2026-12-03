@@ -1,5 +1,12 @@
 # Legislative profiles
 
+> **December 2026 — rebuilt for the 90th Legislature.** The site covers all 181
+> seats, not the 78 TACA target-committee members. Membership is the official
+> 90th roster; district data carries forward because state legislative
+> boundaries did not change for 2026. Committee assignments, leadership, staff
+> and the incoming members' voting records do not exist yet and are shown as
+> pending. The 89th build is preserved under `_archive/profiles-89th/`.
+
 Two things live here: the **live Texas site**, and the **reusable skill** that
 built it, now also applied to Kentucky. The repo is split by state so the two
 never get confused again.
@@ -8,7 +15,9 @@ never get confused again.
 
 | Path | What it is | Deployed? |
 | --- | --- | --- |
-| `index.html` | The entire Texas site: markup, styles, data and behavior in one file | **yes** |
+| `index.html` | The neutral Texas site (`/`): markup, styles and behavior in one file | **yes** |
+| `taca/index.html` | The TACA client page (`/taca`). **Generated** from `index.html`; never edit by hand | **yes** |
+| `clients/<slug>/` | Each client's config, logo and profile layer. See Client pages | **yes** |
 | `vercel.json`, `favicon*`, `apple-touch-icon.png` | Static hosting config and icons | **yes** |
 | `texas/data/` | The Texas source data. `geo/` is the only part the page loads at runtime | partly |
 | `texas/pdf-profiles/`, `texas/RESEARCH_GUIDE.md` | Standalone PDF profiles and the Texas field guide | no |
@@ -26,7 +35,9 @@ committed is publicly fetchable at the site's URL.**
 
 ## Local preview
 
-Open `index.html` directly in a browser, or serve it:
+**A web server is required.** Profile content is fetched at runtime, so opening
+`index.html` straight from the file system shows the shell and an explanatory
+message, not the site.
 
 ```bash
 python3 -m http.server 8000
@@ -45,7 +56,46 @@ Because the repo root is served directly, anything committed is publicly
 fetchable at that URL. Working data and internal notes are deliberately left
 untracked for that reason — see Data sources.
 
-`/taca_profiles.html` (the file's previous name) permanently redirects to `/`.
+`/taca_profiles.html` (the TACA site's original address) permanently redirects to `/taca`.
+
+## Client pages
+
+`/` is the neutral site. Each advocacy client gets a copy at `/<slug>` (TACA: `/taca`)
+that adds that client's analysis on top of the neutral profiles.
+
+| Path | What it is |
+| --- | --- |
+| `clients/<slug>/config.json` | Client name, page title, logo path, and the committees the client tracks |
+| `clients/<slug>/logo.jpg` | Header logo |
+| `clients/<slug>/profiles/<chamber>-<district>.json` | The client layer for each profile |
+| `<slug>/index.html` | **Generated** by `skill/scripts/build_client_pages.py`. Never edit by hand |
+
+**What goes where.** The four sections the platform document files under "Client
+Specific Analysis" (Industry Locations, Voting Record Analysis, Community Climate,
+Strategic Relevance) live only in the client layer. Everything else is neutral and
+lives in `texas/data/profiles/`. When a client page opens a profile, a client section
+replaces the neutral section with the same title, or slots into its place in the
+canonical order.
+
+**Neutral text that named TACA.** 54 hand-written neutral sections were originally
+written as TACA research. The neutral copy drops only the clause or sentence that
+names TACA (nothing is reworded) and carries a note saying it was adapted; the TACA
+layer keeps the original. Every cut is listed in `_archive/generic-removals-review.md`.
+Many neutral sections still use construction-materials framing without naming TACA.
+A neutral rewrite of those sections is pending.
+
+**Rebuild client pages after any change to `index.html`:**
+
+```bash
+python3 skill/scripts/build_client_pages.py --write
+```
+
+To add a client: copy `clients/taca/config.json` to `clients/<slug>/`, add the logo
+and the profile layer, then run the build.
+
+**Access.** Client pages are public addresses with a `noindex` tag, not a login.
+Anyone with the address can open them, and the files under `clients/` can be
+fetched directly.
 
 ## Data sources
 
@@ -53,6 +103,52 @@ Every profile section is pre-rendered HTML inlined into the `LEGISLATORS`
 array in `index.html`. Nothing is fetched at runtime. The tables below record
 what each of the two newest sections was built from, and when it was captured,
 so it does not have to be reconstructed later.
+
+### Pre-push audit, 3 December 2026
+
+Every figure on both sites was re-checked against its official source with code
+written separately from the build (`skill/scripts/audit/`).
+
+| Area | Check | Result |
+| --- | --- | --- |
+| Census figures | 49,956 stored values vs a fresh Census API pull; 16,652 derived figures recomputed | 0 errors |
+| Displayed data numbers | 22,381 numbers traced to a verified source value | 0 untraceable |
+| Land area, density | vs Census 2024 Gazetteer | **Fixed**: polygons counted water as land (up to 122% too large). Now official land area |
+| Population centers, counties | vs Texas Legislative Council Red-125 / Red-150 | **Fixed**: block-group estimates (some summed past 100%) replaced by exact 2020 counts |
+| Election and presidential tables | 1,236 rows vs raw Council files | **Fixed**: double rounding (0.1 errors); now rounded once from vote counts |
+| 2026 results | 166 races vs the live SoS page | 0 errors |
+| Member names | 179 vs Texas Legislature Online | **Fixed**: 39 names (accents, nicknames, casing) |
+| Staff | 389 people, 135 offices vs TXDirectory and HRO | 0 errors |
+| TACA voting records | 1,604 rows; House vs TLO record votes and the House Journal | **Fixed**: 5 Senate rows misread from the journal (NO shown on 31-0 votes) |
+
+**Hand-written write-ups are held back.** Biography, District Overview and Key Issues
+(both sites) and TACA's Community Climate, Industry Locations and Strategic Relevance
+came from the earlier build. The audit found wrong facts in 30 profiles, including
+descriptions of the wrong district (HD 115, HD 87, HD 146), so every one now shows a
+"Being verified" note (decision: Jas, 3 Dec 2026). The originals are saved in
+`_archive/writeups-held-back-2026-12-03/` for a verified rewrite.
+
+### Election Results and Presidential Result (sections 4 and 5), all 181 profiles
+
+Rebuilt 3 December 2026 from official sources only, by `skill/scripts/build_election_history.py`
+and `skill/scripts/render_elections.py`. Derived data: `texas/data/elections/history-2020-2024.json`.
+Raw downloads are kept in `texas/data/elections/_tlc/` (not committed).
+
+| Data | Source |
+| --- | --- |
+| 2026 district races | Texas Secretary of State results page, last updated 4 Nov 2026 (`2026-general.json`). The state canvass can adjust totals slightly |
+| 2022 and 2024 district races | Texas Legislative Council precinct returns (data.capitol.texas.gov, 2022 and 2024 General), summed per district |
+| President 2020 and 2024, U.S. Senate 2024, Governor 2022 by district | Texas Legislative Council Red-206 election analysis for PLANH2316 and PLANS2168. 2020 is re-tabulated onto the current lines |
+| Registration and turnout | Same Red-206 reports |
+
+The Council publishes candidates by surname. A winner is shown in full and marked as the
+current member, or as the seat's 89th-Legislature holder, only when surname and party
+both match; two checked exceptions are listed in `render_elections.py` (HD 79 ballot
+name, SD 7 spelling in the Council's files). Spot checks against Ballotpedia: HD 118 2022
+and 2024 match exactly; SD 27 differs by up to 8 votes, as the Council's caveat allows.
+The earlier hand-written presidential text carried estimated figures, 27 of them off by
+3 or more points; it was replaced on both sites and is listed with the official figures
+in `_archive/presidential-text-replaced-review.md`.
 
 ### Voting Record Analysis (section 12) — all 78 profiles
 
@@ -75,22 +171,26 @@ Impact tags are assessed against TACA's published objectives and are **not**
 statements of TACA's position on any bill. TACA published no bill-level
 positions for the 89th.
 
-### Staff Directory (section 14) — all 78 profiles
+### Staff Directory (section 14) — 90th Legislature
 
 | Source | Used for | Captured |
 | --- | --- | --- |
-| [HRO Focus Report 89-5, "Legislative Staff"](https://hro.house.texas.gov/pdf/focus/staff89interim.pdf) | Capitol room, office phone and staff for both chambers | Published Jan 2026; read 27 Aug 2026 |
-| `senate.texas.gov/members/dNN/staff.php` | Full live rosters — **exists for SD 2, 6 and 25 only** | 27 Aug 2026 |
-| `senate.texas.gov/member.php?d=NN` | District director names — published for SD 7 and 28 only | 27 Aug 2026 |
+| TXDirectory public-access snapshots, House and Senate | Staff names, titles, office, phone for the 135 members returning to the same seat | Compiled 1 Dec 2026 |
+| [HRO Focus Report 89-5](https://hro.house.texas.gov/pdf/focus/staff89interim.pdf) | Kept for HD 95 and HD 146, where the snapshot lists no named staff | Jan 2026 |
 
-The per-senator staff page exists only where that senator's own member page
-links to it; the other 28 districts return 404. Where a live roster exists it
-supersedes the January directory, and anyone the live page omits is carried
-over and marked. SD 4 and SD 9 have no entry in the January directory at all.
+**Publishing decision, 3 Dec 2026 (Jas):** the TXDirectory snapshot is published
+on the site even though the skill's publication rule limits staff data to the
+legislature's own directories. This is a deliberate exception for this source,
+not an oversight. The rest of the rule still applies: no emails, an "as of" date
+on every section, employment shown as unconfirmed, damaged names flagged rather
+than corrected.
 
-Only what these official directories publish is rendered: names, titles,
-Capitol room, office phone. Email addresses on the Senate staff pages are
-deliberately not captured.
+Staff attach to an **office, not a seat**. A row is used only when the office it
+is published under names the member who returns to that seat. New members,
+the three House-to-Senate movers and the two vacant seats show nothing from
+this source. Four rows listed under new members' own offices (HD 1, 14, 15,
+SD 22) are held back until those members take office. The matched data lives
+in `texas/data/staff/`, which is untracked.
 
 ## Working data
 
@@ -103,11 +203,23 @@ they are working data and internal notes, and the repo root is publicly served.
 includes `GAPS.md`, which lists what is unverified on the live site; that is
 not something to publish alongside the site.
 
-### The one runtime dependency
+### Runtime dependencies
 
-The page is otherwise self-contained, but district maps are drawn from
+As of the December 2026 split, `index.html` no longer carries profile content.
+It is 453 KB instead of 2.9 MB, and fetches these:
+
+| Path | Loaded | Holds |
+| --- | --- | --- |
+| `texas/data/profiles/index.json` | on page load | the card and filter data for every member: name, district, party, committees, quick read, snapshot |
+| `texas/data/profiles/<chamber>-<district>.json` | when a profile is opened, then cached | that member's 12 neutral sections |
+| `clients/<slug>/profiles/<chamber>-<district>.json` | client pages only, with the above | the client's 4 sections, plus original text for any neutral section trimmed of the client's name |
+
+Both are **tracked**, because the repo root is what Vercel serves. If they stop
+being committed the deployed site renders an empty grid.
+
+District maps are drawn from
 `texas/data/geo/{house,senate}/<district>.json` and
-`texas/data/geo/state-outline.json`, fetched relative to the page. Move that
+`texas/data/geo/state-outline.json`, fetched from the site root (`/texas/data/...`) so client pages resolve them too. Move that
 folder and the maps go blank. Those paths appear in `index.html` as `loadGeo(...)`
 calls and one `dataRoot` option.
 
@@ -119,6 +231,8 @@ what is deliberately missing. Nothing about Kentucky is deployed.
 
 ## Editing
 
-Edit `index.html` and push. There is no bundler or template layer, so what is
-in the file is what ships. Before pushing, `git status` should show nothing
+Edit `index.html` for markup, styles and behavior; edit the files under
+`texas/data/profiles/` for content. There is no bundler or template layer, so
+what is in those files is what ships. After editing `index.html`, rebuild the client
+pages (see Client pages). Before pushing, `git status` should show nothing
 from `kentucky/`, `skill/` or `_archive/`.

@@ -3,13 +3,20 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/taca_profiles.html", "destination": "/", "permanent": true }
+    {
+      "source": "/taca_profiles.html",
+      "destination": "/taca",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/index.html",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     }
   ]

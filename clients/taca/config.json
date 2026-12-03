@@ -1,0 +1,16 @@
+{
+  "slug": "taca",
+  "name": "TACA",
+  "page_title": "TACA · Texas Legislative Profiles · 90th Legislature",
+  "logo": "/clients/taca/logo.jpg",
+  "committees": [
+    "House Appropriations",
+    "House Environmental Regulation",
+    "House Transportation",
+    "House Subcommittee on Transportation Funding",
+    "Senate Transportation",
+    "Senate Finance",
+    "Senate Natural Resources"
+  ],
+  "note": "TACA's target committees. Committee names follow the 89th Legislature; confirm them when the 90th names its committees in January 2027."
+}

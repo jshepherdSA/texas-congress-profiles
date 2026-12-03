@@ -1,0 +1,8803 @@
+[
+ {
+  "id": "house-1",
+  "profile_key": "house-1",
+  "name": "Chris Spencer",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 1,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 1's largest communities are Texarkana, Paris, Wake Village. Chris Spencer (R) won the seat in November 2026 with 71.6% of the vote, a 43.2-point margin (safe). Spencer is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bowie, Lamar, Cass, Morris and 1 more"
+   ],
+   [
+    "Largest Communities",
+    "Texarkana, Paris, Wake Village"
+   ],
+   [
+    "Population",
+    "195,039"
+   ],
+   [
+    "Median Household Income",
+    "$58,720"
+   ],
+   [
+    "Poverty Rate",
+    "17.3%"
+   ],
+   [
+    "2026 General",
+    "Chris Spencer (R) 71.6%, 43.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-2",
+  "profile_key": "house-2",
+  "name": "Brent Money",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 2,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 2's largest communities are Greenville, Sulphur Springs, Commerce. Brent Money (R) won the seat in November 2026 with 75.6% of the vote, a 51.2-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Hunt, Van Zandt, Hopkins"
+   ],
+   [
+    "Largest Communities",
+    "Greenville, Sulphur Springs, Commerce"
+   ],
+   [
+    "Population",
+    "209,405"
+   ],
+   [
+    "Median Household Income",
+    "$71,100"
+   ],
+   [
+    "Poverty Rate",
+    "11.6%"
+   ],
+   [
+    "2026 General",
+    "Brent Money (R) 75.6%, 51.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-3",
+  "profile_key": "house-3",
+  "name": "Kristen Plaisance",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 3,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 3's largest communities are The Woodlands, Houston, Pinehurst. Kristen Plaisance (R) won the seat in November 2026 with 67.1% of the vote, a 34.2-point margin (safe). Plaisance is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Montgomery"
+   ],
+   [
+    "Largest Communities",
+    "The Woodlands, Houston, Pinehurst"
+   ],
+   [
+    "Population",
+    "228,331"
+   ],
+   [
+    "Median Household Income",
+    "$99,812"
+   ],
+   [
+    "Poverty Rate",
+    "9.6%"
+   ],
+   [
+    "2026 General",
+    "Kristen Plaisance (R) 67.1%, 34.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-4",
+  "profile_key": "house-4",
+  "name": "Keith Bell",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 4,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 4's largest communities are Forney, Terrell, Athens. Keith Bell (R) won the seat in November 2026 with 57.5% of the vote, a 15.0-point margin (leaning). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Kaufman, Henderson"
+   ],
+   [
+    "Largest Communities",
+    "Forney, Terrell, Athens"
+   ],
+   [
+    "Population",
+    "225,067"
+   ],
+   [
+    "Median Household Income",
+    "$81,826"
+   ],
+   [
+    "Poverty Rate",
+    "11.0%"
+   ],
+   [
+    "2026 General",
+    "Keith Bell (R) 57.5%, 15.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-5",
+  "profile_key": "house-5",
+  "name": "Cole Hefner",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 5,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 5's largest communities are Mount Pleasant, Lindale, Gilmer. Cole Hefner (R) won the seat in November 2026 with 77.0% of the vote, a 53.9-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Wood, Smith, Upshur, Titus and 2 more"
+   ],
+   [
+    "Largest Communities",
+    "Mount Pleasant, Lindale, Gilmer"
+   ],
+   [
+    "Population",
+    "191,603"
+   ],
+   [
+    "Median Household Income",
+    "$65,621"
+   ],
+   [
+    "Poverty Rate",
+    "13.1%"
+   ],
+   [
+    "2026 General",
+    "Cole Hefner (R) 77.0%, 53.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-6",
+  "profile_key": "house-6",
+  "name": "Daniel Alders",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 6,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 6's largest communities are Tyler, Whitehouse, Bullard. Daniel Alders (R) won the seat in November 2026 with 64.2% of the vote, a 28.4-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Smith"
+   ],
+   [
+    "Largest Communities",
+    "Tyler, Whitehouse, Bullard"
+   ],
+   [
+    "Population",
+    "196,601"
+   ],
+   [
+    "Median Household Income",
+    "$73,197"
+   ],
+   [
+    "Poverty Rate",
+    "11.8%"
+   ],
+   [
+    "2026 General",
+    "Daniel Alders (R) 64.2%, 28.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-7",
+  "profile_key": "house-7",
+  "name": "Jay Dean",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 7,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 7's largest communities are Longview, Marshall, Kilgore. Jay Dean (R) won the seat in November 2026 with 67.3% of the vote, a 34.7-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Gregg, Harrison, Marion"
+   ],
+   [
+    "Largest Communities",
+    "Longview, Marshall, Kilgore"
+   ],
+   [
+    "Population",
+    "205,372"
+   ],
+   [
+    "Median Household Income",
+    "$65,704"
+   ],
+   [
+    "Poverty Rate",
+    "16.0%"
+   ],
+   [
+    "2026 General",
+    "Jay Dean (R) 67.3%, 34.7-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-8",
+  "profile_key": "house-8",
+  "name": "Cody Harris",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 8,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 8's largest communities are Corsicana, Palestine, Jacksonville. Cody Harris (R) won the seat in November 2026 with 74.7% of the vote, a 49.4-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Anderson, Navarro, Cherokee, Henderson"
+   ],
+   [
+    "Largest Communities",
+    "Corsicana, Palestine, Jacksonville"
+   ],
+   [
+    "Population",
+    "197,435"
+   ],
+   [
+    "Median Household Income",
+    "$62,997"
+   ],
+   [
+    "Poverty Rate",
+    "16.9%"
+   ],
+   [
+    "2026 General",
+    "Cody Harris (R) 74.7%, 49.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-9",
+  "profile_key": "house-9",
+  "name": "Rocky Thigpen",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 9,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 9's largest communities are Lufkin, West Livingston, Crockett. Rocky Thigpen (R) won the seat in November 2026 with 73.9% of the vote, a 47.9-point margin (safe). Thigpen is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Angelina, Polk, Houston, Tyler and 2 more"
+   ],
+   [
+    "Largest Communities",
+    "Lufkin, West Livingston, Crockett"
+   ],
+   [
+    "Population",
+    "204,284"
+   ],
+   [
+    "Median Household Income",
+    "$59,735"
+   ],
+   [
+    "Poverty Rate",
+    "16.9%"
+   ],
+   [
+    "2026 General",
+    "Rocky Thigpen (R) 73.9%, 47.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-10",
+  "profile_key": "house-10",
+  "name": "Brian Harrison",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 10,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 10's largest communities are Waxahachie, Midlothian, Ennis. Brian Harrison (R) won the seat in November 2026 with 54.3% of the vote, a 8.7-point margin (competitive). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Ellis"
+   ],
+   [
+    "Largest Communities",
+    "Waxahachie, Midlothian, Ennis"
+   ],
+   [
+    "Population",
+    "213,160"
+   ],
+   [
+    "Median Household Income",
+    "$99,595"
+   ],
+   [
+    "Poverty Rate",
+    "6.9%"
+   ],
+   [
+    "2026 General",
+    "Brian Harrison (R) 54.3%, 8.7-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-11",
+  "profile_key": "house-11",
+  "name": "Joanne Shofner",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 11,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 11's largest communities are Nacogdoches, Henderson, Carthage. Joanne Shofner (R) won the seat in November 2026 with 70.8% of the vote, a 41.5-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Nacogdoches, Rusk, Shelby, Panola and 2 more"
+   ],
+   [
+    "Largest Communities",
+    "Nacogdoches, Henderson, Carthage"
+   ],
+   [
+    "Population",
+    "187,001"
+   ],
+   [
+    "Median Household Income",
+    "$56,839"
+   ],
+   [
+    "Poverty Rate",
+    "17.5%"
+   ],
+   [
+    "2026 General",
+    "Joanne Shofner (R) 70.8%, 41.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-12",
+  "profile_key": "house-12",
+  "name": "Trey Wharton",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 12,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 12's largest communities are Huntsville, Brenham, Bryan. Trey Wharton (R) won the seat in November 2026 with 70.3% of the vote, a 40.5-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Walker, Washington, Brazos, Grimes and 2 more"
+   ],
+   [
+    "Largest Communities",
+    "Huntsville, Brenham, Bryan"
+   ],
+   [
+    "Population",
+    "211,240"
+   ],
+   [
+    "Median Household Income",
+    "$64,243"
+   ],
+   [
+    "Poverty Rate",
+    "15.9%"
+   ],
+   [
+    "2026 General",
+    "Trey Wharton (R) 70.3%, 40.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-13",
+  "profile_key": "house-13",
+  "name": "Angelia Orr",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 13,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 13's largest communities are Waco, Bellmead, Hillsboro. Angelia Orr (R) won the seat in November 2026 with 68.5% of the vote, a 36.9-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "McLennan, Hill, Limestone, Freestone and 3 more"
+   ],
+   [
+    "Largest Communities",
+    "Waco, Bellmead, Hillsboro"
+   ],
+   [
+    "Population",
+    "195,142"
+   ],
+   [
+    "Median Household Income",
+    "$56,591"
+   ],
+   [
+    "Poverty Rate",
+    "19.9%"
+   ],
+   [
+    "2026 General",
+    "Angelia Orr (R) 68.5%, 36.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-14",
+  "profile_key": "house-14",
+  "name": "Janet Dudding",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 14,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 14's largest communities are College Station, Bryan, Lake Bryan. Janet Dudding (D) won the seat in November 2026 with 49.0% of the vote, a 0.5-point margin (toss up). Dudding is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Brazos"
+   ],
+   [
+    "Largest Communities",
+    "College Station, Bryan, Lake Bryan"
+   ],
+   [
+    "Population",
+    "210,082"
+   ],
+   [
+    "Median Household Income",
+    "$56,622"
+   ],
+   [
+    "Poverty Rate",
+    "25.3%"
+   ],
+   [
+    "2026 General",
+    "Janet Dudding (D) 49.0%, 0.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-15",
+  "profile_key": "house-15",
+  "name": "Brad Bailey",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 15,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 15's largest communities are The Woodlands, Conroe, Shenandoah. Brad Bailey (R) won the seat in November 2026 with 56.9% of the vote, a 16.9-point margin (leaning). Bailey is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Montgomery"
+   ],
+   [
+    "Largest Communities",
+    "The Woodlands, Conroe, Shenandoah"
+   ],
+   [
+    "Population",
+    "211,502"
+   ],
+   [
+    "Median Household Income",
+    "$120,001"
+   ],
+   [
+    "Poverty Rate",
+    "6.2%"
+   ],
+   [
+    "2026 General",
+    "Brad Bailey (R) 56.9%, 16.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-16",
+  "profile_key": "house-16",
+  "name": "Will Metcalf",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 16,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 16's largest communities are Conroe, Willis, Panorama Village. Will Metcalf (R) won the seat in November 2026 with 71.3% of the vote, a 42.7-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Montgomery"
+   ],
+   [
+    "Largest Communities",
+    "Conroe, Willis, Panorama Village"
+   ],
+   [
+    "Population",
+    "211,754"
+   ],
+   [
+    "Median Household Income",
+    "$81,514"
+   ],
+   [
+    "Poverty Rate",
+    "11.5%"
+   ],
+   [
+    "2026 General",
+    "Will Metcalf (R) 71.3%, 42.7-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-17",
+  "profile_key": "house-17",
+  "name": "Stan Gerdes",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 17,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 17's largest communities are Lockhart, Bastrop, Elgin. Stan Gerdes (R) won the seat in November 2026 with 55.9% of the vote, a 11.8-point margin (leaning). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bastrop, Caldwell, Milam, Burleson and 1 more"
+   ],
+   [
+    "Largest Communities",
+    "Lockhart, Bastrop, Elgin"
+   ],
+   [
+    "Population",
+    "217,646"
+   ],
+   [
+    "Median Household Income",
+    "$76,770"
+   ],
+   [
+    "Poverty Rate",
+    "11.5%"
+   ],
+   [
+    "2026 General",
+    "Stan Gerdes (R) 55.9%, 11.8-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-18",
+  "profile_key": "house-18",
+  "name": "Janis Holt",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 18,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 18's largest communities are Lumberton, Dayton, Liberty. Janis Holt (R) won the seat in November 2026 with 72.2% of the vote, a 44.4-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Liberty, Hardin, Montgomery, San Jacinto"
+   ],
+   [
+    "Largest Communities",
+    "Lumberton, Dayton, Liberty"
+   ],
+   [
+    "Population",
+    "222,308"
+   ],
+   [
+    "Median Household Income",
+    "$73,160"
+   ],
+   [
+    "Poverty Rate",
+    "16.5%"
+   ],
+   [
+    "2026 General",
+    "Janis Holt (R) 72.2%, 44.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-19",
+  "profile_key": "house-19",
+  "name": "Ellen Troxclair",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 19,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 19's largest communities are Boerne, Lakeway, Fredericksburg. Ellen Troxclair (R) won the seat in November 2026 with 68.1% of the vote, a 36.2-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Travis, Burnet, Kendall, Gillespie and 1 more"
+   ],
+   [
+    "Largest Communities",
+    "Boerne, Lakeway, Fredericksburg"
+   ],
+   [
+    "Population",
+    "214,450"
+   ],
+   [
+    "Median Household Income",
+    "$106,362"
+   ],
+   [
+    "Poverty Rate",
+    "6.3%"
+   ],
+   [
+    "2026 General",
+    "Ellen Troxclair (R) 68.1%, 36.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-20",
+  "profile_key": "house-20",
+  "name": "Terry M. Wilson",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 20,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 20's largest communities are Georgetown, Cedar Park, Leander. Terry M. Wilson (R) won the seat in November 2026 with 52.2% of the vote, a 4.4-point margin (toss up). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Williamson"
+   ],
+   [
+    "Largest Communities",
+    "Georgetown, Cedar Park, Leander"
+   ],
+   [
+    "Population",
+    "225,252"
+   ],
+   [
+    "Median Household Income",
+    "$105,799"
+   ],
+   [
+    "Poverty Rate",
+    "6.7%"
+   ],
+   [
+    "2026 General",
+    "Terry M. Wilson (R) 52.2%, 4.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-21",
+  "profile_key": "house-21",
+  "name": "Ray Callas",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 21,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 21's largest communities are Beaumont, Orange, Nederland. Ray Callas (R) won the seat in November 2026 with 72.5% of the vote, a 45.0-point margin (safe). Callas is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Orange, Jefferson, Jasper"
+   ],
+   [
+    "Largest Communities",
+    "Beaumont, Orange, Nederland"
+   ],
+   [
+    "Population",
+    "188,396"
+   ],
+   [
+    "Median Household Income",
+    "$73,917"
+   ],
+   [
+    "Poverty Rate",
+    "13.0%"
+   ],
+   [
+    "2026 General",
+    "Ray Callas (R) 72.5%, 45.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-22",
+  "profile_key": "house-22",
+  "name": "Christian Manuel",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 22,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 22's largest communities are Beaumont, Port Arthur, Groves. Christian Manuel (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Jefferson"
+   ],
+   [
+    "Largest Communities",
+    "Beaumont, Port Arthur, Groves"
+   ],
+   [
+    "Population",
+    "183,516"
+   ],
+   [
+    "Median Household Income",
+    "$53,145"
+   ],
+   [
+    "Poverty Rate",
+    "23.3%"
+   ],
+   [
+    "2026 General",
+    "Christian Manuel (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-23",
+  "profile_key": "house-23",
+  "name": "Terri Leo Wilson",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 23,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 23's largest communities are Galveston, Texas City, League City. Terri Leo Wilson (R) won the seat in November 2026 with 56.0% of the vote, a 12.1-point margin (leaning). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Galveston, Chambers"
+   ],
+   [
+    "Largest Communities",
+    "Galveston, Texas City, League City"
+   ],
+   [
+    "Population",
+    "209,116"
+   ],
+   [
+    "Median Household Income",
+    "$76,700"
+   ],
+   [
+    "Poverty Rate",
+    "14.8%"
+   ],
+   [
+    "2026 General",
+    "Terri Leo Wilson (R) 56.0%, 12.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-24",
+  "profile_key": "house-24",
+  "name": "Greg Bonnen",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 24,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 24's largest communities are League City, Friendswood, Dickinson. Greg Bonnen (R) won the seat in November 2026 with 61.6% of the vote, a 23.1-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Galveston"
+   ],
+   [
+    "Largest Communities",
+    "League City, Friendswood, Dickinson"
+   ],
+   [
+    "Population",
+    "201,372"
+   ],
+   [
+    "Median Household Income",
+    "$104,529"
+   ],
+   [
+    "Poverty Rate",
+    "8.6%"
+   ],
+   [
+    "2026 General",
+    "Greg Bonnen (R) 61.6%, 23.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-25",
+  "profile_key": "house-25",
+  "name": "Cody Vasut",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 25,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 25's largest communities are Lake Jackson, Pearland, Angleton. Cody Vasut (R) won the seat in November 2026 with 50.8% of the vote, a 1.7-point margin (toss up). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Brazoria"
+   ],
+   [
+    "Largest Communities",
+    "Lake Jackson, Pearland, Angleton"
+   ],
+   [
+    "Population",
+    "201,251"
+   ],
+   [
+    "Median Household Income",
+    "$97,307"
+   ],
+   [
+    "Poverty Rate",
+    "8.2%"
+   ],
+   [
+    "2026 General",
+    "Cody Vasut (R) 50.8%, 1.7-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-26",
+  "profile_key": "house-26",
+  "name": "Matt Morgan",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 26,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 26's largest communities are Pecan Grove, Cinco Ranch, Richmond. Matt Morgan (R) won the seat in November 2026 with 50.1% of the vote, a 0.2-point margin (toss up). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Fort Bend"
+   ],
+   [
+    "Largest Communities",
+    "Pecan Grove, Cinco Ranch, Richmond"
+   ],
+   [
+    "Population",
+    "215,452"
+   ],
+   [
+    "Median Household Income",
+    "$136,042"
+   ],
+   [
+    "Poverty Rate",
+    "7.0%"
+   ],
+   [
+    "2026 General",
+    "Matt Morgan (R) 50.1%, 0.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-27",
+  "profile_key": "house-27",
+  "name": "Ron Reynolds",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 27,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 27's largest communities are Missouri City, Houston, Fresno. Ron Reynolds (D) won the seat in November 2026 with 76.2% of the vote, a 52.4-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Fort Bend"
+   ],
+   [
+    "Largest Communities",
+    "Missouri City, Houston, Fresno"
+   ],
+   [
+    "Population",
+    "199,902"
+   ],
+   [
+    "Median Household Income",
+    "$97,595"
+   ],
+   [
+    "Poverty Rate",
+    "7.4%"
+   ],
+   [
+    "2026 General",
+    "Ron Reynolds (D) 76.2%, 52.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-28",
+  "profile_key": "house-28",
+  "name": "Sandy Ibanez",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 28,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 28's largest communities are Sugar Land, Rosenberg, Fulshear. Sandy Ibanez (D) won the seat in November 2026 with 50.9% of the vote, a 1.8-point margin (toss up). Ibanez is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Fort Bend"
+   ],
+   [
+    "Largest Communities",
+    "Sugar Land, Rosenberg, Fulshear"
+   ],
+   [
+    "Population",
+    "237,652"
+   ],
+   [
+    "Median Household Income",
+    "$126,458"
+   ],
+   [
+    "Poverty Rate",
+    "8.0%"
+   ],
+   [
+    "2026 General",
+    "Sandy Ibanez (D) 50.9%, 1.8-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-29",
+  "profile_key": "house-29",
+  "name": "Jeff Barry",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 29,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 29's largest communities are Pearland, Alvin, Manvel. Jeff Barry (R) won the seat in November 2026 with 50.9% of the vote, a 1.7-point margin (toss up). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Brazoria"
+   ],
+   [
+    "Largest Communities",
+    "Pearland, Alvin, Manvel"
+   ],
+   [
+    "Population",
+    "190,004"
+   ],
+   [
+    "Median Household Income",
+    "$98,796"
+   ],
+   [
+    "Poverty Rate",
+    "6.6%"
+   ],
+   [
+    "2026 General",
+    "Jeff Barry (R) 50.9%, 1.7-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-30",
+  "profile_key": "house-30",
+  "name": "AJ Louderback",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 30,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 30's largest communities are Victoria, Bay City, Cuero. AJ Louderback (R) won the seat in November 2026 with 71.7% of the vote, a 43.3-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Victoria, Matagorda, Lavaca, DeWitt and 2 more"
+   ],
+   [
+    "Largest Communities",
+    "Victoria, Bay City, Cuero"
+   ],
+   [
+    "Population",
+    "190,603"
+   ],
+   [
+    "Median Household Income",
+    "$65,649"
+   ],
+   [
+    "Poverty Rate",
+    "16.4%"
+   ],
+   [
+    "2026 General",
+    "AJ Louderback (R) 71.7%, 43.3-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-31",
+  "profile_key": "house-31",
+  "name": "Ryan Guillen",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 31,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 31's largest communities are Rio Grande City, Roma, Floresville. Ryan Guillen (R) won the seat in November 2026 with 62.0% of the vote, a 24.1-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Starr, Wilson, Karnes, Zapata and 7 more"
+   ],
+   [
+    "Largest Communities",
+    "Rio Grande City, Roma, Floresville"
+   ],
+   [
+    "Population",
+    "188,373"
+   ],
+   [
+    "Median Household Income",
+    "$55,148"
+   ],
+   [
+    "Poverty Rate",
+    "24.5%"
+   ],
+   [
+    "2026 General",
+    "Ryan Guillen (R) 62.0%, 24.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-32",
+  "profile_key": "house-32",
+  "name": "Todd Hunter",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 32,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 32's largest communities are Corpus Christi, Rockport, Port Aransas. Todd Hunter (R) won the seat in November 2026 with 60.2% of the vote, a 20.4-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Nueces, Aransas"
+   ],
+   [
+    "Largest Communities",
+    "Corpus Christi, Rockport, Port Aransas"
+   ],
+   [
+    "Population",
+    "192,591"
+   ],
+   [
+    "Median Household Income",
+    "$80,326"
+   ],
+   [
+    "Poverty Rate",
+    "12.3%"
+   ],
+   [
+    "2026 General",
+    "Todd Hunter (R) 60.2%, 20.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-33",
+  "profile_key": "house-33",
+  "name": "Katrina Pierson",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 33,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 33's largest communities are Rockwall, Richardson, Plano. Katrina Pierson (R) won the seat in November 2026 with 55.4% of the vote, a 10.8-point margin (leaning). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Rockwall, Collin"
+   ],
+   [
+    "Largest Communities",
+    "Rockwall, Richardson, Plano"
+   ],
+   [
+    "Population",
+    "211,690"
+   ],
+   [
+    "Median Household Income",
+    "$121,094"
+   ],
+   [
+    "Poverty Rate",
+    "5.4%"
+   ],
+   [
+    "2026 General",
+    "Katrina Pierson (R) 55.4%, 10.8-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-34",
+  "profile_key": "house-34",
+  "name": "Stephanie Guerrero Sáenz",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 34,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 34's largest communities are Corpus Christi, Robstown, Bishop. Stephanie Guerrero Sáenz (D) won the seat in November 2026 with 55.6% of the vote, a 11.1-point margin (leaning). Saenz is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Nueces"
+   ],
+   [
+    "Largest Communities",
+    "Corpus Christi, Robstown, Bishop"
+   ],
+   [
+    "Population",
+    "185,240"
+   ],
+   [
+    "Median Household Income",
+    "$54,410"
+   ],
+   [
+    "Poverty Rate",
+    "22.3%"
+   ],
+   [
+    "2026 General",
+    "Stephanie Guerrero Sáenz (D) 55.6%, 11.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-35",
+  "profile_key": "house-35",
+  "name": "Oscar Longoria",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 35,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 35's largest communities are San Benito, Brownsville, Salida del Sol Estates. Oscar Longoria (D) won the seat in November 2026 with 75.0% of the vote, a 50.0-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Hidalgo, Cameron"
+   ],
+   [
+    "Largest Communities",
+    "San Benito, Brownsville, Salida del Sol Estates"
+   ],
+   [
+    "Population",
+    "198,384"
+   ],
+   [
+    "Median Household Income",
+    "$47,676"
+   ],
+   [
+    "Poverty Rate",
+    "31.2%"
+   ],
+   [
+    "2026 General",
+    "Oscar Longoria (D) 75.0%, 50.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-36",
+  "profile_key": "house-36",
+  "name": "Sergio Muñoz, Jr.",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 36,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 36's largest communities are Mission, Pharr, McAllen. Sergio Muñoz, Jr. (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Hidalgo"
+   ],
+   [
+    "Largest Communities",
+    "Mission, Pharr, McAllen"
+   ],
+   [
+    "Population",
+    "189,405"
+   ],
+   [
+    "Median Household Income",
+    "$52,250"
+   ],
+   [
+    "Poverty Rate",
+    "25.3%"
+   ],
+   [
+    "2026 General",
+    "Sergio Muñoz, Jr. (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-37",
+  "profile_key": "house-37",
+  "name": "Oziel Ochoa, Jr.",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 37,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 37's largest communities are Harlingen, Raymondville, Los Fresnos. Oziel Ochoa, Jr. (D) won the seat in November 2026 with 58.0% of the vote, a 16.0-point margin (leaning). Ochoa is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Cameron, Willacy"
+   ],
+   [
+    "Largest Communities",
+    "Harlingen, Raymondville, Los Fresnos"
+   ],
+   [
+    "Population",
+    "186,387"
+   ],
+   [
+    "Median Household Income",
+    "$57,590"
+   ],
+   [
+    "Poverty Rate",
+    "23.8%"
+   ],
+   [
+    "2026 General",
+    "Oziel Ochoa, Jr. (D) 58.0%, 16.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-38",
+  "profile_key": "house-38",
+  "name": "Erin Gámez",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 38,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 38's largest communities are Brownsville, Cameron Park, Reid Hope King. Erin Gámez (D) won the seat in November 2026 with 75.1% of the vote, a 50.1-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Cameron"
+   ],
+   [
+    "Largest Communities",
+    "Brownsville, Cameron Park, Reid Hope King"
+   ],
+   [
+    "Population",
+    "187,098"
+   ],
+   [
+    "Median Household Income",
+    "$49,727"
+   ],
+   [
+    "Poverty Rate",
+    "25.3%"
+   ],
+   [
+    "2026 General",
+    "Erin Gámez (D) 75.1%, 50.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-39",
+  "profile_key": "house-39",
+  "name": "Armando Martinez",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 39,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 39's largest communities are Weslaco, Alamo, San Juan. Armando Martinez (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Hidalgo"
+   ],
+   [
+    "Largest Communities",
+    "Weslaco, Alamo, San Juan"
+   ],
+   [
+    "Population",
+    "190,149"
+   ],
+   [
+    "Median Household Income",
+    "$50,201"
+   ],
+   [
+    "Poverty Rate",
+    "28.7%"
+   ],
+   [
+    "2026 General",
+    "Armando Martinez (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-40",
+  "profile_key": "house-40",
+  "name": "Terry Canales",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 40,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 40's largest communities are Edinburg, Pharr, San Juan. Terry Canales (D) won the seat in November 2026 with 74.6% of the vote, a 49.2-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Hidalgo"
+   ],
+   [
+    "Largest Communities",
+    "Edinburg, Pharr, San Juan"
+   ],
+   [
+    "Population",
+    "194,599"
+   ],
+   [
+    "Median Household Income",
+    "$53,514"
+   ],
+   [
+    "Poverty Rate",
+    "28.6%"
+   ],
+   [
+    "2026 General",
+    "Terry Canales (D) 74.6%, 49.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-41",
+  "profile_key": "house-41",
+  "name": "Julio Salinas",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 41,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 41's largest communities are McAllen, Edinburg, Pharr. Julio Salinas (D) won the seat in November 2026 with 68.0% of the vote, a 36.0-point margin (safe). Salinas is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Hidalgo"
+   ],
+   [
+    "Largest Communities",
+    "McAllen, Edinburg, Pharr"
+   ],
+   [
+    "Population",
+    "192,214"
+   ],
+   [
+    "Median Household Income",
+    "$64,727"
+   ],
+   [
+    "Poverty Rate",
+    "19.0%"
+   ],
+   [
+    "2026 General",
+    "Julio Salinas (D) 68.0%, 36.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-42",
+  "profile_key": "house-42",
+  "name": "Richard Peña Raymond",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 42,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 42's largest communities are Laredo, Ranchos Penitas West, Botines. Richard Peña Raymond (D) won the seat in November 2026 with 71.3% of the vote, a 42.5-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Webb"
+   ],
+   [
+    "Largest Communities",
+    "Laredo, Ranchos Penitas West, Botines"
+   ],
+   [
+    "Population",
+    "181,876"
+   ],
+   [
+    "Median Household Income",
+    "$67,126"
+   ],
+   [
+    "Poverty Rate",
+    "18.5%"
+   ],
+   [
+    "2026 General",
+    "Richard Peña Raymond (D) 71.3%, 42.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-43",
+  "profile_key": "house-43",
+  "name": "J. M. Lozano",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 43,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 43's largest communities are Kingsville, Portland, Alice. J. M. Lozano (R) won the seat in November 2026 with 59.0% of the vote, a 17.9-point margin (leaning). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "San Patricio, Jim Wells, Bee, Kleberg and 2 more"
+   ],
+   [
+    "Largest Communities",
+    "Kingsville, Portland, Alice"
+   ],
+   [
+    "Population",
+    "197,268"
+   ],
+   [
+    "Median Household Income",
+    "$63,122"
+   ],
+   [
+    "Poverty Rate",
+    "18.5%"
+   ],
+   [
+    "2026 General",
+    "J. M. Lozano (R) 59.0%, 17.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-44",
+  "profile_key": "house-44",
+  "name": "Alan Schoolcraft",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 44,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 44's largest communities are Schertz, Cibolo, Seguin. Alan Schoolcraft (R) won the seat in November 2026 with 56.7% of the vote, a 13.5-point margin (leaning). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Guadalupe, Gonzales"
+   ],
+   [
+    "Largest Communities",
+    "Schertz, Cibolo, Seguin"
+   ],
+   [
+    "Population",
+    "203,493"
+   ],
+   [
+    "Median Household Income",
+    "$87,821"
+   ],
+   [
+    "Poverty Rate",
+    "9.9%"
+   ],
+   [
+    "2026 General",
+    "Alan Schoolcraft (R) 56.7%, 13.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-45",
+  "profile_key": "house-45",
+  "name": "Erin Zwiener",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 45,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 45's largest communities are San Marcos, Kyle, Buda. Erin Zwiener (D) won the seat in November 2026 with 67.9% of the vote, a 35.9-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Hays"
+   ],
+   [
+    "Largest Communities",
+    "San Marcos, Kyle, Buda"
+   ],
+   [
+    "Population",
+    "224,353"
+   ],
+   [
+    "Median Household Income",
+    "$84,015"
+   ],
+   [
+    "Poverty Rate",
+    "13.0%"
+   ],
+   [
+    "2026 General",
+    "Erin Zwiener (D) 67.9%, 35.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-46",
+  "profile_key": "house-46",
+  "name": "Sheryl Cole",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 46,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 46's largest communities are Austin, Pflugerville, Manor. Sheryl Cole (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Travis"
+   ],
+   [
+    "Largest Communities",
+    "Austin, Pflugerville, Manor"
+   ],
+   [
+    "Population",
+    "229,750"
+   ],
+   [
+    "Median Household Income",
+    "$107,723"
+   ],
+   [
+    "Poverty Rate",
+    "9.9%"
+   ],
+   [
+    "2026 General",
+    "Sheryl Cole (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-47",
+  "profile_key": "house-47",
+  "name": "Pooja Sethi",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 47,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 47's largest communities are Austin, Steiner Ranch, Bee Cave. Pooja Sethi (D) won the seat in November 2026 with 63.3% of the vote, a 26.7-point margin (safe). Sethi is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Travis"
+   ],
+   [
+    "Largest Communities",
+    "Austin, Steiner Ranch, Bee Cave"
+   ],
+   [
+    "Population",
+    "205,643"
+   ],
+   [
+    "Median Household Income",
+    "$142,249"
+   ],
+   [
+    "Poverty Rate",
+    "5.8%"
+   ],
+   [
+    "2026 General",
+    "Pooja Sethi (D) 63.3%, 26.7-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-48",
+  "profile_key": "house-48",
+  "name": "Donna Howard",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 48,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 48's largest communities are Austin, West Lake Hills, Manchaca. Donna Howard (D) won the seat in November 2026 with 75.9% of the vote, a 51.8-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Travis"
+   ],
+   [
+    "Largest Communities",
+    "Austin, West Lake Hills, Manchaca"
+   ],
+   [
+    "Population",
+    "203,169"
+   ],
+   [
+    "Median Household Income",
+    "$109,368"
+   ],
+   [
+    "Poverty Rate",
+    "7.4%"
+   ],
+   [
+    "2026 General",
+    "Donna Howard (D) 75.9%, 51.8-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-49",
+  "profile_key": "house-49",
+  "name": "Montserrat Garibay",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 49,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 49's largest communities are Austin, Sunset Valley. Montserrat Garibay (D) won the seat in November 2026 with 89.9% of the vote, a 79.9-point margin (safe). Garibay is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Travis"
+   ],
+   [
+    "Largest Communities",
+    "Austin, Sunset Valley"
+   ],
+   [
+    "Population",
+    "200,815"
+   ],
+   [
+    "Median Household Income",
+    "$88,247"
+   ],
+   [
+    "Poverty Rate",
+    "17.1%"
+   ],
+   [
+    "2026 General",
+    "Montserrat Garibay (D) 89.9%, 79.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-50",
+  "profile_key": "house-50",
+  "name": "Samantha Lopez-Resendez",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 50,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 50's largest communities are Austin, Wells Branch, Pflugerville. Samantha Lopez-Resendez (D) won the seat in November 2026 with 82.3% of the vote, a 64.5-point margin (safe). Resendez is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Travis"
+   ],
+   [
+    "Largest Communities",
+    "Austin, Wells Branch, Pflugerville"
+   ],
+   [
+    "Population",
+    "215,212"
+   ],
+   [
+    "Median Household Income",
+    "$80,266"
+   ],
+   [
+    "Poverty Rate",
+    "14.1%"
+   ],
+   [
+    "2026 General",
+    "Samantha Lopez-Resendez (D) 82.3%, 64.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-51",
+  "profile_key": "house-51",
+  "name": "Lulu Flores",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 51,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 51's largest communities are Austin, Garfield, Mustang Ridge. Lulu Flores (D) won the seat in November 2026 with 85.5% of the vote, a 71.0-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Travis"
+   ],
+   [
+    "Largest Communities",
+    "Austin, Garfield, Mustang Ridge"
+   ],
+   [
+    "Population",
+    "202,165"
+   ],
+   [
+    "Median Household Income",
+    "$82,126"
+   ],
+   [
+    "Poverty Rate",
+    "14.2%"
+   ],
+   [
+    "2026 General",
+    "Lulu Flores (D) 85.5%, 71.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-52",
+  "profile_key": "house-52",
+  "name": "Chris Jimenez",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 52,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 52's largest communities are Round Rock, Hutto, Taylor. Chris Jimenez (D) won the seat in November 2026 with 53.9% of the vote, a 7.7-point margin (competitive). Jimenez is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Williamson"
+   ],
+   [
+    "Largest Communities",
+    "Round Rock, Hutto, Taylor"
+   ],
+   [
+    "Population",
+    "240,390"
+   ],
+   [
+    "Median Household Income",
+    "$132,557"
+   ],
+   [
+    "Poverty Rate",
+    "5.0%"
+   ],
+   [
+    "2026 General",
+    "Chris Jimenez (D) 53.9%, 7.7-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-53",
+  "profile_key": "house-53",
+  "name": "Wes Virdell",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 53,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 53's largest communities are Kerrville, Fort Stockton, Hondo. Wes Virdell (R) won the seat in November 2026 with 72.9% of the vote, a 45.9-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Kerr, Medina, Llano, Bandera and 12 more"
+   ],
+   [
+    "Largest Communities",
+    "Kerrville, Fort Stockton, Hondo"
+   ],
+   [
+    "Population",
+    "204,563"
+   ],
+   [
+    "Median Household Income",
+    "$71,185"
+   ],
+   [
+    "Poverty Rate",
+    "12.1%"
+   ],
+   [
+    "2026 General",
+    "Wes Virdell (R) 72.9%, 45.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-54",
+  "profile_key": "house-54",
+  "name": "Brad Buckley",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 54,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 54's largest communities are Killeen, Fort Hood, Temple. Brad Buckley (R) won the seat in November 2026 with 53.9% of the vote, a 7.8-point margin (competitive). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bell"
+   ],
+   [
+    "Largest Communities",
+    "Killeen, Fort Hood, Temple"
+   ],
+   [
+    "Population",
+    "187,988"
+   ],
+   [
+    "Median Household Income",
+    "$63,837"
+   ],
+   [
+    "Poverty Rate",
+    "15.3%"
+   ],
+   [
+    "2026 General",
+    "Brad Buckley (R) 53.9%, 7.8-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-55",
+  "profile_key": "house-55",
+  "name": "Amelia Rabroker",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 55,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 55's largest communities are Temple, Harker Heights, Killeen. Amelia Rabroker (D) won the seat in November 2026 with 50.3% of the vote, a 0.7-point margin (toss up). Rabroker is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bell"
+   ],
+   [
+    "Largest Communities",
+    "Temple, Harker Heights, Killeen"
+   ],
+   [
+    "Population",
+    "198,909"
+   ],
+   [
+    "Median Household Income",
+    "$72,776"
+   ],
+   [
+    "Poverty Rate",
+    "13.8%"
+   ],
+   [
+    "2026 General",
+    "Amelia Rabroker (D) 50.3%, 0.7-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-56",
+  "profile_key": "house-56",
+  "name": "Pat Curry",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 56,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 56's largest communities are Waco, Hewitt, Robinson. Pat Curry (R) won the seat in November 2026 with 61.0% of the vote, a 22.1-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "McLennan"
+   ],
+   [
+    "Largest Communities",
+    "Waco, Hewitt, Robinson"
+   ],
+   [
+    "Population",
+    "202,826"
+   ],
+   [
+    "Median Household Income",
+    "$74,793"
+   ],
+   [
+    "Poverty Rate",
+    "11.8%"
+   ],
+   [
+    "2026 General",
+    "Pat Curry (R) 61.0%, 22.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-57",
+  "profile_key": "house-57",
+  "name": "Richard Hayes",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 57,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 57's largest communities are Little Elm, Denton, Corinth. Richard Hayes (R) won the seat in November 2026 with 50.6% of the vote, a 3.7-point margin (toss up). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Denton"
+   ],
+   [
+    "Largest Communities",
+    "Little Elm, Denton, Corinth"
+   ],
+   [
+    "Population",
+    "197,350"
+   ],
+   [
+    "Median Household Income",
+    "$121,651"
+   ],
+   [
+    "Poverty Rate",
+    "5.7%"
+   ],
+   [
+    "2026 General",
+    "Richard Hayes (R) 50.6%, 3.7-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-58",
+  "profile_key": "house-58",
+  "name": "Helen Kerwin",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 58,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 58's largest communities are Burleson, Cleburne, Joshua. Helen Kerwin (R) won the seat in November 2026 with 67.8% of the vote, a 35.6-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Johnson, Somervell"
+   ],
+   [
+    "Largest Communities",
+    "Burleson, Cleburne, Joshua"
+   ],
+   [
+    "Population",
+    "205,288"
+   ],
+   [
+    "Median Household Income",
+    "$84,766"
+   ],
+   [
+    "Poverty Rate",
+    "9.9%"
+   ],
+   [
+    "2026 General",
+    "Helen Kerwin (R) 67.8%, 35.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-59",
+  "profile_key": "house-59",
+  "name": "Shelby Slawson",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 59,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 59's largest communities are Copperas Cove, Stephenville, Gatesville. Shelby Slawson (R) won the seat in November 2026 with 74.7% of the vote, a 49.4-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Coryell, Hood, Erath, Hamilton"
+   ],
+   [
+    "Largest Communities",
+    "Copperas Cove, Stephenville, Gatesville"
+   ],
+   [
+    "Population",
+    "202,842"
+   ],
+   [
+    "Median Household Income",
+    "$74,328"
+   ],
+   [
+    "Poverty Rate",
+    "11.4%"
+   ],
+   [
+    "2026 General",
+    "Shelby Slawson (R) 74.7%, 49.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-60",
+  "profile_key": "house-60",
+  "name": "Mike Olcott",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 60,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 60's largest communities are Weatherford, Mineral Wells, Breckenridge. Mike Olcott (R) won the seat in November 2026 with 78.8% of the vote, a 57.5-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Parker, Palo Pinto, Stephens"
+   ],
+   [
+    "Largest Communities",
+    "Weatherford, Mineral Wells, Breckenridge"
+   ],
+   [
+    "Population",
+    "203,814"
+   ],
+   [
+    "Median Household Income",
+    "$94,523"
+   ],
+   [
+    "Poverty Rate",
+    "9.5%"
+   ],
+   [
+    "2026 General",
+    "Mike Olcott (R) 78.8%, 57.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-61",
+  "profile_key": "house-61",
+  "name": "Keresa Richardson",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 61,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 61's largest communities are McKinney, Frisco, Celina. Keresa Richardson (R) won the seat in November 2026 with 49.1% of the vote, a 0.1-point margin (toss up). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Collin"
+   ],
+   [
+    "Largest Communities",
+    "McKinney, Frisco, Celina"
+   ],
+   [
+    "Population",
+    "225,464"
+   ],
+   [
+    "Median Household Income",
+    "$157,495"
+   ],
+   [
+    "Poverty Rate",
+    "3.6%"
+   ],
+   [
+    "2026 General",
+    "Keresa Richardson (R) 49.1%, 0.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-62",
+  "profile_key": "house-62",
+  "name": "Shelley Luther",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 62,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 62's largest communities are Sherman, Denison, Bonham. Shelley Luther (R) won the seat in November 2026 with 73.5% of the vote, a 47.1-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Grayson, Fannin, Franklin, Delta"
+   ],
+   [
+    "Largest Communities",
+    "Sherman, Denison, Bonham"
+   ],
+   [
+    "Population",
+    "196,733"
+   ],
+   [
+    "Median Household Income",
+    "$72,125"
+   ],
+   [
+    "Poverty Rate",
+    "11.7%"
+   ],
+   [
+    "2026 General",
+    "Shelley Luther (R) 73.5%, 47.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-63",
+  "profile_key": "house-63",
+  "name": "Denise Wooten",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 63,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 63's largest communities are Lewisville, Flower Mound, Carrollton. Denise Wooten (D) won the seat in November 2026 with 51.1% of the vote, a 2.1-point margin (toss up). Wooten is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Denton"
+   ],
+   [
+    "Largest Communities",
+    "Lewisville, Flower Mound, Carrollton"
+   ],
+   [
+    "Population",
+    "203,290"
+   ],
+   [
+    "Median Household Income",
+    "$104,722"
+   ],
+   [
+    "Poverty Rate",
+    "6.1%"
+   ],
+   [
+    "2026 General",
+    "Denise Wooten (D) 51.1%, 2.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-64",
+  "profile_key": "house-64",
+  "name": "Andy Hopper",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 64,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 64's largest communities are Denton, Decatur, Bridgeport. Andy Hopper (R) won the seat in November 2026 with 54.5% of the vote, a 9.1-point margin (competitive). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Denton, Wise"
+   ],
+   [
+    "Largest Communities",
+    "Denton, Decatur, Bridgeport"
+   ],
+   [
+    "Population",
+    "211,723"
+   ],
+   [
+    "Median Household Income",
+    "$79,701"
+   ],
+   [
+    "Poverty Rate",
+    "13.6%"
+   ],
+   [
+    "2026 General",
+    "Andy Hopper (R) 54.5%, 9.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-65",
+  "profile_key": "house-65",
+  "name": "Mitch Little",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 65,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 65's largest communities are Carrollton, Dallas, Lewisville. Mitch Little (R) won the seat in November 2026 with 53.0% of the vote, a 6.0-point margin (competitive). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Denton"
+   ],
+   [
+    "Largest Communities",
+    "Carrollton, Dallas, Lewisville"
+   ],
+   [
+    "Population",
+    "221,696"
+   ],
+   [
+    "Median Household Income",
+    "$116,256"
+   ],
+   [
+    "Poverty Rate",
+    "5.7%"
+   ],
+   [
+    "2026 General",
+    "Mitch Little (R) 53.0%, 6.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-66",
+  "profile_key": "house-66",
+  "name": "Matt Shaheen",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 66,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 66's largest communities are Plano, Frisco, Prosper. Matt Shaheen (R) won the seat in November 2026 with 55.5% of the vote, a 10.9-point margin (leaning). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Collin"
+   ],
+   [
+    "Largest Communities",
+    "Plano, Frisco, Prosper"
+   ],
+   [
+    "Population",
+    "222,717"
+   ],
+   [
+    "Median Household Income",
+    "$128,666"
+   ],
+   [
+    "Poverty Rate",
+    "5.4%"
+   ],
+   [
+    "2026 General",
+    "Matt Shaheen (R) 55.5%, 10.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-67",
+  "profile_key": "house-67",
+  "name": "Jeff Leach",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 67,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 67's largest communities are McKinney, Allen, Plano. Jeff Leach (R) won the seat in November 2026 with 50.1% of the vote, a 0.2-point margin (toss up). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Collin"
+   ],
+   [
+    "Largest Communities",
+    "McKinney, Allen, Plano"
+   ],
+   [
+    "Population",
+    "218,938"
+   ],
+   [
+    "Median Household Income",
+    "$107,270"
+   ],
+   [
+    "Poverty Rate",
+    "7.1%"
+   ],
+   [
+    "2026 General",
+    "Jeff Leach (R) 50.1%, 0.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-68",
+  "profile_key": "house-68",
+  "name": "David Spiller",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 68,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 68's largest communities are Brownwood, Gainesville, Graham. David Spiller (R) won the seat in November 2026 with 82.8% of the vote, a 65.6-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Cooke, Brown, Lampasas, Montague and 8 more"
+   ],
+   [
+    "Largest Communities",
+    "Brownwood, Gainesville, Graham"
+   ],
+   [
+    "Population",
+    "199,047"
+   ],
+   [
+    "Median Household Income",
+    "$65,082"
+   ],
+   [
+    "Poverty Rate",
+    "13.9%"
+   ],
+   [
+    "2026 General",
+    "David Spiller (R) 82.8%, 65.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-69",
+  "profile_key": "house-69",
+  "name": "James B. Frank",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 69,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 69's largest communities are Wichita Falls, Burkburnett, Vernon. James B. Frank (R) won the seat in November 2026 with 71.8% of the vote, a 43.6-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Wichita, Wilbarger, Clay, Archer and 10 more"
+   ],
+   [
+    "Largest Communities",
+    "Wichita Falls, Burkburnett, Vernon"
+   ],
+   [
+    "Population",
+    "186,323"
+   ],
+   [
+    "Median Household Income",
+    "$63,806"
+   ],
+   [
+    "Poverty Rate",
+    "15.6%"
+   ],
+   [
+    "2026 General",
+    "James B. Frank (R) 71.8%, 43.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-70",
+  "profile_key": "house-70",
+  "name": "Mihaela Plesa",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 70,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 70's largest communities are Plano, Dallas, Richardson. Mihaela Plesa (D) won the seat in November 2026 with 58.3% of the vote, a 16.6-point margin (leaning). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Collin"
+   ],
+   [
+    "Largest Communities",
+    "Plano, Dallas, Richardson"
+   ],
+   [
+    "Population",
+    "192,579"
+   ],
+   [
+    "Median Household Income",
+    "$98,987"
+   ],
+   [
+    "Poverty Rate",
+    "9.1%"
+   ],
+   [
+    "2026 General",
+    "Mihaela Plesa (D) 58.3%, 16.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-71",
+  "profile_key": "house-71",
+  "name": "Jay Hardaway",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 71,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 71's largest communities are Abilene, Sweetwater, Potosi. Jay Hardaway (R) won the seat in November 2026 with 73.7% of the vote, a 47.4-point margin (safe). Hardaway is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Taylor, Jones, Nolan, Callahan"
+   ],
+   [
+    "Largest Communities",
+    "Abilene, Sweetwater, Potosi"
+   ],
+   [
+    "Population",
+    "194,862"
+   ],
+   [
+    "Median Household Income",
+    "$65,667"
+   ],
+   [
+    "Poverty Rate",
+    "14.8%"
+   ],
+   [
+    "2026 General",
+    "Jay Hardaway (R) 73.7%, 47.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-72",
+  "profile_key": "house-72",
+  "name": "Drew Darby",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 72,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 72's largest communities are San Angelo, Big Spring, Coleman. Drew Darby (R) won the seat in November 2026 with 73.1% of the vote, a 46.3-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tom Green, Howard, Runnels, Coleman and 6 more"
+   ],
+   [
+    "Largest Communities",
+    "San Angelo, Big Spring, Coleman"
+   ],
+   [
+    "Population",
+    "183,432"
+   ],
+   [
+    "Median Household Income",
+    "$66,483"
+   ],
+   [
+    "Poverty Rate",
+    "12.1%"
+   ],
+   [
+    "2026 General",
+    "Drew Darby (R) 73.1%, 46.3-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-73",
+  "profile_key": "house-73",
+  "name": "Carrie Isaac",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 73,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 73's largest communities are New Braunfels, Canyon Lake, Bulverde. Carrie Isaac (R) won the seat in November 2026 with 65.1% of the vote, a 30.1-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Comal, Hays"
+   ],
+   [
+    "Largest Communities",
+    "New Braunfels, Canyon Lake, Bulverde"
+   ],
+   [
+    "Population",
+    "228,111"
+   ],
+   [
+    "Median Household Income",
+    "$104,059"
+   ],
+   [
+    "Poverty Rate",
+    "6.7%"
+   ],
+   [
+    "2026 General",
+    "Carrie Isaac (R) 65.1%, 30.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-74",
+  "profile_key": "house-74",
+  "name": "Eddie Morales",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 74,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 74's largest communities are El Paso, Del Rio, Eagle Pass. Eddie Morales (D) won the seat in November 2026 with 64.6% of the vote, a 29.3-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Maverick, El Paso, Val Verde, Reeves and 7 more"
+   ],
+   [
+    "Largest Communities",
+    "El Paso, Del Rio, Eagle Pass"
+   ],
+   [
+    "Population",
+    "203,980"
+   ],
+   [
+    "Median Household Income",
+    "$61,126"
+   ],
+   [
+    "Poverty Rate",
+    "17.3%"
+   ],
+   [
+    "2026 General",
+    "Eddie Morales (D) 64.6%, 29.3-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-75",
+  "profile_key": "house-75",
+  "name": "Mary E. González",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 75,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 75's largest communities are El Paso, Socorro, Horizon City. Mary E. González (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "El Paso"
+   ],
+   [
+    "Largest Communities",
+    "El Paso, Socorro, Horizon City"
+   ],
+   [
+    "Population",
+    "207,368"
+   ],
+   [
+    "Median Household Income",
+    "$67,887"
+   ],
+   [
+    "Poverty Rate",
+    "17.2%"
+   ],
+   [
+    "2026 General",
+    "Mary E. González (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-76",
+  "profile_key": "house-76",
+  "name": "Suleman Lalani",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 76,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 76's largest communities are Sugar Land, Mission Bend, Four Corners. Suleman Lalani (D) won the seat in November 2026 with 66.2% of the vote, a 32.4-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Fort Bend"
+   ],
+   [
+    "Largest Communities",
+    "Sugar Land, Mission Bend, Four Corners"
+   ],
+   [
+    "Population",
+    "211,438"
+   ],
+   [
+    "Median Household Income",
+    "$98,184"
+   ],
+   [
+    "Poverty Rate",
+    "8.5%"
+   ],
+   [
+    "2026 General",
+    "Suleman Lalani (D) 66.2%, 32.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-77",
+  "profile_key": "house-77",
+  "name": "Vincent Perez",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 77,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 77's largest communities are El Paso. Vincent Perez (D) won the seat in November 2026 with 79.3% of the vote, a 58.6-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "El Paso"
+   ],
+   [
+    "Largest Communities",
+    "El Paso"
+   ],
+   [
+    "Population",
+    "196,378"
+   ],
+   [
+    "Median Household Income",
+    "$39,203"
+   ],
+   [
+    "Poverty Rate",
+    "29.4%"
+   ],
+   [
+    "2026 General",
+    "Vincent Perez (D) 79.3%, 58.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-78",
+  "profile_key": "house-78",
+  "name": "Joe Moody",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 78,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 78's largest communities are El Paso, Canutillo, Westway. Joe Moody (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "El Paso"
+   ],
+   [
+    "Largest Communities",
+    "El Paso, Canutillo, Westway"
+   ],
+   [
+    "Population",
+    "207,169"
+   ],
+   [
+    "Median Household Income",
+    "$71,231"
+   ],
+   [
+    "Poverty Rate",
+    "14.7%"
+   ],
+   [
+    "2026 General",
+    "Joe Moody (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-79",
+  "profile_key": "house-79",
+  "name": "Claudia Ordaz",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 79,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 79's largest communities are El Paso, Fort Bliss. Claudia Ordaz (D) won the seat in November 2026 with 71.7% of the vote, a 43.5-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "El Paso"
+   ],
+   [
+    "Largest Communities",
+    "El Paso, Fort Bliss"
+   ],
+   [
+    "Population",
+    "201,259"
+   ],
+   [
+    "Median Household Income",
+    "$62,159"
+   ],
+   [
+    "Poverty Rate",
+    "15.9%"
+   ],
+   [
+    "2026 General",
+    "Claudia Ordaz (D) 71.7%, 43.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-80",
+  "profile_key": "house-80",
+  "name": "Cecilia Castellano",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 80,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 80's largest communities are Laredo, Uvalde, Pleasanton. Cecilia Castellano (D) won the seat in November 2026 with 52.8% of the vote, a 5.5-point margin (competitive). Castellano is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Webb, Atascosa, Uvalde, Frio and 2 more"
+   ],
+   [
+    "Largest Communities",
+    "Laredo, Uvalde, Pleasanton"
+   ],
+   [
+    "Population",
+    "199,681"
+   ],
+   [
+    "Median Household Income",
+    "$56,578"
+   ],
+   [
+    "Poverty Rate",
+    "23.9%"
+   ],
+   [
+    "2026 General",
+    "Cecilia Castellano (D) 52.8%, 5.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-81",
+  "profile_key": "house-81",
+  "name": "Brooks Landgraf",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 81,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 81's largest communities are Odessa, West Odessa, Monahans. Brooks Landgraf (R) won the seat in November 2026 with 67.5% of the vote, a 35.1-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Ector, Ward, Winkler, Loving"
+   ],
+   [
+    "Largest Communities",
+    "Odessa, West Odessa, Monahans"
+   ],
+   [
+    "Population",
+    "183,285"
+   ],
+   [
+    "Median Household Income",
+    "$71,840"
+   ],
+   [
+    "Poverty Rate",
+    "16.3%"
+   ],
+   [
+    "2026 General",
+    "Brooks Landgraf (R) 67.5%, 35.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-82",
+  "profile_key": "house-82",
+  "name": "Tom Craddick",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 82,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 82's largest communities are Midland, Lamesa, Odessa. Tom Craddick (R) won the seat in November 2026 with 73.4% of the vote, a 46.9-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Midland, Dawson, Martin"
+   ],
+   [
+    "Largest Communities",
+    "Midland, Lamesa, Odessa"
+   ],
+   [
+    "Population",
+    "192,153"
+   ],
+   [
+    "Median Household Income",
+    "$90,163"
+   ],
+   [
+    "Poverty Rate",
+    "11.7%"
+   ],
+   [
+    "2026 General",
+    "Tom Craddick (R) 73.4%, 46.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-83",
+  "profile_key": "house-83",
+  "name": "Dustin Burrows",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 83,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 83's largest communities are Lubbock, Snyder, Brownfield. Dustin Burrows (R) won the seat in November 2026 with 73.5% of the vote, a 47.0-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Lubbock, Scurry, Terry, Mitchell and 7 more"
+   ],
+   [
+    "Largest Communities",
+    "Lubbock, Snyder, Brownfield"
+   ],
+   [
+    "Population",
+    "190,337"
+   ],
+   [
+    "Median Household Income",
+    "$76,255"
+   ],
+   [
+    "Poverty Rate",
+    "12.6%"
+   ],
+   [
+    "2026 General",
+    "Dustin Burrows (R) 73.5%, 47.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-84",
+  "profile_key": "house-84",
+  "name": "Carl Tepper",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 84,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 84's largest communities are Lubbock, Shallowater, Abernathy. Carl Tepper (R) won the seat in November 2026 with 53.2% of the vote, a 6.4-point margin (competitive). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Lubbock"
+   ],
+   [
+    "Largest Communities",
+    "Lubbock, Shallowater, Abernathy"
+   ],
+   [
+    "Population",
+    "190,003"
+   ],
+   [
+    "Median Household Income",
+    "$54,518"
+   ],
+   [
+    "Poverty Rate",
+    "21.1%"
+   ],
+   [
+    "2026 General",
+    "Carl Tepper (R) 53.2%, 6.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-85",
+  "profile_key": "house-85",
+  "name": "Dennis Geesaman",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 85,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 85's largest communities are El Campo, Wharton, Prairie View. Dennis Geesaman (R) won the seat in November 2026 with 64.1% of the vote, a 28.2-point margin (safe). Geesaman is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Waller, Wharton, Austin, Fort Bend and 2 more"
+   ],
+   [
+    "Largest Communities",
+    "El Campo, Wharton, Prairie View"
+   ],
+   [
+    "Population",
+    "209,887"
+   ],
+   [
+    "Median Household Income",
+    "$79,717"
+   ],
+   [
+    "Poverty Rate",
+    "11.3%"
+   ],
+   [
+    "2026 General",
+    "Dennis Geesaman (R) 64.1%, 28.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-86",
+  "profile_key": "house-86",
+  "name": "Holly Jeffreys",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 86,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 86's largest communities are Amarillo, Hereford, Canyon. Holly Jeffreys (R) won the seat in November 2026 with 75.7% of the vote, a 51.5-point margin (safe). Jeffreys is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Randall, Deaf Smith, Parmer, Dallam and 3 more"
+   ],
+   [
+    "Largest Communities",
+    "Amarillo, Hereford, Canyon"
+   ],
+   [
+    "Population",
+    "190,845"
+   ],
+   [
+    "Median Household Income",
+    "$79,325"
+   ],
+   [
+    "Poverty Rate",
+    "10.6%"
+   ],
+   [
+    "2026 General",
+    "Holly Jeffreys (R) 75.7%, 51.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-87",
+  "profile_key": "house-87",
+  "name": "Caroline Fairly",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 87,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 87's largest communities are Amarillo, Dumas, Borger. Caroline Fairly (R) won the seat in November 2026 with 70.0% of the vote, a 40.0-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Potter, Moore, Hutchinson, Ochiltree and 4 more"
+   ],
+   [
+    "Largest Communities",
+    "Amarillo, Dumas, Borger"
+   ],
+   [
+    "Population",
+    "183,451"
+   ],
+   [
+    "Median Household Income",
+    "$58,816"
+   ],
+   [
+    "Poverty Rate",
+    "18.1%"
+   ],
+   [
+    "2026 General",
+    "Caroline Fairly (R) 70.0%, 40.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-88",
+  "profile_key": "house-88",
+  "name": "Ken King",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 88,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 88's largest communities are Plainview, Pampa, Andrews. Ken King (R) won the seat in November 2026 with 78.1% of the vote, a 56.1-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Hale, Gaines, Hockley, Gray and 15 more"
+   ],
+   [
+    "Largest Communities",
+    "Plainview, Pampa, Andrews"
+   ],
+   [
+    "Population",
+    "185,161"
+   ],
+   [
+    "Median Household Income",
+    "$60,735"
+   ],
+   [
+    "Poverty Rate",
+    "15.5%"
+   ],
+   [
+    "2026 General",
+    "Ken King (R) 78.1%, 56.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-89",
+  "profile_key": "house-89",
+  "name": "Angie Carraway",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 89,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 89's largest communities are Allen, Wylie, Plano. Angie Carraway (D) won the seat in November 2026 with 50.8% of the vote, a 1.6-point margin (toss up). Carraway is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Collin"
+   ],
+   [
+    "Largest Communities",
+    "Allen, Wylie, Plano"
+   ],
+   [
+    "Population",
+    "215,566"
+   ],
+   [
+    "Median Household Income",
+    "$123,226"
+   ],
+   [
+    "Poverty Rate",
+    "6.0%"
+   ],
+   [
+    "2026 General",
+    "Angie Carraway (D) 50.8%, 1.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-90",
+  "profile_key": "house-90",
+  "name": "Ramon Romero, Jr.",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 90,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 90's largest communities are Fort Worth. Ramon Romero, Jr. (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant"
+   ],
+   [
+    "Largest Communities",
+    "Fort Worth"
+   ],
+   [
+    "Population",
+    "203,267"
+   ],
+   [
+    "Median Household Income",
+    "$63,714"
+   ],
+   [
+    "Poverty Rate",
+    "17.0%"
+   ],
+   [
+    "2026 General",
+    "Ramon Romero, Jr. (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-91",
+  "profile_key": "house-91",
+  "name": "David Lowe",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 91,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 91's largest communities are North Richland Hills, Haltom City, Fort Worth. David Lowe (R) won the seat in November 2026 with 52.7% of the vote, a 5.3-point margin (competitive). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant"
+   ],
+   [
+    "Largest Communities",
+    "North Richland Hills, Haltom City, Fort Worth"
+   ],
+   [
+    "Population",
+    "188,279"
+   ],
+   [
+    "Median Household Income",
+    "$84,848"
+   ],
+   [
+    "Poverty Rate",
+    "9.3%"
+   ],
+   [
+    "2026 General",
+    "David Lowe (R) 52.7%, 5.3-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-92",
+  "profile_key": "house-92",
+  "name": "Salman Bhojani",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 92,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 92's largest communities are Arlington, Grand Prairie, Euless. Salman Bhojani (D) won the seat in November 2026 with 66.9% of the vote, a 33.9-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant"
+   ],
+   [
+    "Largest Communities",
+    "Arlington, Grand Prairie, Euless"
+   ],
+   [
+    "Population",
+    "185,798"
+   ],
+   [
+    "Median Household Income",
+    "$63,892"
+   ],
+   [
+    "Poverty Rate",
+    "14.1%"
+   ],
+   [
+    "2026 General",
+    "Salman Bhojani (D) 66.9%, 33.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-93",
+  "profile_key": "house-93",
+  "name": "Ericka Lomick",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 93,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 93's largest communities are Fort Worth, Saginaw, Blue Mound. Ericka Lomick (D) won the seat in November 2026 with 50.5% of the vote, a 1.1-point margin (toss up). Lomick is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant"
+   ],
+   [
+    "Largest Communities",
+    "Fort Worth, Saginaw, Blue Mound"
+   ],
+   [
+    "Population",
+    "212,192"
+   ],
+   [
+    "Median Household Income",
+    "$109,539"
+   ],
+   [
+    "Poverty Rate",
+    "5.3%"
+   ],
+   [
+    "2026 General",
+    "Ericka Lomick (D) 50.5%, 1.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-94",
+  "profile_key": "house-94",
+  "name": "Katie O'Brien Duzan",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 94,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 94's largest communities are Arlington, Hurst, Bedford. Katie O'Brien Duzan (D) won the seat in November 2026 with 52.5% of the vote, a 4.9-point margin (toss up). Duzan is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant"
+   ],
+   [
+    "Largest Communities",
+    "Arlington, Hurst, Bedford"
+   ],
+   [
+    "Population",
+    "186,662"
+   ],
+   [
+    "Median Household Income",
+    "$85,286"
+   ],
+   [
+    "Poverty Rate",
+    "9.2%"
+   ],
+   [
+    "2026 General",
+    "Katie O'Brien Duzan (D) 52.5%, 4.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-95",
+  "profile_key": "house-95",
+  "name": "Nicole Collier",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 95,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 95's largest communities are Fort Worth, Forest Hill, Everman. Nicole Collier (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant"
+   ],
+   [
+    "Largest Communities",
+    "Fort Worth, Forest Hill, Everman"
+   ],
+   [
+    "Population",
+    "205,659"
+   ],
+   [
+    "Median Household Income",
+    "$60,207"
+   ],
+   [
+    "Poverty Rate",
+    "20.0%"
+   ],
+   [
+    "2026 General",
+    "Nicole Collier (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-96",
+  "profile_key": "house-96",
+  "name": "Ebony Turner",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 96,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 96's largest communities are Arlington, Mansfield, Fort Worth. Ebony Turner (D) won the seat in November 2026 with 52.7% of the vote, a 5.5-point margin (competitive). Turner is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant"
+   ],
+   [
+    "Largest Communities",
+    "Arlington, Mansfield, Fort Worth"
+   ],
+   [
+    "Population",
+    "201,905"
+   ],
+   [
+    "Median Household Income",
+    "$105,612"
+   ],
+   [
+    "Poverty Rate",
+    "7.3%"
+   ],
+   [
+    "2026 General",
+    "Ebony Turner (D) 52.7%, 5.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-97",
+  "profile_key": "house-97",
+  "name": "Beth McLaughlin",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 97,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 97's largest communities are Fort Worth, Benbrook, White Settlement. Beth McLaughlin (D) won the seat in November 2026 with 50.9% of the vote, a 1.8-point margin (toss up). McLaughlin is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant"
+   ],
+   [
+    "Largest Communities",
+    "Fort Worth, Benbrook, White Settlement"
+   ],
+   [
+    "Population",
+    "196,659"
+   ],
+   [
+    "Median Household Income",
+    "$86,394"
+   ],
+   [
+    "Poverty Rate",
+    "9.8%"
+   ],
+   [
+    "2026 General",
+    "Beth McLaughlin (D) 50.9%, 1.8-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-98",
+  "profile_key": "house-98",
+  "name": "Armin Mizani",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 98,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 98's largest communities are Grapevine, Keller, Southlake. Armin Mizani (R) won the seat in November 2026 with 59.9% of the vote, a 19.8-point margin (leaning). Mizani is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant"
+   ],
+   [
+    "Largest Communities",
+    "Grapevine, Keller, Southlake"
+   ],
+   [
+    "Population",
+    "184,562"
+   ],
+   [
+    "Median Household Income",
+    "$143,969"
+   ],
+   [
+    "Poverty Rate",
+    "4.5%"
+   ],
+   [
+    "2026 General",
+    "Armin Mizani (R) 59.9%, 19.8-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-99",
+  "profile_key": "house-99",
+  "name": "Charlie Geren",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 99,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 99's largest communities are Fort Worth, Saginaw, Azle. Charlie Geren (R) won the seat in November 2026 with 52.9% of the vote, a 5.9-point margin (competitive). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant"
+   ],
+   [
+    "Largest Communities",
+    "Fort Worth, Saginaw, Azle"
+   ],
+   [
+    "Population",
+    "201,547"
+   ],
+   [
+    "Median Household Income",
+    "$78,340"
+   ],
+   [
+    "Poverty Rate",
+    "13.9%"
+   ],
+   [
+    "2026 General",
+    "Charlie Geren (R) 52.9%, 5.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-100",
+  "profile_key": "house-100",
+  "name": "Venton Jones",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 100,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 100's largest communities are Dallas. Venton Jones (D) won the seat in November 2026 with 87.6% of the vote, a 75.2-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Dallas"
+   ],
+   [
+    "Population",
+    "184,230"
+   ],
+   [
+    "Median Household Income",
+    "$55,815"
+   ],
+   [
+    "Poverty Rate",
+    "22.8%"
+   ],
+   [
+    "2026 General",
+    "Venton Jones (D) 87.6%, 75.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-101",
+  "profile_key": "house-101",
+  "name": "Junior Ezeonu",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 101,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 101's largest communities are Arlington, Grand Prairie, Mansfield. Junior Ezeonu (D) was unopposed in November 2026. Ezeonu is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant"
+   ],
+   [
+    "Largest Communities",
+    "Arlington, Grand Prairie, Mansfield"
+   ],
+   [
+    "Population",
+    "200,860"
+   ],
+   [
+    "Median Household Income",
+    "$88,515"
+   ],
+   [
+    "Poverty Rate",
+    "11.6%"
+   ],
+   [
+    "2026 General",
+    "Junior Ezeonu (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-102",
+  "profile_key": "house-102",
+  "name": "Ana-María Rodríguez Ramos",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 102,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 102's largest communities are Dallas, Garland, Richardson. Ana-María Rodríguez Ramos (D) won the seat in November 2026 with 68.9% of the vote, a 37.7-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Dallas, Garland, Richardson"
+   ],
+   [
+    "Population",
+    "187,929"
+   ],
+   [
+    "Median Household Income",
+    "$62,365"
+   ],
+   [
+    "Poverty Rate",
+    "16.8%"
+   ],
+   [
+    "2026 General",
+    "Ana-María Rodríguez Ramos (D) 68.9%, 37.7-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-103",
+  "profile_key": "house-103",
+  "name": "Rafael Anchía",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 103,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 103's largest communities are Dallas, Carrollton, Farmers Branch. Rafael Anchía (D) won the seat in November 2026 with 77.8% of the vote, a 55.5-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Dallas, Carrollton, Farmers Branch"
+   ],
+   [
+    "Population",
+    "189,423"
+   ],
+   [
+    "Median Household Income",
+    "$74,310"
+   ],
+   [
+    "Poverty Rate",
+    "14.9%"
+   ],
+   [
+    "2026 General",
+    "Rafael Anchía (D) 77.8%, 55.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-104",
+  "profile_key": "house-104",
+  "name": "Jessica González",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 104,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 104's largest communities are Grand Prairie, Dallas, Cockrell Hill. Jessica González (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Grand Prairie, Dallas, Cockrell Hill"
+   ],
+   [
+    "Population",
+    "187,213"
+   ],
+   [
+    "Median Household Income",
+    "$66,976"
+   ],
+   [
+    "Poverty Rate",
+    "16.0%"
+   ],
+   [
+    "2026 General",
+    "Jessica González (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-105",
+  "profile_key": "house-105",
+  "name": "Thresa \"Terry\" Meza",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 105,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 105's largest communities are Irving. Thresa \"Terry\" Meza (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Irving"
+   ],
+   [
+    "Population",
+    "191,992"
+   ],
+   [
+    "Median Household Income",
+    "$71,975"
+   ],
+   [
+    "Poverty Rate",
+    "12.2%"
+   ],
+   [
+    "2026 General",
+    "Thresa \"Terry\" Meza (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-106",
+  "profile_key": "house-106",
+  "name": "Jared Patterson",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 106,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 106's largest communities are Frisco, The Colony, Providence Village. Jared Patterson (R) won the seat in November 2026 with 51.5% of the vote, a 3.1-point margin (toss up). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Denton"
+   ],
+   [
+    "Largest Communities",
+    "Frisco, The Colony, Providence Village"
+   ],
+   [
+    "Population",
+    "220,507"
+   ],
+   [
+    "Median Household Income",
+    "$134,275"
+   ],
+   [
+    "Poverty Rate",
+    "5.2%"
+   ],
+   [
+    "2026 General",
+    "Jared Patterson (R) 51.5%, 3.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-107",
+  "profile_key": "house-107",
+  "name": "Linda Garcia",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 107,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 107's largest communities are Garland, Mesquite, Dallas. Linda Garcia (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Garland, Mesquite, Dallas"
+   ],
+   [
+    "Population",
+    "183,092"
+   ],
+   [
+    "Median Household Income",
+    "$66,583"
+   ],
+   [
+    "Poverty Rate",
+    "14.2%"
+   ],
+   [
+    "2026 General",
+    "Linda Garcia (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-108",
+  "profile_key": "house-108",
+  "name": "Morgan Meyer",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 108,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 108's largest communities are Dallas, University Park, Highland Park. Morgan Meyer (R) won the seat in November 2026 with 56.1% of the vote, a 12.2-point margin (leaning). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Dallas, University Park, Highland Park"
+   ],
+   [
+    "Population",
+    "181,544"
+   ],
+   [
+    "Median Household Income",
+    "$146,957"
+   ],
+   [
+    "Poverty Rate",
+    "6.2%"
+   ],
+   [
+    "2026 General",
+    "Morgan Meyer (R) 56.1%, 12.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-109",
+  "profile_key": "house-109",
+  "name": "Aicha Davis",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 109,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 109's largest communities are Cedar Hill, Lancaster, DeSoto. Aicha Davis (D) won the seat in November 2026 with 83.9% of the vote, a 67.9-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Cedar Hill, Lancaster, DeSoto"
+   ],
+   [
+    "Population",
+    "190,307"
+   ],
+   [
+    "Median Household Income",
+    "$76,767"
+   ],
+   [
+    "Poverty Rate",
+    "13.1%"
+   ],
+   [
+    "2026 General",
+    "Aicha Davis (D) 83.9%, 67.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-110",
+  "profile_key": "house-110",
+  "name": "Toni Rose",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 110,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 110's largest communities are Dallas, Balch Springs. Toni Rose (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Dallas, Balch Springs"
+   ],
+   [
+    "Population",
+    "185,292"
+   ],
+   [
+    "Median Household Income",
+    "$53,114"
+   ],
+   [
+    "Poverty Rate",
+    "22.2%"
+   ],
+   [
+    "2026 General",
+    "Toni Rose (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-111",
+  "profile_key": "house-111",
+  "name": "Yvonne Davis",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 111,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 111's largest communities are Dallas, Duncanville, DeSoto. Yvonne Davis (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Dallas, Duncanville, DeSoto"
+   ],
+   [
+    "Population",
+    "190,627"
+   ],
+   [
+    "Median Household Income",
+    "$67,368"
+   ],
+   [
+    "Poverty Rate",
+    "16.4%"
+   ],
+   [
+    "2026 General",
+    "Yvonne Davis (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-112",
+  "profile_key": "house-112",
+  "name": "Zach Herbert",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 112,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 112's largest communities are Rowlett, Garland, Richardson. Zach Herbert (D) won the seat in November 2026 with 53.6% of the vote, a 7.1-point margin (competitive). Herbert is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Rowlett, Garland, Richardson"
+   ],
+   [
+    "Population",
+    "184,638"
+   ],
+   [
+    "Median Household Income",
+    "$107,985"
+   ],
+   [
+    "Poverty Rate",
+    "6.9%"
+   ],
+   [
+    "2026 General",
+    "Zach Herbert (D) 53.6%, 7.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-113",
+  "profile_key": "house-113",
+  "name": "Rhetta Bowers",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 113,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 113's largest communities are Mesquite, Garland, Rowlett. Rhetta Bowers (D) won the seat in November 2026 with 67.3% of the vote, a 34.6-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Mesquite, Garland, Rowlett"
+   ],
+   [
+    "Population",
+    "182,831"
+   ],
+   [
+    "Median Household Income",
+    "$78,799"
+   ],
+   [
+    "Poverty Rate",
+    "12.1%"
+   ],
+   [
+    "2026 General",
+    "Rhetta Bowers (D) 67.3%, 34.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-114",
+  "profile_key": "house-114",
+  "name": "John Bryant",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 114,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 114's largest communities are Dallas. John Bryant (D) won the seat in November 2026 with 70.2% of the vote, a 40.4-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Dallas"
+   ],
+   [
+    "Population",
+    "183,650"
+   ],
+   [
+    "Median Household Income",
+    "$81,516"
+   ],
+   [
+    "Poverty Rate",
+    "12.5%"
+   ],
+   [
+    "2026 General",
+    "John Bryant (D) 70.2%, 40.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-115",
+  "profile_key": "house-115",
+  "name": "Cassandra Garcia Hernandez",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 115,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 115's largest communities are Irving, Coppell, Dallas. Cassandra Garcia Hernandez (D) won the seat in November 2026 with 64.5% of the vote, a 29.0-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Irving, Coppell, Dallas"
+   ],
+   [
+    "Population",
+    "198,411"
+   ],
+   [
+    "Median Household Income",
+    "$94,299"
+   ],
+   [
+    "Poverty Rate",
+    "8.8%"
+   ],
+   [
+    "2026 General",
+    "Cassandra Garcia Hernandez (D) 64.5%, 29.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-116",
+  "profile_key": "house-116",
+  "name": "Trey Martinez Fischer",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 116,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 116's largest communities are San Antonio, Leon Valley, Balcones Heights. Trey Martinez Fischer (D) won the seat in November 2026 with 75.8% of the vote, a 51.6-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bexar"
+   ],
+   [
+    "Largest Communities",
+    "San Antonio, Leon Valley, Balcones Heights"
+   ],
+   [
+    "Population",
+    "208,653"
+   ],
+   [
+    "Median Household Income",
+    "$54,334"
+   ],
+   [
+    "Poverty Rate",
+    "22.7%"
+   ],
+   [
+    "2026 General",
+    "Trey Martinez Fischer (D) 75.8%, 51.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-117",
+  "profile_key": "house-117",
+  "name": "Philip Cortez",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 117,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 117's largest communities are San Antonio. Philip Cortez (D) won the seat in November 2026 with 69.3% of the vote, a 38.7-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bexar"
+   ],
+   [
+    "Largest Communities",
+    "San Antonio"
+   ],
+   [
+    "Population",
+    "216,142"
+   ],
+   [
+    "Median Household Income",
+    "$76,584"
+   ],
+   [
+    "Poverty Rate",
+    "13.4%"
+   ],
+   [
+    "2026 General",
+    "Philip Cortez (D) 69.3%, 38.7-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-118",
+  "profile_key": "house-118",
+  "name": "Kristian Carranza",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 118,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 118's largest communities are San Antonio, Universal City, Live Oak. Kristian Carranza (D) won the seat in November 2026 with 61.7% of the vote, a 23.4-point margin (safe). Carranza is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bexar"
+   ],
+   [
+    "Largest Communities",
+    "San Antonio, Universal City, Live Oak"
+   ],
+   [
+    "Population",
+    "214,515"
+   ],
+   [
+    "Median Household Income",
+    "$73,948"
+   ],
+   [
+    "Poverty Rate",
+    "12.7%"
+   ],
+   [
+    "2026 General",
+    "Kristian Carranza (D) 61.7%, 23.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-119",
+  "profile_key": "house-119",
+  "name": "Liz Campos",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 119,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 119's largest communities are San Antonio, Converse, Universal City. Liz Campos (D) won the seat in November 2026 with 72.1% of the vote, a 44.2-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bexar"
+   ],
+   [
+    "Largest Communities",
+    "San Antonio, Converse, Universal City"
+   ],
+   [
+    "Population",
+    "207,901"
+   ],
+   [
+    "Median Household Income",
+    "$62,992"
+   ],
+   [
+    "Poverty Rate",
+    "17.0%"
+   ],
+   [
+    "2026 General",
+    "Liz Campos (D) 72.1%, 44.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-120",
+  "profile_key": "house-120",
+  "name": "Barbara Gervin-Hawkins",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 120,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 120's largest communities are San Antonio, Kirby, Windcrest. Barbara Gervin-Hawkins (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bexar"
+   ],
+   [
+    "Largest Communities",
+    "San Antonio, Kirby, Windcrest"
+   ],
+   [
+    "Population",
+    "206,647"
+   ],
+   [
+    "Median Household Income",
+    "$61,026"
+   ],
+   [
+    "Poverty Rate",
+    "19.2%"
+   ],
+   [
+    "2026 General",
+    "Barbara Gervin-Hawkins (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-121",
+  "profile_key": "house-121",
+  "name": "Zack Dunn",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 121,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 121's largest communities are San Antonio, Timberwood Park, Alamo Heights. Zack Dunn (D) won the seat in November 2026 with 54.1% of the vote, a 8.1-point margin (competitive). Dunn is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bexar"
+   ],
+   [
+    "Largest Communities",
+    "San Antonio, Timberwood Park, Alamo Heights"
+   ],
+   [
+    "Population",
+    "206,796"
+   ],
+   [
+    "Median Household Income",
+    "$98,047"
+   ],
+   [
+    "Poverty Rate",
+    "6.8%"
+   ],
+   [
+    "2026 General",
+    "Zack Dunn (D) 54.1%, 8.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-122",
+  "profile_key": "house-122",
+  "name": "Mark Dorazio",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 122,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 122's largest communities are San Antonio, Timberwood Park, Scenic Oaks. Mark Dorazio (R) won the seat in November 2026 with 50.9% of the vote, a 1.8-point margin (toss up). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bexar"
+   ],
+   [
+    "Largest Communities",
+    "San Antonio, Timberwood Park, Scenic Oaks"
+   ],
+   [
+    "Population",
+    "207,624"
+   ],
+   [
+    "Median Household Income",
+    "$134,302"
+   ],
+   [
+    "Poverty Rate",
+    "4.5%"
+   ],
+   [
+    "2026 General",
+    "Mark Dorazio (R) 50.9%, 1.8-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-123",
+  "profile_key": "house-123",
+  "name": "Diego Bernal",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 123,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 123's largest communities are San Antonio, Castle Hills, Balcones Heights. Diego Bernal (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bexar"
+   ],
+   [
+    "Largest Communities",
+    "San Antonio, Castle Hills, Balcones Heights"
+   ],
+   [
+    "Population",
+    "201,919"
+   ],
+   [
+    "Median Household Income",
+    "$57,146"
+   ],
+   [
+    "Poverty Rate",
+    "20.3%"
+   ],
+   [
+    "2026 General",
+    "Diego Bernal (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-124",
+  "profile_key": "house-124",
+  "name": "Josey Garcia",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 124,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 124's largest communities are San Antonio, Lackland AFB. Josey Garcia (D) won the seat in November 2026 with 73.2% of the vote, a 46.4-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bexar"
+   ],
+   [
+    "Largest Communities",
+    "San Antonio, Lackland AFB"
+   ],
+   [
+    "Population",
+    "189,927"
+   ],
+   [
+    "Median Household Income",
+    "$65,402"
+   ],
+   [
+    "Poverty Rate",
+    "16.9%"
+   ],
+   [
+    "2026 General",
+    "Josey Garcia (D) 73.2%, 46.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-125",
+  "profile_key": "house-125",
+  "name": "Adrian Reyna",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 125,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 125's largest communities are San Antonio, Leon Valley, Helotes. Adrian Reyna (D) won the seat in November 2026 with 67.5% of the vote, a 35.1-point margin (safe). Reyna is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bexar"
+   ],
+   [
+    "Largest Communities",
+    "San Antonio, Leon Valley, Helotes"
+   ],
+   [
+    "Population",
+    "207,217"
+   ],
+   [
+    "Median Household Income",
+    "$73,542"
+   ],
+   [
+    "Poverty Rate",
+    "13.6%"
+   ],
+   [
+    "2026 General",
+    "Adrian Reyna (D) 67.5%, 35.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-126",
+  "profile_key": "house-126",
+  "name": "Stefanie Bord",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 126,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 126's largest communities are Houston. Stefanie Bord (D) won the seat in November 2026 with 50.2% of the vote, a 0.4-point margin (toss up). Bord is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston"
+   ],
+   [
+    "Population",
+    "202,084"
+   ],
+   [
+    "Median Household Income",
+    "$91,224"
+   ],
+   [
+    "Poverty Rate",
+    "10.4%"
+   ],
+   [
+    "2026 General",
+    "Stefanie Bord (D) 50.2%, 0.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-127",
+  "profile_key": "house-127",
+  "name": "Michelle Williams",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 127,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 127's largest communities are Houston, Atascocita, Spring. Michelle Williams (D) won the seat in November 2026 with 51.2% of the vote, a 2.3-point margin (toss up). Williams is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Atascocita, Spring"
+   ],
+   [
+    "Population",
+    "217,029"
+   ],
+   [
+    "Median Household Income",
+    "$105,809"
+   ],
+   [
+    "Poverty Rate",
+    "8.9%"
+   ],
+   [
+    "2026 General",
+    "Michelle Williams (D) 51.2%, 2.3-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-128",
+  "profile_key": "house-128",
+  "name": "Tom Butler",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 128,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 128's largest communities are Baytown, Deer Park, La Porte. Tom Butler (R) won the seat in November 2026 with 57.2% of the vote, a 14.4-point margin (leaning). Butler is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Baytown, Deer Park, La Porte"
+   ],
+   [
+    "Population",
+    "193,048"
+   ],
+   [
+    "Median Household Income",
+    "$80,667"
+   ],
+   [
+    "Poverty Rate",
+    "12.9%"
+   ],
+   [
+    "2026 General",
+    "Tom Butler (R) 57.2%, 14.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-129",
+  "profile_key": "house-129",
+  "name": "Scott Bowen",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 129,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 129's largest communities are Houston, Pasadena, La Porte. Scott Bowen (R) won the seat in November 2026 with 50.6% of the vote, a 1.1-point margin (toss up). Bowen is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Pasadena, La Porte"
+   ],
+   [
+    "Population",
+    "201,421"
+   ],
+   [
+    "Median Household Income",
+    "$92,662"
+   ],
+   [
+    "Poverty Rate",
+    "8.5%"
+   ],
+   [
+    "2026 General",
+    "Scott Bowen (R) 50.6%, 1.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-130",
+  "profile_key": "house-130",
+  "name": "Tom Oliverson",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 130,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 130's largest communities are Tomball, Houston, Waller. Tom Oliverson (R) won the seat in November 2026 with 58.6% of the vote, a 17.1-point margin (leaning). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Tomball, Houston, Waller"
+   ],
+   [
+    "Population",
+    "199,671"
+   ],
+   [
+    "Median Household Income",
+    "$119,650"
+   ],
+   [
+    "Poverty Rate",
+    "6.1%"
+   ],
+   [
+    "2026 General",
+    "Tom Oliverson (R) 58.6%, 17.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-131",
+  "profile_key": "house-131",
+  "name": "Staci Childs",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 131,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 131's largest communities are Houston, Missouri City, Stafford. Staci Childs (D) won the seat in November 2026 with 85.4% of the vote, a 70.8-point margin (safe). Childs is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Missouri City, Stafford"
+   ],
+   [
+    "Population",
+    "207,584"
+   ],
+   [
+    "Median Household Income",
+    "$53,696"
+   ],
+   [
+    "Poverty Rate",
+    "24.1%"
+   ],
+   [
+    "2026 General",
+    "Staci Childs (D) 85.4%, 70.8-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-132",
+  "profile_key": "house-132",
+  "name": "Sara McGee",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 132,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 132's largest communities are Houston, Katy, Cinco Ranch. Sara McGee (D) won the seat in November 2026 with 53.8% of the vote, a 7.6-point margin (competitive). McGee is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Katy, Cinco Ranch"
+   ],
+   [
+    "Population",
+    "221,285"
+   ],
+   [
+    "Median Household Income",
+    "$116,083"
+   ],
+   [
+    "Poverty Rate",
+    "7.9%"
+   ],
+   [
+    "2026 General",
+    "Sara McGee (D) 53.8%, 7.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-133",
+  "profile_key": "house-133",
+  "name": "Mano DeAyala",
+  "title": "Rep.",
+  "party": "R",
+  "chamber": "House",
+  "district": 133,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 133's largest communities are Houston, Hunters Creek Village, Bunker Hill Village. Mano DeAyala (R) won the seat in November 2026 with 53.1% of the vote, a 6.2-point margin (competitive). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Hunters Creek Village, Bunker Hill Village"
+   ],
+   [
+    "Population",
+    "187,066"
+   ],
+   [
+    "Median Household Income",
+    "$86,024"
+   ],
+   [
+    "Poverty Rate",
+    "10.2%"
+   ],
+   [
+    "2026 General",
+    "Mano DeAyala (R) 53.1%, 6.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-134",
+  "profile_key": "house-134",
+  "name": "Ann Johnson",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 134,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 134's largest communities are Houston, Bellaire, West University Place. Ann Johnson (D) won the seat in November 2026 with 66.8% of the vote, a 33.6-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Bellaire, West University Place"
+   ],
+   [
+    "Population",
+    "205,478"
+   ],
+   [
+    "Median Household Income",
+    "$119,753"
+   ],
+   [
+    "Poverty Rate",
+    "7.2%"
+   ],
+   [
+    "2026 General",
+    "Ann Johnson (D) 66.8%, 33.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-135",
+  "profile_key": "house-135",
+  "name": "Odus Evbagharu",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 135,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 135's largest communities are Houston. Odus Evbagharu (D) won the seat in November 2026 with 67.4% of the vote, a 34.8-point margin (safe). Evbagharu is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston"
+   ],
+   [
+    "Population",
+    "209,038"
+   ],
+   [
+    "Median Household Income",
+    "$87,216"
+   ],
+   [
+    "Poverty Rate",
+    "10.6%"
+   ],
+   [
+    "2026 General",
+    "Odus Evbagharu (D) 67.4%, 34.8-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-136",
+  "profile_key": "house-136",
+  "name": "John Bucy III",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 136,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 136's largest communities are Round Rock, Austin, Cedar Park. John Bucy III (D) won the seat in November 2026 with 70.1% of the vote, a 40.2-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Williamson"
+   ],
+   [
+    "Largest Communities",
+    "Round Rock, Austin, Cedar Park"
+   ],
+   [
+    "Population",
+    "207,046"
+   ],
+   [
+    "Median Household Income",
+    "$97,269"
+   ],
+   [
+    "Poverty Rate",
+    "7.9%"
+   ],
+   [
+    "2026 General",
+    "John Bucy III (D) 70.1%, 40.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-137",
+  "profile_key": "house-137",
+  "name": "Gene Wu",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 137,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 137's largest communities are Houston, Piney Point Village. Gene Wu (D) won the seat in November 2026 with 70.3% of the vote, a 40.7-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Piney Point Village"
+   ],
+   [
+    "Population",
+    "201,493"
+   ],
+   [
+    "Median Household Income",
+    "$48,583"
+   ],
+   [
+    "Poverty Rate",
+    "26.5%"
+   ],
+   [
+    "2026 General",
+    "Gene Wu (D) 70.3%, 40.7-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-138",
+  "profile_key": "house-138",
+  "name": "Tyler Smith",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 138,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 138's largest communities are Houston, Jersey Village, Spring Valley Village. Tyler Smith (D) won the seat in November 2026 with 51.9% of the vote, a 3.8-point margin (toss up). Smith is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Jersey Village, Spring Valley Village"
+   ],
+   [
+    "Population",
+    "203,082"
+   ],
+   [
+    "Median Household Income",
+    "$85,738"
+   ],
+   [
+    "Poverty Rate",
+    "13.4%"
+   ],
+   [
+    "2026 General",
+    "Tyler Smith (D) 51.9%, 3.8-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-139",
+  "profile_key": "house-139",
+  "name": "Charlene Ward Johnson",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 139,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 139's largest communities are Houston. Charlene Ward Johnson (D) won the seat in November 2026 with 78.3% of the vote, a 56.5-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston"
+   ],
+   [
+    "Population",
+    "213,424"
+   ],
+   [
+    "Median Household Income",
+    "$61,441"
+   ],
+   [
+    "Poverty Rate",
+    "20.9%"
+   ],
+   [
+    "2026 General",
+    "Charlene Ward Johnson (D) 78.3%, 56.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-140",
+  "profile_key": "house-140",
+  "name": "Armando Walle",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 140,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 140's largest communities are Houston, Aldine. Armando Walle (D) won the seat in November 2026 with 81.2% of the vote, a 62.5-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Aldine"
+   ],
+   [
+    "Population",
+    "184,046"
+   ],
+   [
+    "Median Household Income",
+    "$50,698"
+   ],
+   [
+    "Poverty Rate",
+    "25.9%"
+   ],
+   [
+    "2026 General",
+    "Armando Walle (D) 81.2%, 62.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-141",
+  "profile_key": "house-141",
+  "name": "Senfronia Thompson",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 141,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 141's largest communities are Houston, Humble, Aldine. Senfronia Thompson (D) won the seat in November 2026 with 86.9% of the vote, a 73.9-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Humble, Aldine"
+   ],
+   [
+    "Population",
+    "203,505"
+   ],
+   [
+    "Median Household Income",
+    "$46,281"
+   ],
+   [
+    "Poverty Rate",
+    "28.2%"
+   ],
+   [
+    "2026 General",
+    "Senfronia Thompson (D) 86.9%, 73.9-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-142",
+  "profile_key": "house-142",
+  "name": "Harold V. Dutton, Jr.",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 142,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 142's largest communities are Houston, Atascocita, Barrett. Harold V. Dutton, Jr. (D) won the seat in November 2026 with 80.9% of the vote, a 61.8-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Atascocita, Barrett"
+   ],
+   [
+    "Population",
+    "196,038"
+   ],
+   [
+    "Median Household Income",
+    "$65,894"
+   ],
+   [
+    "Poverty Rate",
+    "19.8%"
+   ],
+   [
+    "2026 General",
+    "Harold V. Dutton, Jr. (D) 80.9%, 61.8-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-143",
+  "profile_key": "house-143",
+  "name": "Ana Hernandez",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 143,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 143's largest communities are Houston, Channelview, Baytown. Ana Hernandez (D) won the seat in November 2026 with 77.8% of the vote, a 55.6-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Channelview, Baytown"
+   ],
+   [
+    "Population",
+    "193,571"
+   ],
+   [
+    "Median Household Income",
+    "$54,397"
+   ],
+   [
+    "Poverty Rate",
+    "21.4%"
+   ],
+   [
+    "2026 General",
+    "Ana Hernandez (D) 77.8%, 55.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-144",
+  "profile_key": "house-144",
+  "name": "Mary Ann Perez",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 144,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 144's largest communities are Pasadena, Houston, South Houston. Mary Ann Perez (D) won the seat in November 2026 with 70.3% of the vote, a 40.6-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Pasadena, Houston, South Houston"
+   ],
+   [
+    "Population",
+    "201,270"
+   ],
+   [
+    "Median Household Income",
+    "$60,238"
+   ],
+   [
+    "Poverty Rate",
+    "20.8%"
+   ],
+   [
+    "2026 General",
+    "Mary Ann Perez (D) 70.3%, 40.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-145",
+  "profile_key": "house-145",
+  "name": "Christina Morales",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 145,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 145's largest communities are Houston. Christina Morales (D) won the seat in November 2026 with 77.6% of the vote, a 55.1-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston"
+   ],
+   [
+    "Population",
+    "183,855"
+   ],
+   [
+    "Median Household Income",
+    "$71,249"
+   ],
+   [
+    "Poverty Rate",
+    "19.2%"
+   ],
+   [
+    "2026 General",
+    "Christina Morales (D) 77.6%, 55.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-146",
+  "profile_key": "house-146",
+  "name": "Lauren Simmons",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 146,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 146's largest communities are Houston. Lauren Simmons (D) won the seat in November 2026 with 83.1% of the vote, a 66.2-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston"
+   ],
+   [
+    "Population",
+    "194,504"
+   ],
+   [
+    "Median Household Income",
+    "$57,081"
+   ],
+   [
+    "Poverty Rate",
+    "22.9%"
+   ],
+   [
+    "2026 General",
+    "Lauren Simmons (D) 83.1%, 66.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-147",
+  "profile_key": "house-147",
+  "name": "Jolanda Jones",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 147,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 147's largest communities are Houston. Jolanda Jones (D) won the seat in November 2026 with 84.3% of the vote, a 68.6-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston"
+   ],
+   [
+    "Population",
+    "202,649"
+   ],
+   [
+    "Median Household Income",
+    "$70,945"
+   ],
+   [
+    "Poverty Rate",
+    "20.5%"
+   ],
+   [
+    "2026 General",
+    "Jolanda Jones (D) 84.3%, 68.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-148",
+  "profile_key": "house-148",
+  "name": "Penny Morales Shaw",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 148,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 148's largest communities are Houston. Penny Morales Shaw (D) won the seat in November 2026 with 67.7% of the vote, a 35.4-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston"
+   ],
+   [
+    "Population",
+    "209,370"
+   ],
+   [
+    "Median Household Income",
+    "$67,819"
+   ],
+   [
+    "Poverty Rate",
+    "19.3%"
+   ],
+   [
+    "2026 General",
+    "Penny Morales Shaw (D) 67.7%, 35.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-149",
+  "profile_key": "house-149",
+  "name": "Darlene Breaux",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 149,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 149's largest communities are Houston, Mission Bend. Darlene Breaux (D) won the seat in November 2026 with 68.5% of the vote, a 37.0-point margin (safe). Breaux is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Mission Bend"
+   ],
+   [
+    "Population",
+    "198,209"
+   ],
+   [
+    "Median Household Income",
+    "$64,469"
+   ],
+   [
+    "Poverty Rate",
+    "17.7%"
+   ],
+   [
+    "2026 General",
+    "Darlene Breaux (D) 68.5%, 37.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "house-150",
+  "profile_key": "house-150",
+  "name": "A'Yonna Kellum",
+  "title": "Rep.",
+  "party": "D",
+  "chamber": "House",
+  "district": 150,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "HD 150's largest communities are Spring, The Woodlands, Houston. A'Yonna Kellum (D) won the seat in November 2026 with 50.6% of the vote, a 1.2-point margin (toss up). Kellum is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Spring, The Woodlands, Houston"
+   ],
+   [
+    "Population",
+    "209,583"
+   ],
+   [
+    "Median Household Income",
+    "$102,528"
+   ],
+   [
+    "Poverty Rate",
+    "9.4%"
+   ],
+   [
+    "2026 General",
+    "A'Yonna Kellum (D) 50.6%, 1.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-1",
+  "profile_key": "senate-1",
+  "name": "Bryan Hughes",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 1,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 1's largest communities are Tyler, Longview, Texarkana. Bryan Hughes (R) won the seat in November 2026 with 71.6% of the vote, a 43.2-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Smith, Gregg, Bowie, Harrison and 15 more"
+   ],
+   [
+    "Largest Communities",
+    "Tyler, Longview, Texarkana"
+   ],
+   [
+    "Population",
+    "942,588"
+   ],
+   [
+    "Median Household Income",
+    "$65,805"
+   ],
+   [
+    "Poverty Rate",
+    "14.4%"
+   ],
+   [
+    "2026 General",
+    "Bryan Hughes (R) 71.6%, 43.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-2",
+  "profile_key": "senate-2",
+  "name": "Bob Hall",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 2,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 2's largest communities are Garland, Richardson, Dallas. Bob Hall (R) won the seat in November 2026 with 51.4% of the vote, a 2.7-point margin (toss up). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas, Kaufman, Rockwall, Collin and 3 more"
+   ],
+   [
+    "Largest Communities",
+    "Garland, Richardson, Dallas"
+   ],
+   [
+    "Population",
+    "1,018,029"
+   ],
+   [
+    "Median Household Income",
+    "$88,484"
+   ],
+   [
+    "Poverty Rate",
+    "10.0%"
+   ],
+   [
+    "2026 General",
+    "Bob Hall (R) 51.4%, 2.7-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-3",
+  "profile_key": "senate-3",
+  "name": "Trent Ashby",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 3,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 3's largest communities are Beaumont, Lufkin, Nacogdoches. Trent Ashby (R) won the seat in November 2026 with 69.5% of the vote, a 39.0-point margin (safe). Ashby is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Jefferson, Liberty, Angelina, Orange and 14 more"
+   ],
+   [
+    "Largest Communities",
+    "Beaumont, Lufkin, Nacogdoches"
+   ],
+   [
+    "Population",
+    "983,924"
+   ],
+   [
+    "Median Household Income",
+    "$62,100"
+   ],
+   [
+    "Poverty Rate",
+    "17.3%"
+   ],
+   [
+    "2026 General",
+    "Trent Ashby (R) 69.5%, 39.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-4",
+  "profile_key": "senate-4",
+  "name": "Brett Ligon",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 4,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 4's largest communities are Conroe, The Woodlands, Houston. Brett Ligon (R) won the seat in November 2026 with 58.3% of the vote, a 16.6-point margin (leaning). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Montgomery, Harris, Jefferson, Chambers and 1 more"
+   ],
+   [
+    "Largest Communities",
+    "Conroe, The Woodlands, Houston"
+   ],
+   [
+    "Population",
+    "1,024,987"
+   ],
+   [
+    "Median Household Income",
+    "$91,387"
+   ],
+   [
+    "Poverty Rate",
+    "10.9%"
+   ],
+   [
+    "2026 General",
+    "Brett Ligon (R) 58.3%, 16.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-5",
+  "profile_key": "senate-5",
+  "name": "Charles Schwertner",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 5,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 5's largest communities are College Station, Round Rock, Bryan. Charles Schwertner (R) won the seat in November 2026 with 53.3% of the vote, a 6.6-point margin (competitive). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Williamson, Brazos, Bastrop, Walker and 7 more"
+   ],
+   [
+    "Largest Communities",
+    "College Station, Round Rock, Bryan"
+   ],
+   [
+    "Population",
+    "1,012,661"
+   ],
+   [
+    "Median Household Income",
+    "$82,234"
+   ],
+   [
+    "Poverty Rate",
+    "13.0%"
+   ],
+   [
+    "2026 General",
+    "Charles Schwertner (R) 53.3%, 6.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-6",
+  "profile_key": "senate-6",
+  "name": "Carol Alvarado",
+  "title": "Sen.",
+  "party": "D",
+  "chamber": "Senate",
+  "district": 6,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 6's largest communities are Houston, Pasadena, Channelview. Carol Alvarado (D) holds the seat; it was not on the 2026 ballot. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Pasadena, Channelview"
+   ],
+   [
+    "Population",
+    "939,748"
+   ],
+   [
+    "Median Household Income",
+    "$54,816"
+   ],
+   [
+    "Poverty Rate",
+    "23.0%"
+   ],
+   [
+    "2026 General",
+    "Seat not on the 2026 ballot"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-7",
+  "profile_key": "senate-7",
+  "name": "Paul Bettencourt",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 7,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 7's largest communities are Houston, The Woodlands, Tomball. Paul Bettencourt (R) holds the seat; it was not on the 2026 ballot. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris, Montgomery"
+   ],
+   [
+    "Largest Communities",
+    "Houston, The Woodlands, Tomball"
+   ],
+   [
+    "Population",
+    "994,464"
+   ],
+   [
+    "Median Household Income",
+    "$100,887"
+   ],
+   [
+    "Poverty Rate",
+    "9.5%"
+   ],
+   [
+    "2026 General",
+    "Seat not on the 2026 ballot"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-8",
+  "profile_key": "senate-8",
+  "name": "Angela Paxton",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 8,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 8's largest communities are Plano, McKinney, Allen. Angela Paxton (R) holds the seat; it was not on the 2026 ballot. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Collin, Hunt, Rains"
+   ],
+   [
+    "Largest Communities",
+    "Plano, McKinney, Allen"
+   ],
+   [
+    "Population",
+    "1,056,826"
+   ],
+   [
+    "Median Household Income",
+    "$116,112"
+   ],
+   [
+    "Poverty Rate",
+    "6.6%"
+   ],
+   [
+    "2026 General",
+    "Seat not on the 2026 ballot"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-9",
+  "profile_key": "senate-9",
+  "name": "Taylor Rehmet",
+  "title": "Sen.",
+  "party": "D",
+  "chamber": "Senate",
+  "district": 9,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 9's largest communities are Fort Worth, North Richland Hills, Haltom City. Taylor Rehmet (D) won the seat in November 2026 with 51.3% of the vote, a 2.5-point margin (toss up). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant"
+   ],
+   [
+    "Largest Communities",
+    "Fort Worth, North Richland Hills, Haltom City"
+   ],
+   [
+    "Population",
+    "988,860"
+   ],
+   [
+    "Median Household Income",
+    "$88,815"
+   ],
+   [
+    "Poverty Rate",
+    "9.9%"
+   ],
+   [
+    "2026 General",
+    "Taylor Rehmet (D) 51.3%, 2.5-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-10",
+  "profile_key": "senate-10",
+  "name": "Phil King",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 10,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 10's largest communities are Fort Worth, Arlington, Burleson. Phil King (R) holds the seat; it was not on the 2026 ballot. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant, Johnson, Parker, Brown and 4 more"
+   ],
+   [
+    "Largest Communities",
+    "Fort Worth, Arlington, Burleson"
+   ],
+   [
+    "Population",
+    "980,870"
+   ],
+   [
+    "Median Household Income",
+    "$77,142"
+   ],
+   [
+    "Poverty Rate",
+    "12.8%"
+   ],
+   [
+    "2026 General",
+    "Seat not on the 2026 ballot"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-11",
+  "profile_key": "senate-11",
+  "name": "Dennis Paul",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 11,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 11's largest communities are Pearland, League City, Houston. Dennis Paul (R) won the seat in November 2026 with 51.5% of the vote, a 3.0-point margin (toss up). Paul is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Galveston, Harris, Brazoria"
+   ],
+   [
+    "Largest Communities",
+    "Pearland, League City, Houston"
+   ],
+   [
+    "Population",
+    "945,681"
+   ],
+   [
+    "Median Household Income",
+    "$93,010"
+   ],
+   [
+    "Poverty Rate",
+    "9.4%"
+   ],
+   [
+    "2026 General",
+    "Dennis Paul (R) 51.5%, 3.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Toss Up"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-12",
+  "profile_key": "senate-12",
+  "name": "Tan Parker",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 12,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 12's largest communities are Dallas, Carrollton, Lewisville. Tan Parker (R) holds the seat; it was not on the 2026 ballot. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Denton, Dallas, Tarrant, Wise"
+   ],
+   [
+    "Largest Communities",
+    "Dallas, Carrollton, Lewisville"
+   ],
+   [
+    "Population",
+    "989,746"
+   ],
+   [
+    "Median Household Income",
+    "$109,762"
+   ],
+   [
+    "Poverty Rate",
+    "6.3%"
+   ],
+   [
+    "2026 General",
+    "Seat not on the 2026 ballot"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-13",
+  "profile_key": "senate-13",
+  "name": "Borris Miles",
+  "title": "Sen.",
+  "party": "D",
+  "chamber": "Senate",
+  "district": 13,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 13's largest communities are Houston, Missouri City, Fresno. Borris Miles (D) was unopposed in November 2026. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris, Fort Bend"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Missouri City, Fresno"
+   ],
+   [
+    "Population",
+    "952,807"
+   ],
+   [
+    "Median Household Income",
+    "$57,908"
+   ],
+   [
+    "Poverty Rate",
+    "22.1%"
+   ],
+   [
+    "2026 General",
+    "Borris Miles (D) unopposed"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-14",
+  "profile_key": "senate-14",
+  "name": "Vacant (SD 14)",
+  "title": "Sen.",
+  "party": "",
+  "chamber": "Senate",
+  "district": 14,
+  "vacant": true,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 14 is vacant. Sarah Eckhardt (D) left the seat after being elected Comptroller of Public Accounts. A special election has not been called. The district's largest communities are Austin, Pflugerville, Manor.",
+  "snapshot": [
+   [
+    "District Location",
+    "Travis"
+   ],
+   [
+    "Largest Communities",
+    "Austin, Pflugerville, Wells Branch"
+   ],
+   [
+    "Population",
+    "990,901"
+   ],
+   [
+    "Median Household Income",
+    "$100,002"
+   ],
+   [
+    "Poverty Rate",
+    "11.0%"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-15",
+  "profile_key": "senate-15",
+  "name": "Molly Cook",
+  "title": "Sen.",
+  "party": "D",
+  "chamber": "Senate",
+  "district": 15,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 15's largest communities are Houston, Atascocita, Bellaire. Molly Cook (D) holds the seat; it was not on the 2026 ballot. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Atascocita, Bellaire"
+   ],
+   [
+    "Population",
+    "997,580"
+   ],
+   [
+    "Median Household Income",
+    "$81,979"
+   ],
+   [
+    "Poverty Rate",
+    "15.8%"
+   ],
+   [
+    "2026 General",
+    "Seat not on the 2026 ballot"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-16",
+  "profile_key": "senate-16",
+  "name": "Vacant (SD 16)",
+  "title": "Sen.",
+  "party": "",
+  "chamber": "Senate",
+  "district": 16,
+  "vacant": true,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 16 is vacant. Nathan Johnson (D) left the seat after being elected Attorney General. A special election has not been called. The district's largest communities are Dallas, Irving, Mesquite.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas"
+   ],
+   [
+    "Largest Communities",
+    "Dallas, Irving, Mesquite"
+   ],
+   [
+    "Population",
+    "960,130"
+   ],
+   [
+    "Median Household Income",
+    "$72,388"
+   ],
+   [
+    "Poverty Rate",
+    "14.4%"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-17",
+  "profile_key": "senate-17",
+  "name": "Joan Huffman",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 17,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 17's largest communities are Houston, Sugar Land, Lake Jackson. Joan Huffman (R) holds the seat; it was not on the 2026 ballot. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Harris, Fort Bend, Brazoria, Wharton and 4 more"
+   ],
+   [
+    "Largest Communities",
+    "Houston, Sugar Land, Lake Jackson"
+   ],
+   [
+    "Population",
+    "951,718"
+   ],
+   [
+    "Median Household Income",
+    "$94,238"
+   ],
+   [
+    "Poverty Rate",
+    "10.4%"
+   ],
+   [
+    "2026 General",
+    "Seat not on the 2026 ballot"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-18",
+  "profile_key": "senate-18",
+  "name": "Lois Kolkhorst",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 18,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 18's largest communities are Victoria, Sugar Land, Rosenberg. Lois Kolkhorst (R) won the seat in November 2026 with 54.3% of the vote, a 8.6-point margin (competitive). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Fort Bend, Harris, Victoria, Waller and 14 more"
+   ],
+   [
+    "Largest Communities",
+    "Victoria, Sugar Land, Rosenberg"
+   ],
+   [
+    "Population",
+    "1,018,458"
+   ],
+   [
+    "Median Household Income",
+    "$86,737"
+   ],
+   [
+    "Poverty Rate",
+    "10.6%"
+   ],
+   [
+    "2026 General",
+    "Lois Kolkhorst (R) 54.3%, 8.6-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Competitive"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-19",
+  "profile_key": "senate-19",
+  "name": "Roland Gutierrez",
+  "title": "Sen.",
+  "party": "D",
+  "chamber": "Senate",
+  "district": 19,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 19's largest communities are San Antonio, Del Rio, Seguin. Roland Gutierrez (D) won the seat in November 2026 with 64.0% of the vote, a 28.0-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bexar, Maverick, Val Verde, Guadalupe and 10 more"
+   ],
+   [
+    "Largest Communities",
+    "San Antonio, Del Rio, Seguin"
+   ],
+   [
+    "Population",
+    "952,969"
+   ],
+   [
+    "Median Household Income",
+    "$71,978"
+   ],
+   [
+    "Poverty Rate",
+    "15.4%"
+   ],
+   [
+    "2026 General",
+    "Roland Gutierrez (D) 64.0%, 28.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-20",
+  "profile_key": "senate-20",
+  "name": "Juan Hinojosa",
+  "title": "Sen.",
+  "party": "D",
+  "chamber": "Senate",
+  "district": 20,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 20's largest communities are Corpus Christi, McAllen, Edinburg. Juan Hinojosa (D) holds the seat; it was not on the 2026 ballot. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Hidalgo, Nueces, Jim Wells, Brooks"
+   ],
+   [
+    "Largest Communities",
+    "Corpus Christi, McAllen, Edinburg"
+   ],
+   [
+    "Population",
+    "932,859"
+   ],
+   [
+    "Median Household Income",
+    "$58,508"
+   ],
+   [
+    "Poverty Rate",
+    "23.5%"
+   ],
+   [
+    "2026 General",
+    "Seat not on the 2026 ballot"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-21",
+  "profile_key": "senate-21",
+  "name": "Judith Zaffirini",
+  "title": "Sen.",
+  "party": "D",
+  "chamber": "Senate",
+  "district": 21,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 21's largest communities are Laredo, Austin, San Marcos. Judith Zaffirini (D) won the seat in November 2026 with 69.1% of the vote, a 38.2-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Webb, Travis, Hays, Starr and 12 more"
+   ],
+   [
+    "Largest Communities",
+    "Laredo, Austin, San Marcos"
+   ],
+   [
+    "Population",
+    "932,499"
+   ],
+   [
+    "Median Household Income",
+    "$69,461"
+   ],
+   [
+    "Poverty Rate",
+    "18.9%"
+   ],
+   [
+    "2026 General",
+    "Judith Zaffirini (D) 69.1%, 38.2-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-22",
+  "profile_key": "senate-22",
+  "name": "David Cook",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 22,
+  "vacant": false,
+  "new_to_seat": true,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 22's largest communities are Arlington, Waco, Mansfield. David Cook (R) won the seat in November 2026 with 56.0% of the vote, a 12.0-point margin (leaning). Cook is new to this seat. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Tarrant, McLennan, Ellis, Hood and 8 more"
+   ],
+   [
+    "Largest Communities",
+    "Arlington, Waco, Mansfield"
+   ],
+   [
+    "Population",
+    "997,084"
+   ],
+   [
+    "Median Household Income",
+    "$76,091"
+   ],
+   [
+    "Poverty Rate",
+    "12.3%"
+   ],
+   [
+    "2026 General",
+    "David Cook (R) 56.0%, 12.0-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-23",
+  "profile_key": "senate-23",
+  "name": "Royce West",
+  "title": "Sen.",
+  "party": "D",
+  "chamber": "Senate",
+  "district": 23,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 23's largest communities are Dallas, Grand Prairie, DeSoto. Royce West (D) holds the seat; it was not on the 2026 ballot. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Dallas, Tarrant"
+   ],
+   [
+    "Largest Communities",
+    "Dallas, Grand Prairie, DeSoto"
+   ],
+   [
+    "Population",
+    "976,234"
+   ],
+   [
+    "Median Household Income",
+    "$70,221"
+   ],
+   [
+    "Poverty Rate",
+    "16.6%"
+   ],
+   [
+    "2026 General",
+    "Seat not on the 2026 ballot"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-24",
+  "profile_key": "senate-24",
+  "name": "Pete Flores",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 24,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 24's largest communities are Killeen, Temple, Cedar Park. Pete Flores (R) won the seat in November 2026 with 56.6% of the vote, a 13.3-point margin (leaning). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bell, Williamson, Coryell, Kerr and 9 more"
+   ],
+   [
+    "Largest Communities",
+    "Killeen, Temple, Cedar Park"
+   ],
+   [
+    "Population",
+    "1,000,847"
+   ],
+   [
+    "Median Household Income",
+    "$78,376"
+   ],
+   [
+    "Poverty Rate",
+    "11.1%"
+   ],
+   [
+    "2026 General",
+    "Pete Flores (R) 56.6%, 13.3-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Leaning"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-25",
+  "profile_key": "senate-25",
+  "name": "Donna Campbell",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 25,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 25's largest communities are San Antonio, New Braunfels, Schertz. Donna Campbell (R) holds the seat; it was not on the 2026 ballot. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bexar, Comal, Travis, Guadalupe and 3 more"
+   ],
+   [
+    "Largest Communities",
+    "San Antonio, New Braunfels, Schertz"
+   ],
+   [
+    "Population",
+    "976,058"
+   ],
+   [
+    "Median Household Income",
+    "$113,401"
+   ],
+   [
+    "Poverty Rate",
+    "6.0%"
+   ],
+   [
+    "2026 General",
+    "Seat not on the 2026 ballot"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-26",
+  "profile_key": "senate-26",
+  "name": "José Menéndez",
+  "title": "Sen.",
+  "party": "D",
+  "chamber": "Senate",
+  "district": 26,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 26's largest communities are San Antonio, Converse, Leon Valley. José Menéndez (D) won the seat in November 2026 with 84.1% of the vote, a 68.1-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Bexar"
+   ],
+   [
+    "Largest Communities",
+    "San Antonio, Converse, Leon Valley"
+   ],
+   [
+    "Population",
+    "936,306"
+   ],
+   [
+    "Median Household Income",
+    "$60,135"
+   ],
+   [
+    "Poverty Rate",
+    "18.6%"
+   ],
+   [
+    "2026 General",
+    "José Menéndez (D) 84.1%, 68.1-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-27",
+  "profile_key": "senate-27",
+  "name": "Adam Hinojosa",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 27,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 27's largest communities are Brownsville, Harlingen, Corpus Christi. Adam Hinojosa (R) holds the seat; it was not on the 2026 ballot. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Cameron, Hidalgo, San Patricio, Nueces and 4 more"
+   ],
+   [
+    "Largest Communities",
+    "Brownsville, Harlingen, Corpus Christi"
+   ],
+   [
+    "Population",
+    "936,113"
+   ],
+   [
+    "Median Household Income",
+    "$56,622"
+   ],
+   [
+    "Poverty Rate",
+    "24.3%"
+   ],
+   [
+    "2026 General",
+    "Seat not on the 2026 ballot"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-28",
+  "profile_key": "senate-28",
+  "name": "Charles Perry",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 28,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 28's largest communities are Lubbock, Abilene, San Angelo. Charles Perry (R) won the seat in November 2026 with 69.7% of the vote, a 39.4-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Lubbock, Taylor, Tom Green, Wichita and 37 more"
+   ],
+   [
+    "Largest Communities",
+    "Lubbock, Abilene, San Angelo"
+   ],
+   [
+    "Population",
+    "917,743"
+   ],
+   [
+    "Median Household Income",
+    "$63,441"
+   ],
+   [
+    "Poverty Rate",
+    "15.4%"
+   ],
+   [
+    "2026 General",
+    "Charles Perry (R) 69.7%, 39.4-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-29",
+  "profile_key": "senate-29",
+  "name": "César Blanco",
+  "title": "Sen.",
+  "party": "D",
+  "chamber": "Senate",
+  "district": 29,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 29's largest communities are El Paso, Socorro, Horizon City. César Blanco (D) holds the seat; it was not on the 2026 ballot. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "El Paso, Pecos, Reeves, Brewster and 4 more"
+   ],
+   [
+    "Largest Communities",
+    "El Paso, Socorro, Horizon City"
+   ],
+   [
+    "Population",
+    "920,600"
+   ],
+   [
+    "Median Household Income",
+    "$59,692"
+   ],
+   [
+    "Poverty Rate",
+    "18.8%"
+   ],
+   [
+    "2026 General",
+    "Seat not on the 2026 ballot"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-30",
+  "profile_key": "senate-30",
+  "name": "Brent Hagenbuch",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 30,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 30's largest communities are Frisco, Denton, Wichita Falls. Brent Hagenbuch (R) holds the seat; it was not on the 2026 ballot. Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Denton, Grayson, Collin, Parker and 7 more"
+   ],
+   [
+    "Largest Communities",
+    "Frisco, Denton, Wichita Falls"
+   ],
+   [
+    "Population",
+    "1,049,835"
+   ],
+   [
+    "Median Household Income",
+    "$97,216"
+   ],
+   [
+    "Poverty Rate",
+    "9.7%"
+   ],
+   [
+    "2026 General",
+    "Seat not on the 2026 ballot"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ },
+ {
+  "id": "senate-31",
+  "profile_key": "senate-31",
+  "name": "Kevin Sparks",
+  "title": "Sen.",
+  "party": "R",
+  "chamber": "Senate",
+  "district": 31,
+  "vacant": false,
+  "new_to_seat": false,
+  "committees": [],
+  "committee_role": "Committee assignments pending",
+  "all_committees": [],
+  "quick_read": "SD 31's largest communities are Amarillo, Midland, Odessa. Kevin Sparks (R) won the seat in November 2026 with 73.1% of the vote, a 46.3-point margin (safe). Committee assignments for the 90th are pending.",
+  "snapshot": [
+   [
+    "District Location",
+    "Midland, Ector, Randall, Potter and 41 more"
+   ],
+   [
+    "Largest Communities",
+    "Amarillo, Midland, Odessa"
+   ],
+   [
+    "Population",
+    "909,299"
+   ],
+   [
+    "Median Household Income",
+    "$72,260"
+   ],
+   [
+    "Poverty Rate",
+    "14.1%"
+   ],
+   [
+    "2026 General",
+    "Kevin Sparks (R) 73.1%, 46.3-point margin"
+   ],
+   [
+    "2026 Competitiveness",
+    "Safe"
+   ],
+   [
+    "Committee Assignments",
+    "Pending: the 90th has assigned none"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,123 @@
+{
+  "chamber": "Senate",
+  "district": 16,
+  "state_fips": "48",
+  "acs_vintage": "2024",
+  "table": "C24030",
+  "civilian_employed_16_plus": 498338,
+  "industries": [
+    {
+      "label": "Agriculture, forestry, fishing and hunting, and mining",
+      "estimate": 2520,
+      "pct": 0.5
+    },
+    {
+      "label": "Construction",
+      "estimate": 61105,
+      "pct": 12.3
+    },
+    {
+      "label": "Manufacturing",
+      "estimate": 40615,
+      "pct": 8.2
+    },
+    {
+      "label": "Wholesale trade",
+      "estimate": 13114,
+      "pct": 2.6
+    },
+    {
+      "label": "Retail trade",
+      "estimate": 52184,
+      "pct": 10.5
+    },
+    {
+      "label": "Transportation and warehousing, and utilities",
+      "estimate": 39409,
+      "pct": 7.9
+    },
+    {
+      "label": "Information",
+      "estimate": 8678,
+      "pct": 1.7
+    },
+    {
+      "label": "Finance and insurance, and real estate and rental and leasing",
+      "estimate": 43910,
+      "pct": 8.8
+    },
+    {
+      "label": "Professional, scientific, management, administrative and waste services",
+      "estimate": 77541,
+      "pct": 15.6
+    },
+    {
+      "label": "Educational services, and health care and social assistance",
+      "estimate": 81752,
+      "pct": 16.4
+    },
+    {
+      "label": "Arts, entertainment, recreation, accommodation and food services",
+      "estimate": 44428,
+      "pct": 8.9
+    },
+    {
+      "label": "Other services, except public administration",
+      "estimate": 24413,
+      "pct": 4.9
+    },
+    {
+      "label": "Public administration",
+      "estimate": 8669,
+      "pct": 1.7
+    }
+  ],
+  "subcategories": [
+    {
+      "label": "Agriculture, forestry, fishing and hunting",
+      "estimate": 971,
+      "pct": 0.2
+    },
+    {
+      "label": "Mining, quarrying, and oil and gas extraction",
+      "estimate": 1549,
+      "pct": 0.3
+    }
+  ],
+  "raw": {
+    "C24030_001E": "498338",
+    "C24030_003E": "1755",
+    "C24030_006E": "56937",
+    "C24030_007E": "26615",
+    "C24030_008E": "8759",
+    "C24030_009E": "26327",
+    "C24030_010E": "28833",
+    "C24030_013E": "5174",
+    "C24030_014E": "21389",
+    "C24030_017E": "42699",
+    "C24030_021E": "20211",
+    "C24030_024E": "20916",
+    "C24030_027E": "11362",
+    "C24030_028E": "4067",
+    "C24030_030E": "765",
+    "C24030_033E": "4168",
+    "C24030_034E": "14000",
+    "C24030_035E": "4355",
+    "C24030_036E": "25857",
+    "C24030_037E": "10576",
+    "C24030_040E": "3504",
+    "C24030_041E": "22521",
+    "C24030_044E": "34842",
+    "C24030_048E": "61541",
+    "C24030_051E": "23512",
+    "C24030_054E": "13051",
+    "C24030_055E": "4602",
+    "C24030_004E": "562",
+    "C24030_005E": "1193",
+    "C24030_031E": "409",
+    "C24030_032E": "356",
+    "state": "48",
+    "state legislative district (upper chamber)": "016"
+  },
+  "basis": "worker-side: industry residents work in, not employers located here"
+}

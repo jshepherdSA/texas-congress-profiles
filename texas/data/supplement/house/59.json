@@ -1,0 +1,25 @@
+{
+ "chamber": "House",
+ "district": 59,
+ "acs_vintage": "2024",
+ "acs_dataset": "acs5",
+ "median_age": 36.7,
+ "housing_cost_burden": {
+  "households_with_cost_ratio_computed": 70137,
+  "burdened_30pct_or_more": 20453,
+  "burdened_pct": 29.2,
+  "owner_burdened": 10692,
+  "renter_burdened": 9761,
+  "excluded_not_computed": 2308,
+  "definition": "Share of households paying 30% or more of household income on housing costs. Households whose ratio the Census could not compute are excluded from the denominator, not counted as unburdened.",
+  "table": "B25106"
+ },
+ "density": {
+  "population": 202842,
+  "land_area_sq_mi": 3392.08,
+  "water_area_sq_mi": 27.8,
+  "people_per_sq_mi": 59.8,
+  "basis": "Land area is the Census Bureau's official figure (2024 Gazetteer), water excluded; density is total population divided by that land area.",
+  "source": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/"
+ }
+}

@@ -1,0 +1,897 @@
+{
+ "house-1": {
+  "tlo_code": "A5070",
+  "name": "Chris Spencer",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A5070"
+ },
+ "house-2": {
+  "tlo_code": "A4670",
+  "name": "Brent Money",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4670"
+ },
+ "house-3": {
+  "tlo_code": "A5050",
+  "name": "Kristen Plaisance",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A5050"
+ },
+ "house-4": {
+  "tlo_code": "A3695",
+  "name": "Keith Bell",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3695"
+ },
+ "house-5": {
+  "tlo_code": "A3505",
+  "name": "Cole Hefner",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3505"
+ },
+ "house-6": {
+  "tlo_code": "A4395",
+  "name": "Daniel Alders",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4395"
+ },
+ "house-7": {
+  "tlo_code": "A3515",
+  "name": "Jay Dean",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3515"
+ },
+ "house-8": {
+  "tlo_code": "A3580",
+  "name": "Cody Harris",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3580"
+ },
+ "house-9": {
+  "tlo_code": "A5065",
+  "name": "Rocky Thigpen",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A5065"
+ },
+ "house-10": {
+  "tlo_code": "A4085",
+  "name": "Brian Harrison",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4085"
+ },
+ "house-11": {
+  "tlo_code": "A4755",
+  "name": "Joanne Shofner",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4755"
+ },
+ "house-12": {
+  "tlo_code": "A4795",
+  "name": "Trey Wharton",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4795"
+ },
+ "house-13": {
+  "tlo_code": "A4340",
+  "name": "Angelia Orr",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4340"
+ },
+ "house-14": {
+  "tlo_code": "A5090",
+  "name": "Janet Dudding",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A5090"
+ },
+ "house-15": {
+  "tlo_code": "A4805",
+  "name": "Brad Bailey",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4805"
+ },
+ "house-16": {
+  "tlo_code": "A2900",
+  "name": "Will Metcalf",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2900"
+ },
+ "house-17": {
+  "tlo_code": "A4195",
+  "name": "Stan Gerdes",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4195"
+ },
+ "house-18": {
+  "tlo_code": "A4535",
+  "name": "Janis Holt",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4535"
+ },
+ "house-19": {
+  "tlo_code": "A4385",
+  "name": "Ellen Troxclair",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4385"
+ },
+ "house-20": {
+  "tlo_code": "A3525",
+  "name": "Terry M. Wilson",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3525"
+ },
+ "house-21": {
+  "tlo_code": "A4830",
+  "name": "Ray Callas",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4830"
+ },
+ "house-22": {
+  "tlo_code": "A4255",
+  "name": "Christian Manuel",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4255"
+ },
+ "house-23": {
+  "tlo_code": "A4290",
+  "name": "Terri Leo Wilson",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4290"
+ },
+ "house-24": {
+  "tlo_code": "A2875",
+  "name": "Greg Bonnen",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2875"
+ },
+ "house-25": {
+  "tlo_code": "A4065",
+  "name": "Cody Vasut",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4065"
+ },
+ "house-26": {
+  "tlo_code": "A4675",
+  "name": "Matt Morgan",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4675"
+ },
+ "house-27": {
+  "tlo_code": "A2040",
+  "name": "Ron Reynolds",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2040"
+ },
+ "house-28": {
+  "tlo_code": "A4895",
+  "name": "Sandy Ibanez",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4895"
+ },
+ "house-29": {
+  "tlo_code": "A4405",
+  "name": "Jeff Barry",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4405"
+ },
+ "house-30": {
+  "tlo_code": "A4620",
+  "name": "AJ Louderback",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4620"
+ },
+ "house-31": {
+  "tlo_code": "A3045",
+  "name": "Ryan Guillen",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3045"
+ },
+ "house-32": {
+  "tlo_code": "A3365",
+  "name": "Todd Hunter",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3365"
+ },
+ "house-33": {
+  "tlo_code": "A4715",
+  "name": "Katrina Pierson",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4715"
+ },
+ "house-34": {
+  "tlo_code": "A4885",
+  "name": "Stephanie Guerrero Sáenz",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4885"
+ },
+ "house-35": {
+  "tlo_code": "A2485",
+  "name": "Oscar Longoria",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2485"
+ },
+ "house-36": {
+  "tlo_code": "A2060",
+  "name": "Sergio Muñoz, Jr.",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2060"
+ },
+ "house-37": {
+  "tlo_code": "A4965",
+  "name": "Oziel Ochoa, Jr.",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4965"
+ },
+ "house-38": {
+  "tlo_code": "A4095",
+  "name": "Erin Gámez",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4095"
+ },
+ "house-39": {
+  "tlo_code": "A3780",
+  "name": "Armando Martinez",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3780"
+ },
+ "house-40": {
+  "tlo_code": "A2340",
+  "name": "Terry Canales",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2340"
+ },
+ "house-41": {
+  "tlo_code": "A5045",
+  "name": "Julio Salinas",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A5045"
+ },
+ "house-42": {
+  "tlo_code": "A4215",
+  "name": "Richard Peña Raymond",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4215"
+ },
+ "house-43": {
+  "tlo_code": "A2065",
+  "name": "J. M. Lozano",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2065"
+ },
+ "house-44": {
+  "tlo_code": "A4745",
+  "name": "Alan Schoolcraft",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4745"
+ },
+ "house-45": {
+  "tlo_code": "A3710",
+  "name": "Erin Zwiener",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3710"
+ },
+ "house-46": {
+  "tlo_code": "A3625",
+  "name": "Sheryl Cole",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3625"
+ },
+ "house-47": {
+  "tlo_code": "A5055",
+  "name": "Pooja Sethi",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A5055"
+ },
+ "house-48": {
+  "tlo_code": "A3310",
+  "name": "Donna Howard",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3310"
+ },
+ "house-49": {
+  "tlo_code": "A4875",
+  "name": "Montserrat Garibay",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4875"
+ },
+ "house-50": {
+  "tlo_code": "A4925",
+  "name": "Samantha Lopez-Resendez",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4925"
+ },
+ "house-51": {
+  "tlo_code": "A4150",
+  "name": "Lulu Flores",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4150"
+ },
+ "house-52": {
+  "tlo_code": "A4910",
+  "name": "Chris Jimenez",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4910"
+ },
+ "house-53": {
+  "tlo_code": "A4775",
+  "name": "Wes Virdell",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4775"
+ },
+ "house-54": {
+  "tlo_code": "A3585",
+  "name": "Brad Buckley",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3585"
+ },
+ "house-55": {
+  "tlo_code": "A5095",
+  "name": "Amelia Rabroker",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A5095"
+ },
+ "house-56": {
+  "tlo_code": "A4415",
+  "name": "Pat Curry",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4415"
+ },
+ "house-57": {
+  "tlo_code": "A4165",
+  "name": "Richard Hayes",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4165"
+ },
+ "house-58": {
+  "tlo_code": "A4575",
+  "name": "Helen Kerwin",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4575"
+ },
+ "house-59": {
+  "tlo_code": "A4055",
+  "name": "Shelby Slawson",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4055"
+ },
+ "house-60": {
+  "tlo_code": "A4705",
+  "name": "Mike Olcott",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4705"
+ },
+ "house-61": {
+  "tlo_code": "A4735",
+  "name": "Keresa Richardson",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4735"
+ },
+ "house-62": {
+  "tlo_code": "A4645",
+  "name": "Shelley Luther",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4645"
+ },
+ "house-63": {
+  "tlo_code": "A5080",
+  "name": "Denise Wooten",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A5080"
+ },
+ "house-64": {
+  "tlo_code": "A4555",
+  "name": "Andy Hopper",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4555"
+ },
+ "house-65": {
+  "tlo_code": "A4615",
+  "name": "Mitch Little",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4615"
+ },
+ "house-66": {
+  "tlo_code": "A2995",
+  "name": "Matt Shaheen",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2995"
+ },
+ "house-67": {
+  "tlo_code": "A2475",
+  "name": "Jeff Leach",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2475"
+ },
+ "house-68": {
+  "tlo_code": "A4075",
+  "name": "David Spiller",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4075"
+ },
+ "house-69": {
+  "tlo_code": "A2385",
+  "name": "James B. Frank",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2385"
+ },
+ "house-70": {
+  "tlo_code": "A4345",
+  "name": "Mihaela Plesa",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4345"
+ },
+ "house-71": {
+  "tlo_code": "A4890",
+  "name": "Jay Hardaway",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4890"
+ },
+ "house-72": {
+  "tlo_code": "A2645",
+  "name": "Drew Darby",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2645"
+ },
+ "house-73": {
+  "tlo_code": "A4265",
+  "name": "Carrie Isaac",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4265"
+ },
+ "house-74": {
+  "tlo_code": "A4000",
+  "name": "Eddie Morales",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4000"
+ },
+ "house-75": {
+  "tlo_code": "A2410",
+  "name": "Mary E. González",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2410"
+ },
+ "house-76": {
+  "tlo_code": "A4285",
+  "name": "Suleman Lalani",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4285"
+ },
+ "house-77": {
+  "tlo_code": "A4710",
+  "name": "Vincent Perez",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4710"
+ },
+ "house-78": {
+  "tlo_code": "A3850",
+  "name": "Joe Moody",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3850"
+ },
+ "house-79": {
+  "tlo_code": "A4015",
+  "name": "Claudia Ordaz",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4015"
+ },
+ "house-80": {
+  "tlo_code": "A4845",
+  "name": "Cecilia Castellano",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4845"
+ },
+ "house-81": {
+  "tlo_code": "A3040",
+  "name": "Brooks Landgraf",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3040"
+ },
+ "house-82": {
+  "tlo_code": "A2610",
+  "name": "Tom Craddick",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2610"
+ },
+ "house-83": {
+  "tlo_code": "A3055",
+  "name": "Dustin Burrows",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3055"
+ },
+ "house-84": {
+  "tlo_code": "A4360",
+  "name": "Carl Tepper",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4360"
+ },
+ "house-85": {
+  "tlo_code": "A4880",
+  "name": "Dennis Geesaman",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4880"
+ },
+ "house-86": {
+  "tlo_code": "A4905",
+  "name": "Holly Jeffreys",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4905"
+ },
+ "house-87": {
+  "tlo_code": "A4480",
+  "name": "Caroline Fairly",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4480"
+ },
+ "house-88": {
+  "tlo_code": "A2455",
+  "name": "Ken King",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2455"
+ },
+ "house-89": {
+  "tlo_code": "A4840",
+  "name": "Angie Carraway",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4840"
+ },
+ "house-90": {
+  "tlo_code": "A3060",
+  "name": "Ramon Romero, Jr.",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3060"
+ },
+ "house-91": {
+  "tlo_code": "A4643",
+  "name": "David Lowe",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4643"
+ },
+ "house-92": {
+  "tlo_code": "A4115",
+  "name": "Salman Bhojani",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4115"
+ },
+ "house-93": {
+  "tlo_code": "A4920",
+  "name": "Ericka Lomick",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4920"
+ },
+ "house-94": {
+  "tlo_code": "A4955",
+  "name": "Katie O'Brien Duzan",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4955"
+ },
+ "house-95": {
+  "tlo_code": "A2360",
+  "name": "Nicole Collier",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2360"
+ },
+ "house-96": {
+  "tlo_code": "A5075",
+  "name": "Ebony Turner",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A5075"
+ },
+ "house-97": {
+  "tlo_code": "A4935",
+  "name": "Beth McLaughlin",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4935"
+ },
+ "house-98": {
+  "tlo_code": "A4945",
+  "name": "Armin Mizani",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4945"
+ },
+ "house-99": {
+  "tlo_code": "A2945",
+  "name": "Charlie Geren",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2945"
+ },
+ "house-100": {
+  "tlo_code": "A4275",
+  "name": "Venton Jones",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4275"
+ },
+ "house-101": {
+  "tlo_code": "A4870",
+  "name": "Junior Ezeonu",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4870"
+ },
+ "house-102": {
+  "tlo_code": "A3735",
+  "name": "Ana-María Rodríguez Ramos",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3735"
+ },
+ "house-103": {
+  "tlo_code": "A2150",
+  "name": "Rafael Anchía",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2150"
+ },
+ "house-104": {
+  "tlo_code": "A3335",
+  "name": "Jessica González",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3335"
+ },
+ "house-105": {
+  "tlo_code": "A3455",
+  "name": "Thresa \"Terry\" Meza",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3455"
+ },
+ "house-106": {
+  "tlo_code": "A3655",
+  "name": "Jared Patterson",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3655"
+ },
+ "house-107": {
+  "tlo_code": "A4485",
+  "name": "Linda Garcia",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4485"
+ },
+ "house-108": {
+  "tlo_code": "A3075",
+  "name": "Morgan Meyer",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3075"
+ },
+ "house-109": {
+  "tlo_code": "A4465",
+  "name": "Aicha Davis",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4465"
+ },
+ "house-110": {
+  "tlo_code": "A2555",
+  "name": "Toni Rose",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2555"
+ },
+ "house-111": {
+  "tlo_code": "A2625",
+  "name": "Yvonne Davis",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2625"
+ },
+ "house-112": {
+  "tlo_code": "A5105",
+  "name": "Zach Herbert",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A5105"
+ },
+ "house-113": {
+  "tlo_code": "A3565",
+  "name": "Rhetta Bowers",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3565"
+ },
+ "house-114": {
+  "tlo_code": "A4120",
+  "name": "John Bryant",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4120"
+ },
+ "house-115": {
+  "tlo_code": "A4495",
+  "name": "Cassandra Garcia Hernandez",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4495"
+ },
+ "house-116": {
+  "tlo_code": "A2835",
+  "name": "Trey Martinez Fischer",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2835"
+ },
+ "house-117": {
+  "tlo_code": "A2365",
+  "name": "Philip Cortez",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2365"
+ },
+ "house-118": {
+  "tlo_code": "A4835",
+  "name": "Kristian Carranza",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4835"
+ },
+ "house-119": {
+  "tlo_code": "A3950",
+  "name": "Liz Campos",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3950"
+ },
+ "house-120": {
+  "tlo_code": "A3445",
+  "name": "Barbara Gervin-Hawkins",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3445"
+ },
+ "house-121": {
+  "tlo_code": "A4860",
+  "name": "Zack Dunn",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4860"
+ },
+ "house-122": {
+  "tlo_code": "A4145",
+  "name": "Mark Dorazio",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4145"
+ },
+ "house-123": {
+  "tlo_code": "A3110",
+  "name": "Diego Bernal",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3110"
+ },
+ "house-124": {
+  "tlo_code": "A4170",
+  "name": "Josey Garcia",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4170"
+ },
+ "house-125": {
+  "tlo_code": "A4975",
+  "name": "Adrian Reyna",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4975"
+ },
+ "house-126": {
+  "tlo_code": "A4815",
+  "name": "Stefanie Bord",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4815"
+ },
+ "house-127": {
+  "tlo_code": "A5085",
+  "name": "Michelle Williams",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A5085"
+ },
+ "house-128": {
+  "tlo_code": "A4825",
+  "name": "Tom Butler",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4825"
+ },
+ "house-129": {
+  "tlo_code": "A5100",
+  "name": "Scott Bowen",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A5100"
+ },
+ "house-130": {
+  "tlo_code": "A3535",
+  "name": "Tom Oliverson",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3535"
+ },
+ "house-131": {
+  "tlo_code": "A4855",
+  "name": "Staci Childs",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4855"
+ },
+ "house-132": {
+  "tlo_code": "A4940",
+  "name": "Sara McGee",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4940"
+ },
+ "house-133": {
+  "tlo_code": "A4135",
+  "name": "Mano DeAyala",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4135"
+ },
+ "house-134": {
+  "tlo_code": "A3985",
+  "name": "Ann Johnson",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3985"
+ },
+ "house-135": {
+  "tlo_code": "A4865",
+  "name": "Odus Evbagharu",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4865"
+ },
+ "house-136": {
+  "tlo_code": "A3595",
+  "name": "John Bucy III",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3595"
+ },
+ "house-137": {
+  "tlo_code": "A2865",
+  "name": "Gene Wu",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2865"
+ },
+ "house-138": {
+  "tlo_code": "A5060",
+  "name": "Tyler Smith",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A5060"
+ },
+ "house-139": {
+  "tlo_code": "A4785",
+  "name": "Charlene Ward Johnson",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4785"
+ },
+ "house-140": {
+  "tlo_code": "A4930",
+  "name": "Armando Walle",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4930"
+ },
+ "house-141": {
+  "tlo_code": "A4630",
+  "name": "Senfronia Thompson",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4630"
+ },
+ "house-142": {
+  "tlo_code": "A2650",
+  "name": "Harold V. Dutton, Jr.",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2650"
+ },
+ "house-143": {
+  "tlo_code": "A3155",
+  "name": "Ana Hernandez",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3155"
+ },
+ "house-144": {
+  "tlo_code": "A2535",
+  "name": "Mary Ann Perez",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A2535"
+ },
+ "house-145": {
+  "tlo_code": "A3910",
+  "name": "Christina Morales",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A3910"
+ },
+ "house-146": {
+  "tlo_code": "A4765",
+  "name": "Lauren Simmons",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4765"
+ },
+ "house-147": {
+  "tlo_code": "A4105",
+  "name": "Jolanda Jones",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4105"
+ },
+ "house-148": {
+  "tlo_code": "A4035",
+  "name": "Penny Morales Shaw",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4035"
+ },
+ "house-149": {
+  "tlo_code": "A4820",
+  "name": "Darlene Breaux",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4820"
+ },
+ "house-150": {
+  "tlo_code": "A4915",
+  "name": "A'Yonna Kellum",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=H&Code=A4915"
+ },
+ "senate-1": {
+  "tlo_code": "A1135",
+  "name": "Bryan Hughes",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1135"
+ },
+ "senate-2": {
+  "tlo_code": "A1050",
+  "name": "Bob Hall",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1050"
+ },
+ "senate-3": {
+  "tlo_code": "A1405",
+  "name": "Trent Ashby",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1405"
+ },
+ "senate-4": {
+  "tlo_code": "A1395",
+  "name": "Brett Ligon",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1395"
+ },
+ "senate-5": {
+  "tlo_code": "A1025",
+  "name": "Charles Schwertner",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1025"
+ },
+ "senate-6": {
+  "tlo_code": "A1315",
+  "name": "Carol Alvarado",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1315"
+ },
+ "senate-7": {
+  "tlo_code": "A1055",
+  "name": "Paul Bettencourt",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1055"
+ },
+ "senate-8": {
+  "tlo_code": "A1285",
+  "name": "Angela Paxton",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1285"
+ },
+ "senate-9": {
+  "tlo_code": "A1390",
+  "name": "Taylor Rehmet",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1390"
+ },
+ "senate-10": {
+  "tlo_code": "A1345",
+  "name": "Phil King",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1345"
+ },
+ "senate-11": {
+  "tlo_code": "A1425",
+  "name": "Dennis Paul",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1425"
+ },
+ "senate-12": {
+  "tlo_code": "A1355",
+  "name": "Tan Parker",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1355"
+ },
+ "senate-13": {
+  "tlo_code": "A1115",
+  "name": "Borris Miles",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1115"
+ },
+ "senate-15": {
+  "tlo_code": "A1365",
+  "name": "Molly Cook",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1365"
+ },
+ "senate-17": {
+  "tlo_code": "A1260",
+  "name": "Joan Huffman",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1260"
+ },
+ "senate-18": {
+  "tlo_code": "A1105",
+  "name": "Lois Kolkhorst",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1105"
+ },
+ "senate-19": {
+  "tlo_code": "A1335",
+  "name": "Roland Gutierrez",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1335"
+ },
+ "senate-20": {
+  "tlo_code": "A1250",
+  "name": "Juan Hinojosa",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1250"
+ },
+ "senate-21": {
+  "tlo_code": "A1700",
+  "name": "Judith Zaffirini",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1700"
+ },
+ "senate-22": {
+  "tlo_code": "A1445",
+  "name": "David Cook",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1445"
+ },
+ "senate-23": {
+  "tlo_code": "A1625",
+  "name": "Royce West",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1625"
+ },
+ "senate-24": {
+  "tlo_code": "A1195",
+  "name": "Pete Flores",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1195"
+ },
+ "senate-25": {
+  "tlo_code": "A1010",
+  "name": "Donna Campbell",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1010"
+ },
+ "senate-26": {
+  "tlo_code": "A1110",
+  "name": "José Menéndez",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1110"
+ },
+ "senate-27": {
+  "tlo_code": "A1385",
+  "name": "Adam Hinojosa",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1385"
+ },
+ "senate-28": {
+  "tlo_code": "A1045",
+  "name": "Charles Perry",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1045"
+ },
+ "senate-29": {
+  "tlo_code": "A1330",
+  "name": "César Blanco",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1330"
+ },
+ "senate-30": {
+  "tlo_code": "A1380",
+  "name": "Brent Hagenbuch",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1380"
+ },
+ "senate-31": {
+  "tlo_code": "A1375",
+  "name": "Kevin Sparks",
+  "url": "https://capitol.texas.gov/Members/MemberInfo.aspx?Leg=90&Chamber=S&Code=A1375"
+ }
+}

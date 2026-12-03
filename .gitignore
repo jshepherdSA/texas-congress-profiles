@@ -14,6 +14,8 @@ texas/data/keyvotes/
 texas/data/_osdata/
 texas/data/staff/
 texas/data/votes/*.bak-*
+# raw Texas Legislative Council election downloads; the derived file is history-2020-2024.json
+texas/data/elections/_tlc/
 
 # --- Kentucky: working data, nothing here is deployed ---
 # kentucky/data holds a 120 MB block-level election file that must never be
