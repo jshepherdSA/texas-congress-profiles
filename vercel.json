@@ -7,6 +7,11 @@
       "source": "/taca_profiles.html",
       "destination": "/taca",
       "permanent": true
+    },
+    {
+      "source": "/taca_profiles",
+      "destination": "/taca",
+      "permanent": true
     }
   ],
   "headers": [
