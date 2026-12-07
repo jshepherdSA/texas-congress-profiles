@@ -104,6 +104,29 @@ array in `index.html`. Nothing is fetched at runtime. The tables below record
 what each of the two newest sections was built from, and when it was captured,
 so it does not have to be reconstructed later.
 
+### TACA Industry Locations (client page), all 181 districts
+
+Rebuilt 7 December 2026 from official registries by `skill/scripts/taca/build_industry_locations.py`
+and `render_industry_locations.py`. Data: `clients/taca/data/industry-locations.json`; raw downloads
+in `skill/data/industry-raw/` (not committed; the 84 MB Census county file is re-downloaded).
+
+| Registry | Kept | Sites |
+| --- | --- | --- |
+| TCEQ Aggregate Production Operations (data.texas.gov) | Active registrations: quarries, pits, other APOs | 1,077 |
+| MSHA Mines data set | Texas, Active or Intermittent, not portable, stone / sand and gravel / cement | 616 |
+| TCEQ general permit TXG110000, Concrete Production Facilities | Active authorizations (3 listed twice, merged) | 1,048 |
+
+Placement: each site's registered coordinates against the Texas Legislative Council's
+full-detail PLANH2316 / PLANS2168 files, but only when the coordinates fall in the county
+the agency recorded (243 sites disagree). Disagreeing sites within 2 km of their county are
+placed if every possible district is the same, otherwise shown as "registered next to the
+district line" in each candidate district and not counted; farther ones are placed by
+county only when the whole county is in one district. Independent audit
+(`skill/scripts/audit/audit_industry_locations.py`): every record matches the raw files;
+4,952 district assignments re-done with Census TIGER/Line 2025 (0 disagreements) and
+3,927 compared with data.texas.gov's own geocoding of the TCEQ data (0 disagreements);
+5,261 rendered rows, all counts and all map markers checked: 0 problems.
+
 ### Snapshot, District Overview and Key Issues, all 181 profiles
 
 Rebuilt 7 December 2026 from verified data only by `skill/scripts/render_overview.py`
@@ -185,8 +208,8 @@ written separately from the build (`skill/scripts/audit/`).
 | Staff | 389 people, 135 offices vs TXDirectory and HRO | 0 errors |
 | TACA voting records | 1,604 rows; House vs TLO record votes and the House Journal | **Fixed**: 5 Senate rows misread from the journal (NO shown on 31-0 votes) |
 
-**Hand-written write-ups are held back.** Biography (both sites; District Overview and Key
-Issues were rebuilt from data on 7 Dec 2026) and TACA's Community Climate, Industry Locations and Strategic Relevance
+**Hand-written write-ups are held back.** Biography (both sites; District Overview, Key
+Issues and TACA's Industry Locations were rebuilt from data on 7 Dec 2026) and TACA's Community Climate and Strategic Relevance
 came from the earlier build. The audit found wrong facts in 30 profiles, including
 descriptions of the wrong district (HD 115, HD 87, HD 146), so every one now shows a
 "Being verified" note (decision: Jas, 3 Dec 2026). The originals are saved in
