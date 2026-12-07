@@ -200,6 +200,8 @@ svg.dmap{display:block;width:100%;height:auto}
 .hbb{height:100%;border-radius:2px;min-width:1.5px}
 .hbv{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:rgba(13,15,18,.6);white-space:pre}
 @media(max-width:560px){.hb{grid-template-columns:minmax(0,1fr) max-content;row-gap:3px}.hbl{grid-column:1/-1;text-align:left;margin-top:7px}}
+/* on phones a table wider than the panel scrolls inside its own box instead of widening the page */
+@media(max-width:640px){.brief-table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
 .statv.sm{font-size:15px;line-height:1.25}
 .statrow{display:flex;gap:9px;flex-wrap:wrap;margin:9px 0 4px}
 .statcell{flex:1;min-width:132px;border:1px solid var(--rule);border-radius:3px;padding:10px 12px;background:#fff}

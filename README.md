@@ -104,6 +104,27 @@ array in `index.html`. Nothing is fetched at runtime. The tables below record
 what each of the two newest sections was built from, and when it was captured,
 so it does not have to be reconstructed later.
 
+### Snapshot, District Overview and Key Issues, all 181 profiles
+
+Rebuilt 7 December 2026 from verified data only by `skill/scripts/render_overview.py`
+(replacing the Snapshot placeholder and the held-back District Overview and Key Issues).
+New data: `texas/data/supplement/acs-dp-2024.json` (`skill/scripts/pull_issue_indicators.py`).
+
+| Section | Content | Source |
+| --- | --- | --- |
+| Snapshot | One table of key facts, each repeated from the section named beside it | Other sections; member status from Texas Legislature Online |
+| District Overview | Counties (residents, share of district, share of county), land area, communities, people, economy, 2024 and 2026 voting | TLC Red-150 (2020 Census); figures repeated from other sections; Texas comparisons from the Census ACS |
+| Key Issues | 23 measured conditions in 6 groups, each with the Texas figure and Higher / Lower / No clear difference | Census ACS 2024 5-year Data Profiles, with margins of error; a difference is called only when it is larger than the combined 90% margin of error |
+
+Key Issues describes conditions in the district, not the member's priorities. Variables are
+chosen by their exact Census label, so a renumbered variable stops the pull. Every measure
+that also appears elsewhere on the profile (income, poverty, unemployment, home value, rent,
+education, foreign-born, median age, commute) matches it on all 181 profiles. Independent
+audit (`skill/scripts/audit/audit_overview.py`): re-pulls the Census values live, re-tests every
+call, checks the county table against the raw Red-150 files and traces every number in the
+Snapshot and Overview to its source: 21,554 checks, 0 problems. Also fixed: SD 14's Quick Read
+named Manor among its largest communities; the Council's counts put Wells Branch ahead.
+
 ### 2026 primaries (inside Election Results), all 181 profiles
 
 Added 7 December 2026 by `skill/scripts/build_primaries_2026.py` and
@@ -164,8 +185,8 @@ written separately from the build (`skill/scripts/audit/`).
 | Staff | 389 people, 135 offices vs TXDirectory and HRO | 0 errors |
 | TACA voting records | 1,604 rows; House vs TLO record votes and the House Journal | **Fixed**: 5 Senate rows misread from the journal (NO shown on 31-0 votes) |
 
-**Hand-written write-ups are held back.** Biography, District Overview and Key Issues
-(both sites) and TACA's Community Climate, Industry Locations and Strategic Relevance
+**Hand-written write-ups are held back.** Biography (both sites; District Overview and Key
+Issues were rebuilt from data on 7 Dec 2026) and TACA's Community Climate, Industry Locations and Strategic Relevance
 came from the earlier build. The audit found wrong facts in 30 profiles, including
 descriptions of the wrong district (HD 115, HD 87, HD 146), so every one now shows a
 "Being verified" note (decision: Jas, 3 Dec 2026). The originals are saved in
