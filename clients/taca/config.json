@@ -12,5 +12,10 @@
     "Senate Finance",
     "Senate Natural Resources"
   ],
-  "note": "TACA's target committees. Committee names follow the 89th Legislature; confirm them when the 90th names its committees in January 2027."
+  "note": "TACA's target committees. Committee names follow the 89th Legislature; confirm them when the 90th names its committees in January 2027.",
+  "icons": {
+    "ico": "/clients/taca/favicon.ico",
+    "png96": "/clients/taca/favicon-96.png",
+    "apple": "/clients/taca/apple-touch-icon.png"
+  }
 }
