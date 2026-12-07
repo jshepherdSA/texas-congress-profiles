@@ -104,6 +104,25 @@ array in `index.html`. Nothing is fetched at runtime. The tables below record
 what each of the two newest sections was built from, and when it was captured,
 so it does not have to be reconstructed later.
 
+### Campaign Finance (new section, after Election Results), all 181 profiles
+
+Added 7 December 2026 from the Texas Ethics Commission's downloadable database
+(`skill/scripts/finance/`, rendered by `skill/scripts/render_finance.py`). Data:
+`texas/data/campaign-finance/finance-2025-2026.json`.
+
+| Item | Rule |
+| --- | --- |
+| Accounts | The member's own candidate account, matched by office, district and name (all 179 seated members; 10 nickname or name-variant matches and 1 duplicate-name case checked by hand), plus any committee the Commission formally links as SUPPORTING the member (8 members) |
+| Period | Reports starting 1 Jan 2025 or later; corrected reports replace originals; Speaker-race reports excluded |
+| Raised / cash on hand | Cover-sheet totals; cash on hand from each account's latest report |
+| Top contributors | Itemized contributions, combined by name as reported; no addresses shown |
+
+Checks: 971 of 972 reports reconcile exactly (itemized + unitemized = reported total;
+the exception is a $10 gap on one HD 45 report as filed, noted on that profile). 338
+reports match the Commission's own published totals and cash-on-hand lists exactly.
+Raised, cash on hand and loans on all 179 profiles match an independent recomputation.
+The Commission's data has no industry field, so contributors are not grouped by industry.
+
 ### Pre-push audit, 3 December 2026
 
 Every figure on both sites was re-checked against its official source with code
