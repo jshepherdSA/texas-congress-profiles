@@ -1,0 +1,5076 @@
+{
+ "meta": {
+  "source": "Texas Secretary of State, official canvass (results system linked from sos.texas.gov \"Research election data\" as Official election results, 2025 to present)",
+  "results_url": "https://goelect.txelections.civixapps.com/ivis-enr-ui/races",
+  "api": "https://goelect.txelections.civixapps.com/api-ivis-system/api/s3/enr",
+  "captured": "2026-12-07",
+  "check": "Every race read twice, from the results data and from the SoS Official Canvass Report PDF; names, votes and totals agree exactly.",
+  "note": "A race appears only if it was on that ballot. Primary runoffs are held when no candidate wins a majority."
+ },
+ "elections": {
+  "primary_R": {
+   "election_id": 53813,
+   "name": "2026 Republican Primary Election",
+   "date": "2026-03-03",
+   "status": "official canvass",
+   "results_last_updated": "Apr 14, 2026 20:48:17",
+   "canvass_report_printed": "08/03/2026 02:19 PM",
+   "counties_reporting": "254 of 254",
+   "legislative_races": 147
+  },
+  "primary_D": {
+   "election_id": 53814,
+   "name": "2026 Democratic Primary Election",
+   "date": "2026-03-03",
+   "status": "official canvass",
+   "results_last_updated": "Mar 24, 2026 00:21:55",
+   "canvass_report_printed": "08/03/2026 02:16 PM",
+   "counties_reporting": "254 of 254",
+   "legislative_races": 166
+  },
+  "runoff_R": {
+   "election_id": 58315,
+   "name": "2026 Republican Primary Runoff Election",
+   "date": "2026-05-26",
+   "status": "official canvass",
+   "results_last_updated": "Jun 12, 2026 19:23:34",
+   "canvass_report_printed": "08/03/2026 02:17 PM",
+   "counties_reporting": "254 of 254",
+   "legislative_races": 4
+  },
+  "runoff_D": {
+   "election_id": 58314,
+   "name": "2026 Democratic Primary Runoff Election",
+   "date": "2026-05-26",
+   "status": "official canvass",
+   "results_last_updated": "Jun 17, 2026 00:57:03",
+   "canvass_report_printed": "08/03/2026 02:17 PM",
+   "counties_reporting": "254 of 254",
+   "legislative_races": 8
+  }
+ },
+ "races": {
+  "house-1": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 1",
+    "total_votes": 29345,
+    "candidates": [
+     {
+      "ballot_name": "CHRIS SPENCER",
+      "incumbent_marker": false,
+      "votes": 14924
+     },
+     {
+      "ballot_name": "JOSH BRAY",
+      "incumbent_marker": false,
+      "votes": 14421
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 1",
+    "total_votes": 5931,
+    "candidates": [
+     {
+      "ballot_name": "SEAN HUFFMAN",
+      "incumbent_marker": false,
+      "votes": 5931
+     }
+    ]
+   }
+  },
+  "house-10": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 10",
+    "total_votes": 23418,
+    "candidates": [
+     {
+      "ballot_name": "BRIAN HARRISON",
+      "incumbent_marker": true,
+      "votes": 12503
+     },
+     {
+      "ballot_name": "MATT AUTHIER",
+      "incumbent_marker": false,
+      "votes": 5707
+     },
+     {
+      "ballot_name": "JON GARRETT",
+      "incumbent_marker": false,
+      "votes": 5208
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 10",
+    "total_votes": 12415,
+    "candidates": [
+     {
+      "ballot_name": "MICHAEL MYERS",
+      "incumbent_marker": false,
+      "votes": 12415
+     }
+    ]
+   }
+  },
+  "house-100": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 100",
+    "total_votes": 1167,
+    "candidates": [
+     {
+      "ballot_name": "JORDAN SCOTT HOFFNAGLE",
+      "incumbent_marker": false,
+      "votes": 1167
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 100",
+    "total_votes": 16570,
+    "candidates": [
+     {
+      "ballot_name": "VENTON JONES",
+      "incumbent_marker": true,
+      "votes": 8071
+     },
+     {
+      "ballot_name": "AMANDA RICHARDSON",
+      "incumbent_marker": false,
+      "votes": 5800
+     },
+     {
+      "ballot_name": "JUSTICE MCFARLANE",
+      "incumbent_marker": false,
+      "votes": 2699
+     }
+    ]
+   },
+   "runoff_D": {
+    "election_id": 58314,
+    "office": "STATE REPRESENTATIVE DISTRICT 100",
+    "total_votes": 5677,
+    "candidates": [
+     {
+      "ballot_name": "VENTON JONES",
+      "incumbent_marker": true,
+      "votes": 4734
+     },
+     {
+      "ballot_name": "AMANDA RICHARDSON",
+      "incumbent_marker": false,
+      "votes": 943
+     }
+    ]
+   }
+  },
+  "house-102": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 102",
+    "total_votes": 5165,
+    "candidates": [
+     {
+      "ballot_name": "BONNIE ABADIE",
+      "incumbent_marker": false,
+      "votes": 5165
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 102",
+    "total_votes": 13443,
+    "candidates": [
+     {
+      "ballot_name": "ANA-MARIA RODRIGUEZ RAMOS",
+      "incumbent_marker": true,
+      "votes": 13443
+     }
+    ]
+   }
+  },
+  "house-103": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 103",
+    "total_votes": 3166,
+    "candidates": [
+     {
+      "ballot_name": "MELANIE MEDLEY-THOMAS",
+      "incumbent_marker": false,
+      "votes": 3166
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 103",
+    "total_votes": 17006,
+    "candidates": [
+     {
+      "ballot_name": "RAFAEL ANCHIA",
+      "incumbent_marker": true,
+      "votes": 17006
+     }
+    ]
+   }
+  },
+  "house-106": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 106",
+    "total_votes": 19615,
+    "candidates": [
+     {
+      "ballot_name": "JARED PATTERSON",
+      "incumbent_marker": true,
+      "votes": 10515
+     },
+     {
+      "ballot_name": "LARRY BROCK",
+      "incumbent_marker": false,
+      "votes": 6685
+     },
+     {
+      "ballot_name": "RICK ABRAHAM",
+      "incumbent_marker": false,
+      "votes": 2415
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 106",
+    "total_votes": 14598,
+    "candidates": [
+     {
+      "ballot_name": "JOE MAYES",
+      "incumbent_marker": false,
+      "votes": 14598
+     }
+    ]
+   }
+  },
+  "house-108": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 108",
+    "total_votes": 21632,
+    "candidates": [
+     {
+      "ballot_name": "MORGAN MEYER",
+      "incumbent_marker": true,
+      "votes": 14446
+     },
+     {
+      "ballot_name": "SANJAY NARAYAN",
+      "incumbent_marker": false,
+      "votes": 7186
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 108",
+    "total_votes": 18354,
+    "candidates": [
+     {
+      "ballot_name": "ALLISON MITCHELL",
+      "incumbent_marker": false,
+      "votes": 18354
+     }
+    ]
+   }
+  },
+  "house-109": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 109",
+    "total_votes": 3465,
+    "candidates": [
+     {
+      "ballot_name": "WILL CAMPBELL",
+      "incumbent_marker": false,
+      "votes": 3465
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 109",
+    "total_votes": 30404,
+    "candidates": [
+     {
+      "ballot_name": "AICHA DAVIS",
+      "incumbent_marker": true,
+      "votes": 30404
+     }
+    ]
+   }
+  },
+  "house-11": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 11",
+    "total_votes": 20398,
+    "candidates": [
+     {
+      "ballot_name": "JOANNE SHOFNER",
+      "incumbent_marker": true,
+      "votes": 20398
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 11",
+    "total_votes": 6183,
+    "candidates": [
+     {
+      "ballot_name": "ROXANNE LATHAN",
+      "incumbent_marker": false,
+      "votes": 6183
+     }
+    ]
+   }
+  },
+  "house-112": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 112",
+    "total_votes": 16395,
+    "candidates": [
+     {
+      "ballot_name": "ANGIE CHEN BUTTON",
+      "incumbent_marker": true,
+      "votes": 11750
+     },
+     {
+      "ballot_name": "CHAD CARNAHAN",
+      "incumbent_marker": false,
+      "votes": 2267
+     },
+     {
+      "ballot_name": "PERRY E. BARKER, SR",
+      "incumbent_marker": false,
+      "votes": 1550
+     },
+     {
+      "ballot_name": "TINA PRICE",
+      "incumbent_marker": false,
+      "votes": 828
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 112",
+    "total_votes": 18765,
+    "candidates": [
+     {
+      "ballot_name": "ZACH HERBERT",
+      "incumbent_marker": false,
+      "votes": 18765
+     }
+    ]
+   }
+  },
+  "house-113": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 113",
+    "total_votes": 6255,
+    "candidates": [
+     {
+      "ballot_name": "STEPHEN W. STANLEY",
+      "incumbent_marker": false,
+      "votes": 6255
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 113",
+    "total_votes": 16319,
+    "candidates": [
+     {
+      "ballot_name": "RHETTA ANDREWS BOWERS",
+      "incumbent_marker": true,
+      "votes": 16319
+     }
+    ]
+   }
+  },
+  "house-114": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 114",
+    "total_votes": 4960,
+    "candidates": [
+     {
+      "ballot_name": "TIM MCDONOUGH",
+      "incumbent_marker": false,
+      "votes": 4960
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 114",
+    "total_votes": 19988,
+    "candidates": [
+     {
+      "ballot_name": "JOHN BRYANT",
+      "incumbent_marker": true,
+      "votes": 19988
+     }
+    ]
+   }
+  },
+  "house-115": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 115",
+    "total_votes": 8088,
+    "candidates": [
+     {
+      "ballot_name": "DANNY ROSELLINI",
+      "incumbent_marker": false,
+      "votes": 8088
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 115",
+    "total_votes": 16001,
+    "candidates": [
+     {
+      "ballot_name": "CASSANDRA HERNANDEZ",
+      "incumbent_marker": true,
+      "votes": 16001
+     }
+    ]
+   }
+  },
+  "house-116": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 116",
+    "total_votes": 3391,
+    "candidates": [
+     {
+      "ballot_name": "RHETT ROSENQUEST SMITH",
+      "incumbent_marker": false,
+      "votes": 3391
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 116",
+    "total_votes": 13398,
+    "candidates": [
+     {
+      "ballot_name": "TREY MARTINEZ FISCHER",
+      "incumbent_marker": true,
+      "votes": 13398
+     }
+    ]
+   }
+  },
+  "house-117": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 117",
+    "total_votes": 5067,
+    "candidates": [
+     {
+      "ballot_name": "BEN MOSTYN",
+      "incumbent_marker": false,
+      "votes": 5067
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 117",
+    "total_votes": 15793,
+    "candidates": [
+     {
+      "ballot_name": "PHILIP CORTEZ",
+      "incumbent_marker": true,
+      "votes": 11491
+     },
+     {
+      "ballot_name": "ROBERT MIHARA",
+      "incumbent_marker": false,
+      "votes": 4302
+     }
+    ]
+   }
+  },
+  "house-118": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 118",
+    "total_votes": 9528,
+    "candidates": [
+     {
+      "ballot_name": "JORGE BORREGO",
+      "incumbent_marker": false,
+      "votes": 5003
+     },
+     {
+      "ballot_name": "DESI MARTINEZ",
+      "incumbent_marker": false,
+      "votes": 2568
+     },
+     {
+      "ballot_name": "JOE SHELLHART",
+      "incumbent_marker": false,
+      "votes": 1957
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 118",
+    "total_votes": 13331,
+    "candidates": [
+     {
+      "ballot_name": "KRISTIAN CARRANZA",
+      "incumbent_marker": false,
+      "votes": 13331
+     }
+    ]
+   }
+  },
+  "house-119": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 119",
+    "total_votes": 4134,
+    "candidates": [
+     {
+      "ballot_name": "MELVA PEREZ",
+      "incumbent_marker": false,
+      "votes": 4134
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 119",
+    "total_votes": 16908,
+    "candidates": [
+     {
+      "ballot_name": "ELIZABETH \"LIZ\" CAMPOS",
+      "incumbent_marker": true,
+      "votes": 13130
+     },
+     {
+      "ballot_name": "RYAN AYALA",
+      "incumbent_marker": false,
+      "votes": 3778
+     }
+    ]
+   }
+  },
+  "house-12": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 12",
+    "total_votes": 23433,
+    "candidates": [
+     {
+      "ballot_name": "TREY WHARTON",
+      "incumbent_marker": true,
+      "votes": 23433
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 12",
+    "total_votes": 7212,
+    "candidates": [
+     {
+      "ballot_name": "ANDIE HO",
+      "incumbent_marker": false,
+      "votes": 7212
+     }
+    ]
+   }
+  },
+  "house-121": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 121",
+    "total_votes": 17804,
+    "candidates": [
+     {
+      "ballot_name": "MARC LAHOOD",
+      "incumbent_marker": true,
+      "votes": 13106
+     },
+     {
+      "ballot_name": "DAVID MCARTHUR",
+      "incumbent_marker": false,
+      "votes": 4698
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 121",
+    "total_votes": 15791,
+    "candidates": [
+     {
+      "ballot_name": "ZACK DUNN",
+      "incumbent_marker": false,
+      "votes": 15791
+     }
+    ]
+   }
+  },
+  "house-122": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 122",
+    "total_votes": 19918,
+    "candidates": [
+     {
+      "ballot_name": "MARK DORAZIO",
+      "incumbent_marker": true,
+      "votes": 14864
+     },
+     {
+      "ballot_name": "WILLIE NG",
+      "incumbent_marker": false,
+      "votes": 5054
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 122",
+    "total_votes": 16216,
+    "candidates": [
+     {
+      "ballot_name": "SHELLY NICKELS",
+      "incumbent_marker": false,
+      "votes": 16216
+     }
+    ]
+   }
+  },
+  "house-124": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 124",
+    "total_votes": 3091,
+    "candidates": [
+     {
+      "ballot_name": "SYLVIA SOTO",
+      "incumbent_marker": false,
+      "votes": 3091
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 124",
+    "total_votes": 10981,
+    "candidates": [
+     {
+      "ballot_name": "JOSEY GARCIA",
+      "incumbent_marker": true,
+      "votes": 10981
+     }
+    ]
+   }
+  },
+  "house-125": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 125",
+    "total_votes": 7066,
+    "candidates": [
+     {
+      "ballot_name": "RICARDO 'RICK' MARTINEZ",
+      "incumbent_marker": false,
+      "votes": 4141
+     },
+     {
+      "ballot_name": "CHUCK MERCER IV",
+      "incumbent_marker": false,
+      "votes": 2925
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 125",
+    "total_votes": 18596,
+    "candidates": [
+     {
+      "ballot_name": "ADRIAN REYNA",
+      "incumbent_marker": false,
+      "votes": 7271
+     },
+     {
+      "ballot_name": "MICHELLE BARRIENTES VELA",
+      "incumbent_marker": false,
+      "votes": 6395
+     },
+     {
+      "ballot_name": "DONOVON RODRIGUEZ",
+      "incumbent_marker": false,
+      "votes": 2856
+     },
+     {
+      "ballot_name": "CARLOS ANTONIO RAYMOND",
+      "incumbent_marker": false,
+      "votes": 2074
+     }
+    ]
+   },
+   "runoff_D": {
+    "election_id": 58314,
+    "office": "STATE REPRESENTATIVE DISTRICT 125",
+    "total_votes": 7338,
+    "candidates": [
+     {
+      "ballot_name": "ADRIAN REYNA",
+      "incumbent_marker": false,
+      "votes": 5878
+     },
+     {
+      "ballot_name": "MICHELLE BARRIENTES VELA",
+      "incumbent_marker": false,
+      "votes": 1460
+     }
+    ]
+   }
+  },
+  "house-126": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 126",
+    "total_votes": 13849,
+    "candidates": [
+     {
+      "ballot_name": "STAN STANART",
+      "incumbent_marker": false,
+      "votes": 6826
+     },
+     {
+      "ballot_name": "KELLY PETERSON",
+      "incumbent_marker": false,
+      "votes": 4070
+     },
+     {
+      "ballot_name": "POLLY LOOPER",
+      "incumbent_marker": false,
+      "votes": 2953
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 126",
+    "total_votes": 12134,
+    "candidates": [
+     {
+      "ballot_name": "STEFANIE BORD",
+      "incumbent_marker": false,
+      "votes": 8129
+     },
+     {
+      "ballot_name": "ELIZABETH LOTTERHOS",
+      "incumbent_marker": false,
+      "votes": 4005
+     }
+    ]
+   },
+   "runoff_R": {
+    "election_id": 58315,
+    "office": "STATE REPRESENTATIVE DISTRICT 126",
+    "total_votes": 10888,
+    "candidates": [
+     {
+      "ballot_name": "STAN STANART",
+      "incumbent_marker": false,
+      "votes": 7342
+     },
+     {
+      "ballot_name": "KELLY PETERSON",
+      "incumbent_marker": false,
+      "votes": 3546
+     }
+    ]
+   }
+  },
+  "house-127": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 127",
+    "total_votes": 14533,
+    "candidates": [
+     {
+      "ballot_name": "CHARLES CUNNINGHAM",
+      "incumbent_marker": true,
+      "votes": 14533
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 127",
+    "total_votes": 16101,
+    "candidates": [
+     {
+      "ballot_name": "MICHELLE WILLIAMS",
+      "incumbent_marker": false,
+      "votes": 16101
+     }
+    ]
+   }
+  },
+  "house-128": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 128",
+    "total_votes": 11037,
+    "candidates": [
+     {
+      "ballot_name": "TOM BUTLER",
+      "incumbent_marker": false,
+      "votes": 11037
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 128",
+    "total_votes": 7906,
+    "candidates": [
+     {
+      "ballot_name": "DESIREE KLAUS",
+      "incumbent_marker": false,
+      "votes": 7906
+     }
+    ]
+   }
+  },
+  "house-129": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 129",
+    "total_votes": 15319,
+    "candidates": [
+     {
+      "ballot_name": "SCOTT BOWEN",
+      "incumbent_marker": false,
+      "votes": 10964
+     },
+     {
+      "ballot_name": "BOB MITCHELL",
+      "incumbent_marker": false,
+      "votes": 4355
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 129",
+    "total_votes": 13450,
+    "candidates": [
+     {
+      "ballot_name": "ALBERT WITTLIFF",
+      "incumbent_marker": false,
+      "votes": 13450
+     }
+    ]
+   }
+  },
+  "house-13": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 13",
+    "total_votes": 23732,
+    "candidates": [
+     {
+      "ballot_name": "ANGELIA ORR",
+      "incumbent_marker": true,
+      "votes": 13230
+     },
+     {
+      "ballot_name": "KATHALEEN \"KAT\" WALL",
+      "incumbent_marker": false,
+      "votes": 10502
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 13",
+    "total_votes": 6862,
+    "candidates": [
+     {
+      "ballot_name": "ALBERT HUNTER",
+      "incumbent_marker": false,
+      "votes": 6862
+     }
+    ]
+   }
+  },
+  "house-130": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 130",
+    "total_votes": 15297,
+    "candidates": [
+     {
+      "ballot_name": "TOM OLIVERSON",
+      "incumbent_marker": false,
+      "votes": 15297
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 130",
+    "total_votes": 11087,
+    "candidates": [
+     {
+      "ballot_name": "BRETT ROBINSON",
+      "incumbent_marker": false,
+      "votes": 7705
+     },
+     {
+      "ballot_name": "JOEL CAMANN",
+      "incumbent_marker": false,
+      "votes": 3382
+     }
+    ]
+   }
+  },
+  "house-131": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 131",
+    "total_votes": 1657,
+    "candidates": [
+     {
+      "ballot_name": "SCOTT WHITMARSH",
+      "incumbent_marker": false,
+      "votes": 1657
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 131",
+    "total_votes": 15933,
+    "candidates": [
+     {
+      "ballot_name": "STACI CHILDS",
+      "incumbent_marker": false,
+      "votes": 7246
+     },
+     {
+      "ballot_name": "LAWRENCE ALLEN, JR",
+      "incumbent_marker": false,
+      "votes": 4388
+     },
+     {
+      "ballot_name": "ERIK WILSON",
+      "incumbent_marker": false,
+      "votes": 2178
+     },
+     {
+      "ballot_name": "CRYSTAL DILLARD",
+      "incumbent_marker": false,
+      "votes": 1388
+     },
+     {
+      "ballot_name": "TJ BAKER",
+      "incumbent_marker": false,
+      "votes": 733
+     }
+    ]
+   },
+   "runoff_D": {
+    "election_id": 58314,
+    "office": "STATE REPRESENTATIVE DISTRICT 131",
+    "total_votes": 8322,
+    "candidates": [
+     {
+      "ballot_name": "STACI CHILDS",
+      "incumbent_marker": false,
+      "votes": 5164
+     },
+     {
+      "ballot_name": "LAWRENCE ALLEN, JR",
+      "incumbent_marker": false,
+      "votes": 3158
+     }
+    ]
+   }
+  },
+  "house-132": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 132",
+    "total_votes": 11818,
+    "candidates": [
+     {
+      "ballot_name": "MIKE SCHOFIELD",
+      "incumbent_marker": true,
+      "votes": 11818
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 132",
+    "total_votes": 14785,
+    "candidates": [
+     {
+      "ballot_name": "SARA MCGEE",
+      "incumbent_marker": false,
+      "votes": 14785
+     }
+    ]
+   }
+  },
+  "house-133": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 133",
+    "total_votes": 12369,
+    "candidates": [
+     {
+      "ballot_name": "MANO DEAYALA",
+      "incumbent_marker": true,
+      "votes": 12369
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 133",
+    "total_votes": 11377,
+    "candidates": [
+     {
+      "ballot_name": "JOSH WALLENSTEIN",
+      "incumbent_marker": false,
+      "votes": 11377
+     }
+    ]
+   }
+  },
+  "house-134": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 134",
+    "total_votes": 10249,
+    "candidates": [
+     {
+      "ballot_name": "MIKE MICHNA",
+      "incumbent_marker": false,
+      "votes": 6111
+     },
+     {
+      "ballot_name": "CAROLYN B. BRYANT",
+      "incumbent_marker": false,
+      "votes": 4138
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 134",
+    "total_votes": 23618,
+    "candidates": [
+     {
+      "ballot_name": "ANN JOHNSON",
+      "incumbent_marker": true,
+      "votes": 23618
+     }
+    ]
+   }
+  },
+  "house-135": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 135",
+    "total_votes": 4977,
+    "candidates": [
+     {
+      "ballot_name": "LIZ RAMOS",
+      "incumbent_marker": false,
+      "votes": 4977
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 135",
+    "total_votes": 12835,
+    "candidates": [
+     {
+      "ballot_name": "ODUS E. EVBAGHARU",
+      "incumbent_marker": false,
+      "votes": 12835
+     }
+    ]
+   }
+  },
+  "house-136": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 136",
+    "total_votes": 6666,
+    "candidates": [
+     {
+      "ballot_name": "THEODORE SCHRAMM",
+      "incumbent_marker": false,
+      "votes": 6666
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 136",
+    "total_votes": 16964,
+    "candidates": [
+     {
+      "ballot_name": "JOHN H. BUCY, III",
+      "incumbent_marker": true,
+      "votes": 16964
+     }
+    ]
+   }
+  },
+  "house-137": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 137",
+    "total_votes": 2804,
+    "candidates": [
+     {
+      "ballot_name": "HELEN ZHOU",
+      "incumbent_marker": false,
+      "votes": 1926
+     },
+     {
+      "ballot_name": "ROBERT MCKENZIE",
+      "incumbent_marker": false,
+      "votes": 878
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 137",
+    "total_votes": 6317,
+    "candidates": [
+     {
+      "ballot_name": "GENE WU",
+      "incumbent_marker": true,
+      "votes": 6317
+     }
+    ]
+   }
+  },
+  "house-138": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 138",
+    "total_votes": 13074,
+    "candidates": [
+     {
+      "ballot_name": "LACEY HULL",
+      "incumbent_marker": true,
+      "votes": 9289
+     },
+     {
+      "ballot_name": "JOSH FLYNN",
+      "incumbent_marker": false,
+      "votes": 2432
+     },
+     {
+      "ballot_name": "NATALIE BLASINGAME",
+      "incumbent_marker": false,
+      "votes": 1353
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 138",
+    "total_votes": 11726,
+    "candidates": [
+     {
+      "ballot_name": "TYLER SMITH",
+      "incumbent_marker": false,
+      "votes": 11726
+     }
+    ]
+   }
+  },
+  "house-139": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 139",
+    "total_votes": 3523,
+    "candidates": [
+     {
+      "ballot_name": "KYLE HARDING",
+      "incumbent_marker": false,
+      "votes": 3523
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 139",
+    "total_votes": 19183,
+    "candidates": [
+     {
+      "ballot_name": "CHARLENE WARD JOHNSON",
+      "incumbent_marker": true,
+      "votes": 12322
+     },
+     {
+      "ballot_name": "DOMINIQUE PAYTON",
+      "incumbent_marker": false,
+      "votes": 4541
+     },
+     {
+      "ballot_name": "JERRY FORD",
+      "incumbent_marker": false,
+      "votes": 2320
+     }
+    ]
+   }
+  },
+  "house-14": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 14",
+    "total_votes": 11336,
+    "candidates": [
+     {
+      "ballot_name": "PAUL DYSON",
+      "incumbent_marker": true,
+      "votes": 11336
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 14",
+    "total_votes": 10492,
+    "candidates": [
+     {
+      "ballot_name": "JANET TYCELIA DUDDING",
+      "incumbent_marker": false,
+      "votes": 7066
+     },
+     {
+      "ballot_name": "DAVID KESSLER",
+      "incumbent_marker": false,
+      "votes": 3426
+     }
+    ]
+   }
+  },
+  "house-140": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 140",
+    "total_votes": 1333,
+    "candidates": [
+     {
+      "ballot_name": "LAURA GARCIA DELEON",
+      "incumbent_marker": false,
+      "votes": 1333
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 140",
+    "total_votes": 7054,
+    "candidates": [
+     {
+      "ballot_name": "ARMANDO LUCIO WALLE",
+      "incumbent_marker": true,
+      "votes": 7054
+     }
+    ]
+   }
+  },
+  "house-141": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 141",
+    "total_votes": 1211,
+    "candidates": [
+     {
+      "ballot_name": "JULIE HUNT",
+      "incumbent_marker": false,
+      "votes": 1211
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 141",
+    "total_votes": 11905,
+    "candidates": [
+     {
+      "ballot_name": "SENFRONIA THOMPSON",
+      "incumbent_marker": true,
+      "votes": 11905
+     }
+    ]
+   }
+  },
+  "house-142": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 142",
+    "total_votes": 2563,
+    "candidates": [
+     {
+      "ballot_name": "HEIDI HALL",
+      "incumbent_marker": false,
+      "votes": 2563
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 142",
+    "total_votes": 17243,
+    "candidates": [
+     {
+      "ballot_name": "HAROLD V. DUTTON, JR",
+      "incumbent_marker": true,
+      "votes": 8756
+     },
+     {
+      "ballot_name": "DANYAHEL (DANNY) NORRIS",
+      "incumbent_marker": false,
+      "votes": 5553
+     },
+     {
+      "ballot_name": "JAMES JOSEPH",
+      "incumbent_marker": false,
+      "votes": 2934
+     }
+    ]
+   }
+  },
+  "house-143": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 143",
+    "total_votes": 2388,
+    "candidates": [
+     {
+      "ballot_name": "FRANK SALAZAR",
+      "incumbent_marker": false,
+      "votes": 2388
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 143",
+    "total_votes": 9412,
+    "candidates": [
+     {
+      "ballot_name": "ANA HERNANDEZ",
+      "incumbent_marker": true,
+      "votes": 9412
+     }
+    ]
+   }
+  },
+  "house-144": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 144",
+    "total_votes": 3448,
+    "candidates": [
+     {
+      "ballot_name": "DAVID FLORES",
+      "incumbent_marker": false,
+      "votes": 3448
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 144",
+    "total_votes": 8644,
+    "candidates": [
+     {
+      "ballot_name": "MARY ANN PEREZ",
+      "incumbent_marker": true,
+      "votes": 5577
+     },
+     {
+      "ballot_name": "EMMANUEL GUERRERO",
+      "incumbent_marker": false,
+      "votes": 2166
+     },
+     {
+      "ballot_name": "MICHAEL MONTEMAYOR",
+      "incumbent_marker": false,
+      "votes": 901
+     }
+    ]
+   }
+  },
+  "house-145": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 145",
+    "total_votes": 3345,
+    "candidates": [
+     {
+      "ballot_name": "INOCENSIA MORENO",
+      "incumbent_marker": false,
+      "votes": 3345
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 145",
+    "total_votes": 17371,
+    "candidates": [
+     {
+      "ballot_name": "CHRISTINA MORALES",
+      "incumbent_marker": true,
+      "votes": 17371
+     }
+    ]
+   }
+  },
+  "house-146": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 146",
+    "total_votes": 2574,
+    "candidates": [
+     {
+      "ballot_name": "ALEXANDRIA NICOLE BUTLER",
+      "incumbent_marker": false,
+      "votes": 2574
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 146",
+    "total_votes": 18881,
+    "candidates": [
+     {
+      "ballot_name": "LAUREN ASHLEY SIMMONS",
+      "incumbent_marker": true,
+      "votes": 18881
+     }
+    ]
+   }
+  },
+  "house-147": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 147",
+    "total_votes": 2302,
+    "candidates": [
+     {
+      "ballot_name": "THEODIS DANIEL",
+      "incumbent_marker": false,
+      "votes": 2302
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 147",
+    "total_votes": 21691,
+    "candidates": [
+     {
+      "ballot_name": "JOLANDA JONES",
+      "incumbent_marker": true,
+      "votes": 21691
+     }
+    ]
+   }
+  },
+  "house-148": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 148",
+    "total_votes": 4792,
+    "candidates": [
+     {
+      "ballot_name": "AMANDA LABRIE",
+      "incumbent_marker": false,
+      "votes": 4792
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 148",
+    "total_votes": 11182,
+    "candidates": [
+     {
+      "ballot_name": "PENNY MORALES SHAW",
+      "incumbent_marker": true,
+      "votes": 11182
+     }
+    ]
+   }
+  },
+  "house-149": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 149",
+    "total_votes": 3679,
+    "candidates": [
+     {
+      "ballot_name": "DAVE BENNETT",
+      "incumbent_marker": false,
+      "votes": 3679
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 149",
+    "total_votes": 9992,
+    "candidates": [
+     {
+      "ballot_name": "HUBERT VO",
+      "incumbent_marker": true,
+      "votes": 3750
+     },
+     {
+      "ballot_name": "DARLENE BREAUX",
+      "incumbent_marker": false,
+      "votes": 3747
+     },
+     {
+      "ballot_name": "DAVE ROMERO",
+      "incumbent_marker": false,
+      "votes": 1398
+     },
+     {
+      "ballot_name": "MINK JAWANDOR",
+      "incumbent_marker": false,
+      "votes": 1097
+     }
+    ]
+   },
+   "runoff_D": {
+    "election_id": 58314,
+    "office": "STATE REPRESENTATIVE DISTRICT 149",
+    "total_votes": 2676,
+    "candidates": [
+     {
+      "ballot_name": "DARLENE BREAUX",
+      "incumbent_marker": false,
+      "votes": 1623
+     },
+     {
+      "ballot_name": "HUBERT VO",
+      "incumbent_marker": true,
+      "votes": 1053
+     }
+    ]
+   }
+  },
+  "house-15": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 15",
+    "total_votes": 16969,
+    "candidates": [
+     {
+      "ballot_name": "BRAD BAILEY",
+      "incumbent_marker": false,
+      "votes": 16969
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 15",
+    "total_votes": 10642,
+    "candidates": [
+     {
+      "ballot_name": "MONIQUA' S. SCOTT",
+      "incumbent_marker": false,
+      "votes": 10642
+     }
+    ]
+   }
+  },
+  "house-150": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 150",
+    "total_votes": 11211,
+    "candidates": [
+     {
+      "ballot_name": "VALOREE SWANSON",
+      "incumbent_marker": true,
+      "votes": 11211
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 150",
+    "total_votes": 12281,
+    "candidates": [
+     {
+      "ballot_name": "A'YONNA KELLUM",
+      "incumbent_marker": false,
+      "votes": 6929
+     },
+     {
+      "ballot_name": "R. L. BEATTY",
+      "incumbent_marker": false,
+      "votes": 5352
+     }
+    ]
+   }
+  },
+  "house-16": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 16",
+    "total_votes": 27303,
+    "candidates": [
+     {
+      "ballot_name": "WILL METCALF",
+      "incumbent_marker": true,
+      "votes": 17969
+     },
+     {
+      "ballot_name": "JON BOUCHE",
+      "incumbent_marker": false,
+      "votes": 9334
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 16",
+    "total_votes": 6594,
+    "candidates": [
+     {
+      "ballot_name": "BOBBIE CLAYTON",
+      "incumbent_marker": false,
+      "votes": 6594
+     }
+    ]
+   }
+  },
+  "house-17": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 17",
+    "total_votes": 21754,
+    "candidates": [
+     {
+      "ballot_name": "STAN GERDES",
+      "incumbent_marker": true,
+      "votes": 13206
+     },
+     {
+      "ballot_name": "TOM GLASS",
+      "incumbent_marker": false,
+      "votes": 8548
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 17",
+    "total_votes": 12855,
+    "candidates": [
+     {
+      "ballot_name": "MARY ELIZABETH KLENZ",
+      "incumbent_marker": false,
+      "votes": 7735
+     },
+     {
+      "ballot_name": "FRANK GOMEZ, III",
+      "incumbent_marker": false,
+      "votes": 3401
+     },
+     {
+      "ballot_name": "ROBERT SALTER",
+      "incumbent_marker": false,
+      "votes": 1719
+     }
+    ]
+   }
+  },
+  "house-18": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 18",
+    "total_votes": 21509,
+    "candidates": [
+     {
+      "ballot_name": "JANIS HOLT",
+      "incumbent_marker": true,
+      "votes": 21509
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 18",
+    "total_votes": 5350,
+    "candidates": [
+     {
+      "ballot_name": "VALORIE BARTON",
+      "incumbent_marker": false,
+      "votes": 5350
+     }
+    ]
+   }
+  },
+  "house-19": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 19",
+    "total_votes": 36866,
+    "candidates": [
+     {
+      "ballot_name": "ELLEN TROXCLAIR",
+      "incumbent_marker": true,
+      "votes": 29000
+     },
+     {
+      "ballot_name": "GEORGE CAMBANIS",
+      "incumbent_marker": false,
+      "votes": 7866
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 19",
+    "total_votes": 13161,
+    "candidates": [
+     {
+      "ballot_name": "KELLY HALL",
+      "incumbent_marker": false,
+      "votes": 7915
+     },
+     {
+      "ballot_name": "JAVI ANDRADE",
+      "incumbent_marker": false,
+      "votes": 5246
+     }
+    ]
+   }
+  },
+  "house-2": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 2",
+    "total_votes": 22144,
+    "candidates": [
+     {
+      "ballot_name": "BRENT A. MONEY",
+      "incumbent_marker": true,
+      "votes": 22144
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 2",
+    "total_votes": 5568,
+    "candidates": [
+     {
+      "ballot_name": "FATIMA LA'JUAN MUSE",
+      "incumbent_marker": false,
+      "votes": 5568
+     }
+    ]
+   }
+  },
+  "house-20": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 20",
+    "total_votes": 19775,
+    "candidates": [
+     {
+      "ballot_name": "TERRY M. WILSON",
+      "incumbent_marker": true,
+      "votes": 19775
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 20",
+    "total_votes": 17964,
+    "candidates": [
+     {
+      "ballot_name": "MATTHIAS-JONAH EARLY",
+      "incumbent_marker": false,
+      "votes": 17964
+     }
+    ]
+   }
+  },
+  "house-21": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 21",
+    "total_votes": 18586,
+    "candidates": [
+     {
+      "ballot_name": "RAY CALLAS",
+      "incumbent_marker": false,
+      "votes": 18586
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 21",
+    "total_votes": 5880,
+    "candidates": [
+     {
+      "ballot_name": "JACQUELINE \"JACKY\" HERNANDEZ",
+      "incumbent_marker": false,
+      "votes": 5880
+     }
+    ]
+   }
+  },
+  "house-23": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 23",
+    "total_votes": 18433,
+    "candidates": [
+     {
+      "ballot_name": "TERRI LEO WILSON",
+      "incumbent_marker": true,
+      "votes": 11561
+     },
+     {
+      "ballot_name": "NATHAN WATKINS",
+      "incumbent_marker": false,
+      "votes": 6872
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 23",
+    "total_votes": 11154,
+    "candidates": [
+     {
+      "ballot_name": "CHERYL LYNN CLARK",
+      "incumbent_marker": false,
+      "votes": 7595
+     },
+     {
+      "ballot_name": "SEAN FOLEY",
+      "incumbent_marker": false,
+      "votes": 3559
+     }
+    ]
+   }
+  },
+  "house-24": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 24",
+    "total_votes": 18439,
+    "candidates": [
+     {
+      "ballot_name": "GREG BONNEN",
+      "incumbent_marker": true,
+      "votes": 18439
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 24",
+    "total_votes": 11362,
+    "candidates": [
+     {
+      "ballot_name": "FRANK N CARR",
+      "incumbent_marker": false,
+      "votes": 11362
+     }
+    ]
+   }
+  },
+  "house-25": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 25",
+    "total_votes": 14220,
+    "candidates": [
+     {
+      "ballot_name": "CODY THANE VASUT",
+      "incumbent_marker": true,
+      "votes": 14220
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 25",
+    "total_votes": 13013,
+    "candidates": [
+     {
+      "ballot_name": "MIKE MEADORS",
+      "incumbent_marker": false,
+      "votes": 7290
+     },
+     {
+      "ballot_name": "J DAGGETT",
+      "incumbent_marker": false,
+      "votes": 5723
+     }
+    ]
+   }
+  },
+  "house-26": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 26",
+    "total_votes": 12746,
+    "candidates": [
+     {
+      "ballot_name": "MATT MORGAN",
+      "incumbent_marker": true,
+      "votes": 12746
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 26",
+    "total_votes": 11905,
+    "candidates": [
+     {
+      "ballot_name": "ELIZABETH \"ELIZ\" MARKOWITZ",
+      "incumbent_marker": false,
+      "votes": 6777
+     },
+     {
+      "ballot_name": "DANIEL LEE",
+      "incumbent_marker": false,
+      "votes": 5128
+     }
+    ]
+   }
+  },
+  "house-27": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 27",
+    "total_votes": 5281,
+    "candidates": [
+     {
+      "ballot_name": "MAX ALALIBO",
+      "incumbent_marker": false,
+      "votes": 5281
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 27",
+    "total_votes": 27702,
+    "candidates": [
+     {
+      "ballot_name": "RON REYNOLDS",
+      "incumbent_marker": true,
+      "votes": 24244
+     },
+     {
+      "ballot_name": "PAUL PREVOT",
+      "incumbent_marker": false,
+      "votes": 3458
+     }
+    ]
+   }
+  },
+  "house-28": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 28",
+    "total_votes": 14815,
+    "candidates": [
+     {
+      "ballot_name": "GARY GATES",
+      "incumbent_marker": true,
+      "votes": 14815
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 28",
+    "total_votes": 14022,
+    "candidates": [
+     {
+      "ballot_name": "SANDY IBANEZ",
+      "incumbent_marker": false,
+      "votes": 7500
+     },
+     {
+      "ballot_name": "KRISTYNA PAYTON LOUNDY",
+      "incumbent_marker": false,
+      "votes": 6522
+     }
+    ]
+   }
+  },
+  "house-29": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 29",
+    "total_votes": 13030,
+    "candidates": [
+     {
+      "ballot_name": "JEFF BARRY",
+      "incumbent_marker": true,
+      "votes": 13030
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 29",
+    "total_votes": 12805,
+    "candidates": [
+     {
+      "ballot_name": "KAREN REEDER",
+      "incumbent_marker": false,
+      "votes": 12805
+     }
+    ]
+   }
+  },
+  "house-3": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 3",
+    "total_votes": 25440,
+    "candidates": [
+     {
+      "ballot_name": "KRISTEN PLAISANCE",
+      "incumbent_marker": false,
+      "votes": 14004
+     },
+     {
+      "ballot_name": "CECIL BELL, JR",
+      "incumbent_marker": true,
+      "votes": 11436
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 3",
+    "total_votes": 8265,
+    "candidates": [
+     {
+      "ballot_name": "NICOLE KING",
+      "incumbent_marker": false,
+      "votes": 5669
+     },
+     {
+      "ballot_name": "JAMES FRANKLIN ALVARADO",
+      "incumbent_marker": false,
+      "votes": 2596
+     }
+    ]
+   }
+  },
+  "house-30": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 30",
+    "total_votes": 19662,
+    "candidates": [
+     {
+      "ballot_name": "AJ LOUDERBACK",
+      "incumbent_marker": true,
+      "votes": 19662
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 30",
+    "total_votes": 6357,
+    "candidates": [
+     {
+      "ballot_name": "CRYSTAL SEDILLO",
+      "incumbent_marker": false,
+      "votes": 4433
+     },
+     {
+      "ballot_name": "DAVID STEVES",
+      "incumbent_marker": false,
+      "votes": 1924
+     }
+    ]
+   }
+  },
+  "house-31": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 31",
+    "total_votes": 10444,
+    "candidates": [
+     {
+      "ballot_name": "RYAN GUILLEN",
+      "incumbent_marker": true,
+      "votes": 10444
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 31",
+    "total_votes": 11625,
+    "candidates": [
+     {
+      "ballot_name": "JENNIFER \"JJ\" DOMINGUEZ",
+      "incumbent_marker": false,
+      "votes": 11625
+     }
+    ]
+   }
+  },
+  "house-32": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 32",
+    "total_votes": 16711,
+    "candidates": [
+     {
+      "ballot_name": "TODD HUNTER",
+      "incumbent_marker": true,
+      "votes": 16711
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 32",
+    "total_votes": 11435,
+    "candidates": [
+     {
+      "ballot_name": "GABRIEL \"GABE\" LOZANO MARROQUIN",
+      "incumbent_marker": false,
+      "votes": 11435
+     }
+    ]
+   }
+  },
+  "house-33": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 33",
+    "total_votes": 19523,
+    "candidates": [
+     {
+      "ballot_name": "KATRINA PIERSON",
+      "incumbent_marker": true,
+      "votes": 19523
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 33",
+    "total_votes": 13087,
+    "candidates": [
+     {
+      "ballot_name": "ORLANDO LOPEZ",
+      "incumbent_marker": false,
+      "votes": 13087
+     }
+    ]
+   }
+  },
+  "house-34": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 34",
+    "total_votes": 6550,
+    "candidates": [
+     {
+      "ballot_name": "DENISE VILLALOBOS",
+      "incumbent_marker": true,
+      "votes": 6550
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 34",
+    "total_votes": 10298,
+    "candidates": [
+     {
+      "ballot_name": "STEPHANIE GUERRERO SAENZ",
+      "incumbent_marker": false,
+      "votes": 10298
+     }
+    ]
+   }
+  },
+  "house-35": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 35",
+    "total_votes": 2457,
+    "candidates": [
+     {
+      "ballot_name": "OSCAR ROSA",
+      "incumbent_marker": false,
+      "votes": 2457
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 35",
+    "total_votes": 9653,
+    "candidates": [
+     {
+      "ballot_name": "OSCAR LONGORIA",
+      "incumbent_marker": true,
+      "votes": 9653
+     }
+    ]
+   }
+  },
+  "house-37": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 37",
+    "total_votes": 8784,
+    "candidates": [
+     {
+      "ballot_name": "JANIE LOPEZ",
+      "incumbent_marker": false,
+      "votes": 6057
+     },
+     {
+      "ballot_name": "KRISTIN LUCKEY",
+      "incumbent_marker": false,
+      "votes": 2727
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 37",
+    "total_votes": 14120,
+    "candidates": [
+     {
+      "ballot_name": "OZIEL \"OZZIE\" OCHOA, JR",
+      "incumbent_marker": false,
+      "votes": 6526
+     },
+     {
+      "ballot_name": "ESMERALDA \"ESMI\" CANTU-CASTLE",
+      "incumbent_marker": false,
+      "votes": 4532
+     },
+     {
+      "ballot_name": "STEPHANY BAUER",
+      "incumbent_marker": false,
+      "votes": 3062
+     }
+    ]
+   },
+   "runoff_D": {
+    "election_id": 58314,
+    "office": "STATE REPRESENTATIVE DISTRICT 37",
+    "total_votes": 6545,
+    "candidates": [
+     {
+      "ballot_name": "OZIEL \"OZZIE\" OCHOA, JR",
+      "incumbent_marker": false,
+      "votes": 4031
+     },
+     {
+      "ballot_name": "ESMERALDA \"ESMI\" CANTU-CASTLE",
+      "incumbent_marker": false,
+      "votes": 2514
+     }
+    ]
+   }
+  },
+  "house-38": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 38",
+    "total_votes": 2814,
+    "candidates": [
+     {
+      "ballot_name": "LAURA E. CISNEROS",
+      "incumbent_marker": false,
+      "votes": 2814
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 38",
+    "total_votes": 12170,
+    "candidates": [
+     {
+      "ballot_name": "ERIN ELIZABETH GAMEZ",
+      "incumbent_marker": true,
+      "votes": 12170
+     }
+    ]
+   }
+  },
+  "house-4": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 4",
+    "total_votes": 17710,
+    "candidates": [
+     {
+      "ballot_name": "KEITH BELL",
+      "incumbent_marker": true,
+      "votes": 17710
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 4",
+    "total_votes": 11127,
+    "candidates": [
+     {
+      "ballot_name": "MARK A. MOSELEY",
+      "incumbent_marker": false,
+      "votes": 11127
+     }
+    ]
+   }
+  },
+  "house-40": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 40",
+    "total_votes": 3178,
+    "candidates": [
+     {
+      "ballot_name": "CELESTE CABRERA-HUFF",
+      "incumbent_marker": false,
+      "votes": 1212
+     },
+     {
+      "ballot_name": "NEHEMIAS \"MEMO\" GOMEZ",
+      "incumbent_marker": false,
+      "votes": 1184
+     },
+     {
+      "ballot_name": "VANGELA CHURCHILL",
+      "incumbent_marker": false,
+      "votes": 782
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 40",
+    "total_votes": 11994,
+    "candidates": [
+     {
+      "ballot_name": "TERRY CANALES",
+      "incumbent_marker": true,
+      "votes": 11994
+     }
+    ]
+   },
+   "runoff_R": {
+    "election_id": 58315,
+    "office": "STATE REPRESENTATIVE DISTRICT 40",
+    "total_votes": 1195,
+    "candidates": [
+     {
+      "ballot_name": "CELESTE CABRERA-HUFF",
+      "incumbent_marker": false,
+      "votes": 822
+     },
+     {
+      "ballot_name": "NEHEMIAS \"MEMO\" GOMEZ",
+      "incumbent_marker": false,
+      "votes": 373
+     }
+    ]
+   }
+  },
+  "house-41": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 41",
+    "total_votes": 6224,
+    "candidates": [
+     {
+      "ballot_name": "SERGIO SANCHEZ",
+      "incumbent_marker": false,
+      "votes": 2843
+     },
+     {
+      "ballot_name": "GARY GROVES",
+      "incumbent_marker": false,
+      "votes": 2394
+     },
+     {
+      "ballot_name": "SARAH SAGREDO - HAMMOND",
+      "incumbent_marker": false,
+      "votes": 987
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 41",
+    "total_votes": 15600,
+    "candidates": [
+     {
+      "ballot_name": "JULIO SALINAS",
+      "incumbent_marker": false,
+      "votes": 6023
+     },
+     {
+      "ballot_name": "VICTOR SEBY HADDAD",
+      "incumbent_marker": false,
+      "votes": 5816
+     },
+     {
+      "ballot_name": "ERIC HOLGUIN",
+      "incumbent_marker": false,
+      "votes": 3761
+     }
+    ]
+   },
+   "runoff_R": {
+    "election_id": 58315,
+    "office": "STATE REPRESENTATIVE DISTRICT 41",
+    "total_votes": 3818,
+    "candidates": [
+     {
+      "ballot_name": "GARY GROVES",
+      "incumbent_marker": false,
+      "votes": 2392
+     },
+     {
+      "ballot_name": "SERGIO SANCHEZ",
+      "incumbent_marker": false,
+      "votes": 1426
+     }
+    ]
+   },
+   "runoff_D": {
+    "election_id": 58314,
+    "office": "STATE REPRESENTATIVE DISTRICT 41",
+    "total_votes": 6060,
+    "candidates": [
+     {
+      "ballot_name": "JULIO SALINAS",
+      "incumbent_marker": false,
+      "votes": 3365
+     },
+     {
+      "ballot_name": "VICTOR SEBY HADDAD",
+      "incumbent_marker": false,
+      "votes": 2695
+     }
+    ]
+   }
+  },
+  "house-42": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 42",
+    "total_votes": 3066,
+    "candidates": [
+     {
+      "ballot_name": "TERESA JOHNSON-HERNANDEZ",
+      "incumbent_marker": false,
+      "votes": 3066
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 42",
+    "total_votes": 16270,
+    "candidates": [
+     {
+      "ballot_name": "RICHARD PENA RAYMOND",
+      "incumbent_marker": true,
+      "votes": 16270
+     }
+    ]
+   }
+  },
+  "house-43": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 43",
+    "total_votes": 15019,
+    "candidates": [
+     {
+      "ballot_name": "J.M. LOZANO",
+      "incumbent_marker": true,
+      "votes": 15019
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 43",
+    "total_votes": 9008,
+    "candidates": [
+     {
+      "ballot_name": "JEFFREY T JACKSON",
+      "incumbent_marker": false,
+      "votes": 9008
+     }
+    ]
+   }
+  },
+  "house-44": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 44",
+    "total_votes": 19310,
+    "candidates": [
+     {
+      "ballot_name": "ALAN SCHOOLCRAFT",
+      "incumbent_marker": true,
+      "votes": 15500
+     },
+     {
+      "ballot_name": "GABRIEL ORTIZ",
+      "incumbent_marker": false,
+      "votes": 3810
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 44",
+    "total_votes": 12618,
+    "candidates": [
+     {
+      "ballot_name": "ERIC NORMAN",
+      "incumbent_marker": false,
+      "votes": 7888
+     },
+     {
+      "ballot_name": "STEVE SCHWAB",
+      "incumbent_marker": false,
+      "votes": 4730
+     }
+    ]
+   }
+  },
+  "house-45": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 45",
+    "total_votes": 9896,
+    "candidates": [
+     {
+      "ballot_name": "TENNYSON G. MORENO",
+      "incumbent_marker": false,
+      "votes": 9896
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 45",
+    "total_votes": 25686,
+    "candidates": [
+     {
+      "ballot_name": "ERIN ZWIENER",
+      "incumbent_marker": true,
+      "votes": 25686
+     }
+    ]
+   }
+  },
+  "house-47": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 47",
+    "total_votes": 9809,
+    "candidates": [
+     {
+      "ballot_name": "JENNIFER MUSHTALER",
+      "incumbent_marker": false,
+      "votes": 9809
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 47",
+    "total_votes": 27810,
+    "candidates": [
+     {
+      "ballot_name": "POOJA SETHI",
+      "incumbent_marker": false,
+      "votes": 21157
+     },
+     {
+      "ballot_name": "JOSEPH KOPSER",
+      "incumbent_marker": false,
+      "votes": 6653
+     }
+    ]
+   }
+  },
+  "house-48": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 48",
+    "total_votes": 6938,
+    "candidates": [
+     {
+      "ballot_name": "ANTHONY GUPTA",
+      "incumbent_marker": false,
+      "votes": 6938
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 48",
+    "total_votes": 32215,
+    "candidates": [
+     {
+      "ballot_name": "DONNA HOWARD",
+      "incumbent_marker": true,
+      "votes": 32215
+     }
+    ]
+   }
+  },
+  "house-5": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 5",
+    "total_votes": 29354,
+    "candidates": [
+     {
+      "ballot_name": "COLE HEFNER",
+      "incumbent_marker": true,
+      "votes": 22446
+     },
+     {
+      "ballot_name": "DEWEY COLLIER",
+      "incumbent_marker": false,
+      "votes": 6908
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 5",
+    "total_votes": 5801,
+    "candidates": [
+     {
+      "ballot_name": "HECTOR GARZA",
+      "incumbent_marker": false,
+      "votes": 5801
+     }
+    ]
+   }
+  },
+  "house-50": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 50",
+    "total_votes": 2806,
+    "candidates": [
+     {
+      "ballot_name": "HOWARD OLSEN",
+      "incumbent_marker": false,
+      "votes": 2806
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 50",
+    "total_votes": 22010,
+    "candidates": [
+     {
+      "ballot_name": "SAMANTHA LOPEZ-RESENDEZ",
+      "incumbent_marker": false,
+      "votes": 11351
+     },
+     {
+      "ballot_name": "JEREMY HENDRICKS",
+      "incumbent_marker": false,
+      "votes": 4516
+     },
+     {
+      "ballot_name": "KATE LINCOLN-GOLDFINCH",
+      "incumbent_marker": false,
+      "votes": 3896
+     },
+     {
+      "ballot_name": "JOHN HASH",
+      "incumbent_marker": false,
+      "votes": 902
+     },
+     {
+      "ballot_name": "NATHAN BOYNTON",
+      "incumbent_marker": false,
+      "votes": 889
+     },
+     {
+      "ballot_name": "WILLIAM RANNEFELD",
+      "incumbent_marker": false,
+      "votes": 456
+     }
+    ]
+   }
+  },
+  "house-51": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 51",
+    "total_votes": 1991,
+    "candidates": [
+     {
+      "ballot_name": "JESSICA MARTINEZ",
+      "incumbent_marker": false,
+      "votes": 1991
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 51",
+    "total_votes": 22082,
+    "candidates": [
+     {
+      "ballot_name": "MARIA LUISA \"LULU\" FLORES",
+      "incumbent_marker": true,
+      "votes": 22082
+     }
+    ]
+   }
+  },
+  "house-52": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 52",
+    "total_votes": 17830,
+    "candidates": [
+     {
+      "ballot_name": "CAROLINE HARRIS DAVILA",
+      "incumbent_marker": true,
+      "votes": 15483
+     },
+     {
+      "ballot_name": "BLAYRE PENA",
+      "incumbent_marker": false,
+      "votes": 2347
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 52",
+    "total_votes": 19565,
+    "candidates": [
+     {
+      "ballot_name": "CHRIS JIMENEZ",
+      "incumbent_marker": false,
+      "votes": 19565
+     }
+    ]
+   }
+  },
+  "house-53": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 53",
+    "total_votes": 31293,
+    "candidates": [
+     {
+      "ballot_name": "WES VIRDELL",
+      "incumbent_marker": true,
+      "votes": 31293
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 53",
+    "total_votes": 7516,
+    "candidates": [
+     {
+      "ballot_name": "KATHRYN HARTMANN",
+      "incumbent_marker": false,
+      "votes": 7516
+     }
+    ]
+   }
+  },
+  "house-54": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 54",
+    "total_votes": 10229,
+    "candidates": [
+     {
+      "ballot_name": "BRAD BUCKLEY",
+      "incumbent_marker": true,
+      "votes": 10229
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 54",
+    "total_votes": 8958,
+    "candidates": [
+     {
+      "ballot_name": "DAWN RICHARDSON",
+      "incumbent_marker": false,
+      "votes": 8958
+     }
+    ]
+   }
+  },
+  "house-55": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 55",
+    "total_votes": 11710,
+    "candidates": [
+     {
+      "ballot_name": "HILLARY HICKLAND",
+      "incumbent_marker": true,
+      "votes": 11710
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 55",
+    "total_votes": 11523,
+    "candidates": [
+     {
+      "ballot_name": "AMELIA RABROKER",
+      "incumbent_marker": false,
+      "votes": 11523
+     }
+    ]
+   }
+  },
+  "house-56": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 56",
+    "total_votes": 20282,
+    "candidates": [
+     {
+      "ballot_name": "PAT CURRY",
+      "incumbent_marker": true,
+      "votes": 14001
+     },
+     {
+      "ballot_name": "RALPH PATTERSON",
+      "incumbent_marker": false,
+      "votes": 6281
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 56",
+    "total_votes": 10669,
+    "candidates": [
+     {
+      "ballot_name": "ASHLEY BEAN THORNTON",
+      "incumbent_marker": false,
+      "votes": 5966
+     },
+     {
+      "ballot_name": "JANESSA GIVENS",
+      "incumbent_marker": false,
+      "votes": 4703
+     }
+    ]
+   }
+  },
+  "house-57": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 57",
+    "total_votes": 13139,
+    "candidates": [
+     {
+      "ballot_name": "RICHARD HAYES",
+      "incumbent_marker": true,
+      "votes": 13139
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 57",
+    "total_votes": 13618,
+    "candidates": [
+     {
+      "ballot_name": "RAY STITH",
+      "incumbent_marker": false,
+      "votes": 13618
+     }
+    ]
+   }
+  },
+  "house-58": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 58",
+    "total_votes": 20959,
+    "candidates": [
+     {
+      "ballot_name": "HELEN KERWIN",
+      "incumbent_marker": true,
+      "votes": 13847
+     },
+     {
+      "ballot_name": "MARY LOUISE WELLS",
+      "incumbent_marker": false,
+      "votes": 7112
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 58",
+    "total_votes": 6757,
+    "candidates": [
+     {
+      "ballot_name": "CHRIS OLDHAM",
+      "incumbent_marker": false,
+      "votes": 6757
+     }
+    ]
+   }
+  },
+  "house-59": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 59",
+    "total_votes": 21992,
+    "candidates": [
+     {
+      "ballot_name": "SHELBY SLAWSON",
+      "incumbent_marker": true,
+      "votes": 21992
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 59",
+    "total_votes": 5612,
+    "candidates": [
+     {
+      "ballot_name": "ANDREW TURNER",
+      "incumbent_marker": false,
+      "votes": 3528
+     },
+     {
+      "ballot_name": "ETHAN NEWCOMER",
+      "incumbent_marker": false,
+      "votes": 2084
+     }
+    ]
+   }
+  },
+  "house-6": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 6",
+    "total_votes": 17749,
+    "candidates": [
+     {
+      "ballot_name": "DANIEL ALDERS",
+      "incumbent_marker": true,
+      "votes": 17749
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 6",
+    "total_votes": 9359,
+    "candidates": [
+     {
+      "ballot_name": "LORENZO JOHNSON",
+      "incumbent_marker": false,
+      "votes": 9359
+     }
+    ]
+   }
+  },
+  "house-60": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 60",
+    "total_votes": 32288,
+    "candidates": [
+     {
+      "ballot_name": "MIKE OLCOTT",
+      "incumbent_marker": true,
+      "votes": 27080
+     },
+     {
+      "ballot_name": "AMY FENNELL",
+      "incumbent_marker": false,
+      "votes": 5208
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 60",
+    "total_votes": 5742,
+    "candidates": [
+     {
+      "ballot_name": "KRISSY GUESS",
+      "incumbent_marker": false,
+      "votes": 5742
+     }
+    ]
+   }
+  },
+  "house-61": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 61",
+    "total_votes": 18679,
+    "candidates": [
+     {
+      "ballot_name": "KERESA RICHARDSON",
+      "incumbent_marker": true,
+      "votes": 12518
+     },
+     {
+      "ballot_name": "FREDERICK FRAZIER",
+      "incumbent_marker": false,
+      "votes": 6161
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 61",
+    "total_votes": 15660,
+    "candidates": [
+     {
+      "ballot_name": "BRITTANY BLACK",
+      "incumbent_marker": false,
+      "votes": 8785
+     },
+     {
+      "ballot_name": "JACKIE BESCHERER",
+      "incumbent_marker": false,
+      "votes": 6875
+     }
+    ]
+   }
+  },
+  "house-62": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 62",
+    "total_votes": 20346,
+    "candidates": [
+     {
+      "ballot_name": "SHELLEY LUTHER",
+      "incumbent_marker": false,
+      "votes": 20346
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 62",
+    "total_votes": 5653,
+    "candidates": [
+     {
+      "ballot_name": "CATHERINE THORNE",
+      "incumbent_marker": false,
+      "votes": 5653
+     }
+    ]
+   }
+  },
+  "house-63": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 63",
+    "total_votes": 11856,
+    "candidates": [
+     {
+      "ballot_name": "BEN BUMGARNER",
+      "incumbent_marker": true,
+      "votes": 11856
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 63",
+    "total_votes": 13266,
+    "candidates": [
+     {
+      "ballot_name": "DENISE WOOTEN",
+      "incumbent_marker": false,
+      "votes": 13266
+     }
+    ]
+   }
+  },
+  "house-64": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 64",
+    "total_votes": 22497,
+    "candidates": [
+     {
+      "ballot_name": "ANDY HOPPER",
+      "incumbent_marker": true,
+      "votes": 15819
+     },
+     {
+      "ballot_name": "LISA MCENTIRE",
+      "incumbent_marker": false,
+      "votes": 6678
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 64",
+    "total_votes": 14396,
+    "candidates": [
+     {
+      "ballot_name": "JULIE EVANS",
+      "incumbent_marker": false,
+      "votes": 7822
+     },
+     {
+      "ballot_name": "CHRISTIE WOOD",
+      "incumbent_marker": false,
+      "votes": 6574
+     }
+    ]
+   }
+  },
+  "house-65": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 65",
+    "total_votes": 15183,
+    "candidates": [
+     {
+      "ballot_name": "MITCH LITTLE",
+      "incumbent_marker": true,
+      "votes": 15183
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 65",
+    "total_votes": 14694,
+    "candidates": [
+     {
+      "ballot_name": "DETRICK DEBURR",
+      "incumbent_marker": false,
+      "votes": 14694
+     }
+    ]
+   }
+  },
+  "house-66": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 66",
+    "total_votes": 15112,
+    "candidates": [
+     {
+      "ballot_name": "MATT SHAHEEN",
+      "incumbent_marker": true,
+      "votes": 15112
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 66",
+    "total_votes": 12559,
+    "candidates": [
+     {
+      "ballot_name": "SANDEEP SRIVASTAVA",
+      "incumbent_marker": false,
+      "votes": 12559
+     }
+    ]
+   }
+  },
+  "house-67": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 67",
+    "total_votes": 18672,
+    "candidates": [
+     {
+      "ballot_name": "JEFF LEACH",
+      "incumbent_marker": true,
+      "votes": 12008
+     },
+     {
+      "ballot_name": "MATT THORSEN",
+      "incumbent_marker": false,
+      "votes": 6664
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 67",
+    "total_votes": 15357,
+    "candidates": [
+     {
+      "ballot_name": "JORDAN WHEATLEY",
+      "incumbent_marker": false,
+      "votes": 8819
+     },
+     {
+      "ballot_name": "EMEKA ELUKA",
+      "incumbent_marker": false,
+      "votes": 6538
+     }
+    ]
+   }
+  },
+  "house-68": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 68",
+    "total_votes": 28250,
+    "candidates": [
+     {
+      "ballot_name": "DAVID SPILLER",
+      "incumbent_marker": true,
+      "votes": 28250
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 68",
+    "total_votes": 4068,
+    "candidates": [
+     {
+      "ballot_name": "JASMINE HENDERSON",
+      "incumbent_marker": false,
+      "votes": 4068
+     }
+    ]
+   }
+  },
+  "house-69": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 69",
+    "total_votes": 16528,
+    "candidates": [
+     {
+      "ballot_name": "JAMES B. FRANK",
+      "incumbent_marker": true,
+      "votes": 16528
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 69",
+    "total_votes": 4567,
+    "candidates": [
+     {
+      "ballot_name": "LEILANI BARNETT",
+      "incumbent_marker": false,
+      "votes": 4567
+     }
+    ]
+   }
+  },
+  "house-7": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 7",
+    "total_votes": 21682,
+    "candidates": [
+     {
+      "ballot_name": "JAY DEAN",
+      "incumbent_marker": true,
+      "votes": 11905
+     },
+     {
+      "ballot_name": "MELISSA BECKETT",
+      "incumbent_marker": false,
+      "votes": 9777
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 7",
+    "total_votes": 8992,
+    "candidates": [
+     {
+      "ballot_name": "FANTASHA ALLEN",
+      "incumbent_marker": false,
+      "votes": 6420
+     },
+     {
+      "ballot_name": "CORBY HEATH",
+      "incumbent_marker": false,
+      "votes": 2572
+     }
+    ]
+   }
+  },
+  "house-70": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 70",
+    "total_votes": 11320,
+    "candidates": [
+     {
+      "ballot_name": "GEORGE FLINT",
+      "incumbent_marker": false,
+      "votes": 6430
+     },
+     {
+      "ballot_name": "MICHAEL HEWITT",
+      "incumbent_marker": false,
+      "votes": 2534
+     },
+     {
+      "ballot_name": "JACK RYAN GALLAGHER",
+      "incumbent_marker": false,
+      "votes": 2356
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 70",
+    "total_votes": 13573,
+    "candidates": [
+     {
+      "ballot_name": "MIHAELA ELIZABETH PLESA",
+      "incumbent_marker": true,
+      "votes": 13573
+     }
+    ]
+   }
+  },
+  "house-71": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 71",
+    "total_votes": 22443,
+    "candidates": [
+     {
+      "ballot_name": "JAY HARDAWAY",
+      "incumbent_marker": false,
+      "votes": 12685
+     },
+     {
+      "ballot_name": "CHANCE FERGUSON",
+      "incumbent_marker": false,
+      "votes": 4857
+     },
+     {
+      "ballot_name": "LIZ CASE",
+      "incumbent_marker": false,
+      "votes": 4187
+     },
+     {
+      "ballot_name": "JOSHUA OHLEMACHER",
+      "incumbent_marker": false,
+      "votes": 714
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 71",
+    "total_votes": 5269,
+    "candidates": [
+     {
+      "ballot_name": "DIANA LUNA",
+      "incumbent_marker": false,
+      "votes": 5269
+     }
+    ]
+   }
+  },
+  "house-72": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 72",
+    "total_votes": 16775,
+    "candidates": [
+     {
+      "ballot_name": "DREW DARBY",
+      "incumbent_marker": true,
+      "votes": 16775
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 72",
+    "total_votes": 4867,
+    "candidates": [
+     {
+      "ballot_name": "SHILOH SALAZAR",
+      "incumbent_marker": false,
+      "votes": 4867
+     }
+    ]
+   }
+  },
+  "house-73": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 73",
+    "total_votes": 30406,
+    "candidates": [
+     {
+      "ballot_name": "CARRIE ISAAC",
+      "incumbent_marker": true,
+      "votes": 30406
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 73",
+    "total_votes": 15477,
+    "candidates": [
+     {
+      "ballot_name": "MERRIE FOX",
+      "incumbent_marker": false,
+      "votes": 15477
+     }
+    ]
+   }
+  },
+  "house-74": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 74",
+    "total_votes": 6897,
+    "candidates": [
+     {
+      "ballot_name": "ROBERT GARZA",
+      "incumbent_marker": false,
+      "votes": 3522
+     },
+     {
+      "ballot_name": "JOHN MCLEON",
+      "incumbent_marker": false,
+      "votes": 3375
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 74",
+    "total_votes": 14211,
+    "candidates": [
+     {
+      "ballot_name": "EDDIE MORALES, JR",
+      "incumbent_marker": true,
+      "votes": 14211
+     }
+    ]
+   }
+  },
+  "house-76": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 76",
+    "total_votes": 7784,
+    "candidates": [
+     {
+      "ballot_name": "LINDA HOWELL",
+      "incumbent_marker": false,
+      "votes": 5192
+     },
+     {
+      "ballot_name": "CHRISTIAN AMUTA",
+      "incumbent_marker": false,
+      "votes": 1424
+     },
+     {
+      "ballot_name": "LEA C.S. SIMMONS",
+      "incumbent_marker": false,
+      "votes": 1168
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 76",
+    "total_votes": 15745,
+    "candidates": [
+     {
+      "ballot_name": "SULEMAN LALANI",
+      "incumbent_marker": true,
+      "votes": 8517
+     },
+     {
+      "ballot_name": "MARIE ASHER BAPTISTE",
+      "incumbent_marker": false,
+      "votes": 7228
+     }
+    ]
+   }
+  },
+  "house-77": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 77",
+    "total_votes": 2745,
+    "candidates": [
+     {
+      "ballot_name": "HUMBERTO PEREZ",
+      "incumbent_marker": false,
+      "votes": 2745
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 77",
+    "total_votes": 13332,
+    "candidates": [
+     {
+      "ballot_name": "VINCENT \"VINCE\" PEREZ",
+      "incumbent_marker": true,
+      "votes": 13332
+     }
+    ]
+   }
+  },
+  "house-79": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 79",
+    "total_votes": 4870,
+    "candidates": [
+     {
+      "ballot_name": "JESSE ROMERO",
+      "incumbent_marker": false,
+      "votes": 4870
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 79",
+    "total_votes": 15145,
+    "candidates": [
+     {
+      "ballot_name": "CLAUDIA ORDAZ",
+      "incumbent_marker": true,
+      "votes": 15145
+     }
+    ]
+   }
+  },
+  "house-8": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 8",
+    "total_votes": 25769,
+    "candidates": [
+     {
+      "ballot_name": "CODY HARRIS",
+      "incumbent_marker": true,
+      "votes": 19251
+     },
+     {
+      "ballot_name": "DANIEL HUNT",
+      "incumbent_marker": false,
+      "votes": 6518
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 8",
+    "total_votes": 5509,
+    "candidates": [
+     {
+      "ballot_name": "JEFF CHAVEZ",
+      "incumbent_marker": false,
+      "votes": 5509
+     }
+    ]
+   }
+  },
+  "house-80": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 80",
+    "total_votes": 7565,
+    "candidates": [
+     {
+      "ballot_name": "DON MCLAUGHLIN",
+      "incumbent_marker": true,
+      "votes": 7565
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 80",
+    "total_votes": 13534,
+    "candidates": [
+     {
+      "ballot_name": "CECILIA CASTELLANO",
+      "incumbent_marker": false,
+      "votes": 10383
+     },
+     {
+      "ballot_name": "JULIE HILBERG",
+      "incumbent_marker": false,
+      "votes": 3151
+     }
+    ]
+   }
+  },
+  "house-81": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 81",
+    "total_votes": 9228,
+    "candidates": [
+     {
+      "ballot_name": "BROOKS LANDGRAF",
+      "incumbent_marker": true,
+      "votes": 9228
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 81",
+    "total_votes": 3330,
+    "candidates": [
+     {
+      "ballot_name": "CEASAR SANCHEZ",
+      "incumbent_marker": false,
+      "votes": 3330
+     }
+    ]
+   }
+  },
+  "house-82": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 82",
+    "total_votes": 13631,
+    "candidates": [
+     {
+      "ballot_name": "TOM CRADDICK",
+      "incumbent_marker": true,
+      "votes": 13631
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 82",
+    "total_votes": 3293,
+    "candidates": [
+     {
+      "ballot_name": "CATHY BROADRICK",
+      "incumbent_marker": false,
+      "votes": 3293
+     }
+    ]
+   }
+  },
+  "house-83": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 83",
+    "total_votes": 21635,
+    "candidates": [
+     {
+      "ballot_name": "DUSTIN BURROWS",
+      "incumbent_marker": true,
+      "votes": 21635
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 83",
+    "total_votes": 6241,
+    "candidates": [
+     {
+      "ballot_name": "MALIK WILLIAMS",
+      "incumbent_marker": false,
+      "votes": 6241
+     }
+    ]
+   }
+  },
+  "house-84": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 84",
+    "total_votes": 10164,
+    "candidates": [
+     {
+      "ballot_name": "CARL TEPPER",
+      "incumbent_marker": true,
+      "votes": 10164
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 84",
+    "total_votes": 7681,
+    "candidates": [
+     {
+      "ballot_name": "MARGARET DURHAM",
+      "incumbent_marker": false,
+      "votes": 7681
+     }
+    ]
+   }
+  },
+  "house-85": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 85",
+    "total_votes": 26417,
+    "candidates": [
+     {
+      "ballot_name": "DENNIS \"GOOSE\" GEESAMAN",
+      "incumbent_marker": false,
+      "votes": 15165
+     },
+     {
+      "ballot_name": "STAN KITZMAN",
+      "incumbent_marker": true,
+      "votes": 11252
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 85",
+    "total_votes": 9001,
+    "candidates": [
+     {
+      "ballot_name": "LAWRENCE BRANDYBURG",
+      "incumbent_marker": false,
+      "votes": 5169
+     },
+     {
+      "ballot_name": "AARON WESTERFIELD",
+      "incumbent_marker": false,
+      "votes": 3832
+     }
+    ]
+   }
+  },
+  "house-86": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 86",
+    "total_votes": 23666,
+    "candidates": [
+     {
+      "ballot_name": "HOLLY JEFFREYS",
+      "incumbent_marker": false,
+      "votes": 15579
+     },
+     {
+      "ballot_name": "JAMIE HAYNES",
+      "incumbent_marker": false,
+      "votes": 8087
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 86",
+    "total_votes": 4593,
+    "candidates": [
+     {
+      "ballot_name": "CULLIN KNUTSON",
+      "incumbent_marker": false,
+      "votes": 4593
+     }
+    ]
+   }
+  },
+  "house-87": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 87",
+    "total_votes": 13302,
+    "candidates": [
+     {
+      "ballot_name": "CAROLINE FAIRLY",
+      "incumbent_marker": true,
+      "votes": 13302
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 87",
+    "total_votes": 3887,
+    "candidates": [
+     {
+      "ballot_name": "DIANA LOYA",
+      "incumbent_marker": false,
+      "votes": 3887
+     }
+    ]
+   }
+  },
+  "house-88": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 88",
+    "total_votes": 22590,
+    "candidates": [
+     {
+      "ballot_name": "KEN KING",
+      "incumbent_marker": true,
+      "votes": 12168
+     },
+     {
+      "ballot_name": "JOHN BROWNING",
+      "incumbent_marker": false,
+      "votes": 10422
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 88",
+    "total_votes": 2426,
+    "candidates": [
+     {
+      "ballot_name": "HEATHER J. WALLACE",
+      "incumbent_marker": false,
+      "votes": 2426
+     }
+    ]
+   }
+  },
+  "house-89": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 89",
+    "total_votes": 19983,
+    "candidates": [
+     {
+      "ballot_name": "CANDY NOBLE",
+      "incumbent_marker": true,
+      "votes": 10544
+     },
+     {
+      "ballot_name": "JEFF FORRESTER",
+      "incumbent_marker": false,
+      "votes": 8074
+     },
+     {
+      "ballot_name": "FREDDIE AMERICA",
+      "incumbent_marker": false,
+      "votes": 1365
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 89",
+    "total_votes": 13904,
+    "candidates": [
+     {
+      "ballot_name": "ANGIE CARRAWAY",
+      "incumbent_marker": false,
+      "votes": 13904
+     }
+    ]
+   }
+  },
+  "house-9": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 9",
+    "total_votes": 28980,
+    "candidates": [
+     {
+      "ballot_name": "ROCKY THIGPEN",
+      "incumbent_marker": false,
+      "votes": 22301
+     },
+     {
+      "ballot_name": "PAULETTE CARSON",
+      "incumbent_marker": false,
+      "votes": 5667
+     },
+     {
+      "ballot_name": "STEPHANIE SJÖBERG",
+      "incumbent_marker": false,
+      "votes": 1012
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 9",
+    "total_votes": 5859,
+    "candidates": [
+     {
+      "ballot_name": "SHELLEY TATUM",
+      "incumbent_marker": false,
+      "votes": 5859
+     }
+    ]
+   }
+  },
+  "house-91": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 91",
+    "total_votes": 15164,
+    "candidates": [
+     {
+      "ballot_name": "DAVID LOWE",
+      "incumbent_marker": true,
+      "votes": 9693
+     },
+     {
+      "ballot_name": "KYLE MORRIS",
+      "incumbent_marker": false,
+      "votes": 5471
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 91",
+    "total_votes": 11064,
+    "candidates": [
+     {
+      "ballot_name": "YISAK WORKU",
+      "incumbent_marker": false,
+      "votes": 11064
+     }
+    ]
+   }
+  },
+  "house-92": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 92",
+    "total_votes": 5677,
+    "candidates": [
+     {
+      "ballot_name": "JP WOODRUFF",
+      "incumbent_marker": false,
+      "votes": 3808
+     },
+     {
+      "ballot_name": "JOSEPH A ROBINSON",
+      "incumbent_marker": false,
+      "votes": 1869
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 92",
+    "total_votes": 11506,
+    "candidates": [
+     {
+      "ballot_name": "SALMAN BHOJANI",
+      "incumbent_marker": true,
+      "votes": 11506
+     }
+    ]
+   }
+  },
+  "house-93": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 93",
+    "total_votes": 13823,
+    "candidates": [
+     {
+      "ballot_name": "ALAN BLAYLOCK",
+      "incumbent_marker": false,
+      "votes": 12085
+     },
+     {
+      "ballot_name": "STEVE SPROWLS",
+      "incumbent_marker": false,
+      "votes": 1738
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 93",
+    "total_votes": 14140,
+    "candidates": [
+     {
+      "ballot_name": "ERICKA LOMICK",
+      "incumbent_marker": false,
+      "votes": 14140
+     }
+    ]
+   }
+  },
+  "house-94": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 94",
+    "total_votes": 16348,
+    "candidates": [
+     {
+      "ballot_name": "CHERYL BEAN",
+      "incumbent_marker": false,
+      "votes": 8788
+     },
+     {
+      "ballot_name": "JACKIE SCHLEGEL",
+      "incumbent_marker": false,
+      "votes": 4090
+     },
+     {
+      "ballot_name": "SUSAN VALLIANT",
+      "incumbent_marker": false,
+      "votes": 1583
+     },
+     {
+      "ballot_name": "MICHAEL INGRAHAM",
+      "incumbent_marker": false,
+      "votes": 1121
+     },
+     {
+      "ballot_name": "MICHAEL DAUGHENBAUGH",
+      "incumbent_marker": false,
+      "votes": 766
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 94",
+    "total_votes": 14612,
+    "candidates": [
+     {
+      "ballot_name": "KATIE O'BRIEN DUZAN",
+      "incumbent_marker": false,
+      "votes": 14612
+     }
+    ]
+   }
+  },
+  "house-96": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 96",
+    "total_votes": 13113,
+    "candidates": [
+     {
+      "ballot_name": "ELLEN FLEISCHMANN",
+      "incumbent_marker": false,
+      "votes": 13113
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 96",
+    "total_votes": 17146,
+    "candidates": [
+     {
+      "ballot_name": "EBONY M. TURNER",
+      "incumbent_marker": false,
+      "votes": 17146
+     }
+    ]
+   }
+  },
+  "house-97": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 97",
+    "total_votes": 14951,
+    "candidates": [
+     {
+      "ballot_name": "JOHN W. MCQUEENEY",
+      "incumbent_marker": true,
+      "votes": 14951
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 97",
+    "total_votes": 17675,
+    "candidates": [
+     {
+      "ballot_name": "DIANE SYMONS",
+      "incumbent_marker": false,
+      "votes": 7337
+     },
+     {
+      "ballot_name": "BETH LLEWELLYN MCLAUGHLIN",
+      "incumbent_marker": false,
+      "votes": 5367
+     },
+     {
+      "ballot_name": "RYAN RAY",
+      "incumbent_marker": false,
+      "votes": 4971
+     }
+    ]
+   },
+   "runoff_D": {
+    "election_id": 58314,
+    "office": "STATE REPRESENTATIVE DISTRICT 97",
+    "total_votes": 4122,
+    "candidates": [
+     {
+      "ballot_name": "BETH LLEWELLYN MCLAUGHLIN",
+      "incumbent_marker": false,
+      "votes": 2323
+     },
+     {
+      "ballot_name": "DIANE SYMONS",
+      "incumbent_marker": false,
+      "votes": 1799
+     }
+    ]
+   }
+  },
+  "house-98": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 98",
+    "total_votes": 26198,
+    "candidates": [
+     {
+      "ballot_name": "ARMIN MIZANI",
+      "incumbent_marker": false,
+      "votes": 13917
+     },
+     {
+      "ballot_name": "FRED TATE",
+      "incumbent_marker": false,
+      "votes": 11363
+     },
+     {
+      "ballot_name": "ZDENKA \"ZEE\" WILCOX",
+      "incumbent_marker": false,
+      "votes": 918
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 98",
+    "total_votes": 12736,
+    "candidates": [
+     {
+      "ballot_name": "CATE BRENNAN",
+      "incumbent_marker": false,
+      "votes": 9954
+     },
+     {
+      "ballot_name": "AARON HENDLEY",
+      "incumbent_marker": false,
+      "votes": 2782
+     }
+    ]
+   }
+  },
+  "house-99": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE REPRESENTATIVE DISTRICT 99",
+    "total_votes": 13573,
+    "candidates": [
+     {
+      "ballot_name": "CHARLIE GEREN",
+      "incumbent_marker": true,
+      "votes": 13573
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 99",
+    "total_votes": 12258,
+    "candidates": [
+     {
+      "ballot_name": "MICHELLE WINDER",
+      "incumbent_marker": false,
+      "votes": 12258
+     }
+    ]
+   }
+  },
+  "senate-1": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 1",
+    "total_votes": 102078,
+    "candidates": [
+     {
+      "ballot_name": "BRYAN HUGHES",
+      "incumbent_marker": true,
+      "votes": 102078
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 1",
+    "total_votes": 33577,
+    "candidates": [
+     {
+      "ballot_name": "LATICIA AMBROZ",
+      "incumbent_marker": false,
+      "votes": 33577
+     }
+    ]
+   }
+  },
+  "senate-11": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 11",
+    "total_votes": 62963,
+    "candidates": [
+     {
+      "ballot_name": "DENNIS PAUL",
+      "incumbent_marker": false,
+      "votes": 62963
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 11",
+    "total_votes": 62189,
+    "candidates": [
+     {
+      "ballot_name": "SHANNON DICELY",
+      "incumbent_marker": false,
+      "votes": 46484
+     },
+     {
+      "ballot_name": "CAMERON A. ROLLWITZ",
+      "incumbent_marker": false,
+      "votes": 15705
+     }
+    ]
+   }
+  },
+  "senate-18": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 18",
+    "total_votes": 78861,
+    "candidates": [
+     {
+      "ballot_name": "LOIS W. KOLKHORST",
+      "incumbent_marker": true,
+      "votes": 78861
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 18",
+    "total_votes": 51263,
+    "candidates": [
+     {
+      "ballot_name": "ERICA GILLUM",
+      "incumbent_marker": false,
+      "votes": 51263
+     }
+    ]
+   }
+  },
+  "senate-19": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 19",
+    "total_votes": 33045,
+    "candidates": [
+     {
+      "ballot_name": "MARCUS CARDENAS",
+      "incumbent_marker": false,
+      "votes": 14646
+     },
+     {
+      "ballot_name": "ROBERT MARKS, JR",
+      "incumbent_marker": false,
+      "votes": 10616
+     },
+     {
+      "ballot_name": "ADAM ERNEST SALYER",
+      "incumbent_marker": false,
+      "votes": 7783
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 19",
+    "total_votes": 63457,
+    "candidates": [
+     {
+      "ballot_name": "ROLAND GUTIERREZ",
+      "incumbent_marker": true,
+      "votes": 63457
+     }
+    ]
+   },
+   "runoff_R": {
+    "election_id": 58315,
+    "office": "STATE SENATOR, DISTRICT 19",
+    "total_votes": 22612,
+    "candidates": [
+     {
+      "ballot_name": "MARCUS CARDENAS",
+      "incumbent_marker": false,
+      "votes": 11877
+     },
+     {
+      "ballot_name": "ROBERT MARKS, JR",
+      "incumbent_marker": false,
+      "votes": 10735
+     }
+    ]
+   }
+  },
+  "senate-2": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 2",
+    "total_votes": 79546,
+    "candidates": [
+     {
+      "ballot_name": "BOB HALL",
+      "incumbent_marker": true,
+      "votes": 62610
+     },
+     {
+      "ballot_name": "JASON K. EDDINGTON",
+      "incumbent_marker": false,
+      "votes": 16936
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 2",
+    "total_votes": 64885,
+    "candidates": [
+     {
+      "ballot_name": "KEENEN COLBERT",
+      "incumbent_marker": false,
+      "votes": 64885
+     }
+    ]
+   }
+  },
+  "senate-21": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 21",
+    "total_votes": 28211,
+    "candidates": [
+     {
+      "ballot_name": "JULIE DAHLBERG",
+      "incumbent_marker": false,
+      "votes": 28211
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 21",
+    "total_votes": 92028,
+    "candidates": [
+     {
+      "ballot_name": "JUDITH ZAFFIRINI",
+      "incumbent_marker": false,
+      "votes": 67324
+     },
+     {
+      "ballot_name": "CORTNEY JONES",
+      "incumbent_marker": false,
+      "votes": 24704
+     }
+    ]
+   }
+  },
+  "senate-22": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 22",
+    "total_votes": 85837,
+    "candidates": [
+     {
+      "ballot_name": "DAVID COOK",
+      "incumbent_marker": false,
+      "votes": 57804
+     },
+     {
+      "ballot_name": "JON GIMBLE",
+      "incumbent_marker": false,
+      "votes": 20624
+     },
+     {
+      "ballot_name": "RENA SCHROEDER",
+      "incumbent_marker": false,
+      "votes": 7409
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 22",
+    "total_votes": 55394,
+    "candidates": [
+     {
+      "ballot_name": "AMY MARTINEZ-SALAS",
+      "incumbent_marker": false,
+      "votes": 55394
+     }
+    ]
+   }
+  },
+  "senate-24": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 24",
+    "total_votes": 79984,
+    "candidates": [
+     {
+      "ballot_name": "PETE FLORES",
+      "incumbent_marker": true,
+      "votes": 79984
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 24",
+    "total_votes": 53443,
+    "candidates": [
+     {
+      "ballot_name": "JOE PAZ HERRERA",
+      "incumbent_marker": false,
+      "votes": 53443
+     }
+    ]
+   }
+  },
+  "senate-28": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 28",
+    "total_votes": 86362,
+    "candidates": [
+     {
+      "ballot_name": "CHARLES PERRY",
+      "incumbent_marker": true,
+      "votes": 86362
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 28",
+    "total_votes": 27942,
+    "candidates": [
+     {
+      "ballot_name": "RILEY RODRIQUEZ",
+      "incumbent_marker": false,
+      "votes": 27942
+     }
+    ]
+   }
+  },
+  "senate-3": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 3",
+    "total_votes": 115641,
+    "candidates": [
+     {
+      "ballot_name": "TRENT ASHBY",
+      "incumbent_marker": false,
+      "votes": 72075
+     },
+     {
+      "ballot_name": "RHONDA WARD",
+      "incumbent_marker": false,
+      "votes": 43566
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 3",
+    "total_votes": 31141,
+    "candidates": [
+     {
+      "ballot_name": "BOBBY TILLMAN",
+      "incumbent_marker": false,
+      "votes": 31141
+     }
+    ]
+   }
+  },
+  "senate-31": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 31",
+    "total_votes": 71183,
+    "candidates": [
+     {
+      "ballot_name": "KEVIN SPARKS",
+      "incumbent_marker": true,
+      "votes": 71183
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 31",
+    "total_votes": 16561,
+    "candidates": [
+     {
+      "ballot_name": "JOHN BETANCOURT",
+      "incumbent_marker": false,
+      "votes": 16561
+     }
+    ]
+   }
+  },
+  "senate-4": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 4",
+    "total_votes": 88529,
+    "candidates": [
+     {
+      "ballot_name": "BRETT W. LIGON",
+      "incumbent_marker": false,
+      "votes": 65939
+     },
+     {
+      "ballot_name": "CHARLIE MILLER",
+      "incumbent_marker": false,
+      "votes": 22590
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 4",
+    "total_votes": 47762,
+    "candidates": [
+     {
+      "ballot_name": "RON C. ANGELETTI",
+      "incumbent_marker": false,
+      "votes": 47762
+     }
+    ]
+   }
+  },
+  "senate-5": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 5",
+    "total_votes": 89661,
+    "candidates": [
+     {
+      "ballot_name": "CHARLES SCHWERTNER",
+      "incumbent_marker": true,
+      "votes": 66931
+     },
+     {
+      "ballot_name": "LARRY NANCE",
+      "incumbent_marker": false,
+      "votes": 13357
+     },
+     {
+      "ballot_name": "APOLLO HERNANDEZ",
+      "incumbent_marker": false,
+      "votes": 9373
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 5",
+    "total_votes": 62040,
+    "candidates": [
+     {
+      "ballot_name": "PAUL THOMASSON",
+      "incumbent_marker": false,
+      "votes": 31810
+     },
+     {
+      "ballot_name": "KEVIN NELSON",
+      "incumbent_marker": false,
+      "votes": 30230
+     }
+    ]
+   }
+  },
+  "senate-9": {
+   "primary_R": {
+    "election_id": 53813,
+    "office": "STATE SENATOR, DISTRICT 9",
+    "total_votes": 67732,
+    "candidates": [
+     {
+      "ballot_name": "LEIGH WAMBSGANSS",
+      "incumbent_marker": false,
+      "votes": 67732
+     }
+    ]
+   },
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 9",
+    "total_votes": 67863,
+    "candidates": [
+     {
+      "ballot_name": "TAYLOR REHMET",
+      "incumbent_marker": false,
+      "votes": 67863
+     }
+    ]
+   }
+  },
+  "house-101": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 101",
+    "total_votes": 21907,
+    "candidates": [
+     {
+      "ballot_name": "JUNIOR EZEONU",
+      "incumbent_marker": false,
+      "votes": 11531
+     },
+     {
+      "ballot_name": "CHRIS TURNER",
+      "incumbent_marker": true,
+      "votes": 10376
+     }
+    ]
+   }
+  },
+  "house-104": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 104",
+    "total_votes": 13508,
+    "candidates": [
+     {
+      "ballot_name": "JESSICA GONZALEZ",
+      "incumbent_marker": true,
+      "votes": 13508
+     }
+    ]
+   }
+  },
+  "house-105": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 105",
+    "total_votes": 9671,
+    "candidates": [
+     {
+      "ballot_name": "TERRY MEZA",
+      "incumbent_marker": true,
+      "votes": 9671
+     }
+    ]
+   }
+  },
+  "house-107": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 107",
+    "total_votes": 11675,
+    "candidates": [
+     {
+      "ballot_name": "LINDA GARCIA",
+      "incumbent_marker": true,
+      "votes": 11675
+     }
+    ]
+   }
+  },
+  "house-110": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 110",
+    "total_votes": 14548,
+    "candidates": [
+     {
+      "ballot_name": "TONI ROSE",
+      "incumbent_marker": true,
+      "votes": 14548
+     }
+    ]
+   }
+  },
+  "house-111": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 111",
+    "total_votes": 28569,
+    "candidates": [
+     {
+      "ballot_name": "YVONNE DAVIS",
+      "incumbent_marker": true,
+      "votes": 28569
+     }
+    ]
+   }
+  },
+  "house-120": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 120",
+    "total_votes": 15295,
+    "candidates": [
+     {
+      "ballot_name": "BARBARA GERVIN HAWKINS",
+      "incumbent_marker": true,
+      "votes": 9360
+     },
+     {
+      "ballot_name": "JORDAN BROWN",
+      "incumbent_marker": false,
+      "votes": 4403
+     },
+     {
+      "ballot_name": "BENTLY PAIZ",
+      "incumbent_marker": false,
+      "votes": 1532
+     }
+    ]
+   }
+  },
+  "house-123": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 123",
+    "total_votes": 16957,
+    "candidates": [
+     {
+      "ballot_name": "DIEGO BERNAL",
+      "incumbent_marker": true,
+      "votes": 16957
+     }
+    ]
+   }
+  },
+  "house-22": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 22",
+    "total_votes": 13010,
+    "candidates": [
+     {
+      "ballot_name": "CHRISTIAN MANUEL",
+      "incumbent_marker": true,
+      "votes": 13010
+     }
+    ]
+   }
+  },
+  "house-36": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 36",
+    "total_votes": 10966,
+    "candidates": [
+     {
+      "ballot_name": "SERGIO MUÑOZ, JR",
+      "incumbent_marker": true,
+      "votes": 10966
+     }
+    ]
+   }
+  },
+  "house-39": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 39",
+    "total_votes": 10361,
+    "candidates": [
+     {
+      "ballot_name": "ARMANDO MANDO MARTINEZ",
+      "incumbent_marker": true,
+      "votes": 10361
+     }
+    ]
+   }
+  },
+  "house-46": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 46",
+    "total_votes": 28638,
+    "candidates": [
+     {
+      "ballot_name": "SHERYL COLE",
+      "incumbent_marker": true,
+      "votes": 28638
+     }
+    ]
+   }
+  },
+  "house-49": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 49",
+    "total_votes": 40553,
+    "candidates": [
+     {
+      "ballot_name": "MONTSERRAT GARIBAY",
+      "incumbent_marker": false,
+      "votes": 13349
+     },
+     {
+      "ballot_name": "KATHIE TOVO",
+      "incumbent_marker": false,
+      "votes": 11448
+     },
+     {
+      "ballot_name": "JOSH REYNA",
+      "incumbent_marker": false,
+      "votes": 3586
+     },
+     {
+      "ballot_name": "ROBIN JENNIFER LERNER",
+      "incumbent_marker": false,
+      "votes": 3079
+     },
+     {
+      "ballot_name": "GIGS HODGES",
+      "incumbent_marker": false,
+      "votes": 2855
+     },
+     {
+      "ballot_name": "SHENGHAO \"DANIEL\" WANG",
+      "incumbent_marker": false,
+      "votes": 2760
+     },
+     {
+      "ballot_name": "KIMMIE ELLISON",
+      "incumbent_marker": false,
+      "votes": 2419
+     },
+     {
+      "ballot_name": "SAM SLADE",
+      "incumbent_marker": false,
+      "votes": 1057
+     }
+    ]
+   },
+   "runoff_D": {
+    "election_id": 58314,
+    "office": "STATE REPRESENTATIVE DISTRICT 49",
+    "total_votes": 15902,
+    "candidates": [
+     {
+      "ballot_name": "MONTSERRAT GARIBAY",
+      "incumbent_marker": false,
+      "votes": 9897
+     },
+     {
+      "ballot_name": "KATHIE TOVO",
+      "incumbent_marker": false,
+      "votes": 6005
+     }
+    ]
+   }
+  },
+  "house-75": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 75",
+    "total_votes": 10927,
+    "candidates": [
+     {
+      "ballot_name": "MARY E GONZALEZ",
+      "incumbent_marker": true,
+      "votes": 10927
+     }
+    ]
+   }
+  },
+  "house-78": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 78",
+    "total_votes": 15432,
+    "candidates": [
+     {
+      "ballot_name": "JOE MOODY",
+      "incumbent_marker": true,
+      "votes": 15432
+     }
+    ]
+   }
+  },
+  "house-90": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 90",
+    "total_votes": 13403,
+    "candidates": [
+     {
+      "ballot_name": "RAMON ROMERO, JR",
+      "incumbent_marker": true,
+      "votes": 13403
+     }
+    ]
+   }
+  },
+  "house-95": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE REPRESENTATIVE DISTRICT 95",
+    "total_votes": 18964,
+    "candidates": [
+     {
+      "ballot_name": "NICOLE COLLIER",
+      "incumbent_marker": true,
+      "votes": 18964
+     }
+    ]
+   }
+  },
+  "senate-13": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 13",
+    "total_votes": 81757,
+    "candidates": [
+     {
+      "ballot_name": "BORRIS L. MILES",
+      "incumbent_marker": true,
+      "votes": 81757
+     }
+    ]
+   }
+  },
+  "senate-26": {
+   "primary_D": {
+    "election_id": 53814,
+    "office": "STATE SENATOR, DISTRICT 26",
+    "total_votes": 66174,
+    "candidates": [
+     {
+      "ballot_name": "JOSE MENENDEZ",
+      "incumbent_marker": true,
+      "votes": 66174
+     }
+    ]
+   }
+  }
+ }
+}

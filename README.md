@@ -1,6 +1,6 @@
 # Legislative profiles
 
-> **December 2026 — rebuilt for the 90th Legislature.** The site covers all 181
+> **December 2026: rebuilt for the 90th Legislature.** The site covers all 181
 > seats, not the 78 TACA target-committee members. Membership is the official
 > 90th roster; district data carries forward because state legislative
 > boundaries did not change for 2026. Committee assignments, leadership, staff
@@ -54,7 +54,7 @@ production; pushes to any other branch get a preview URL.
 
 Because the repo root is served directly, anything committed is publicly
 fetchable at that URL. Working data and internal notes are deliberately left
-untracked for that reason — see Data sources.
+untracked for that reason; see Data sources.
 
 `/taca_profiles.html` (the TACA site's original address) permanently redirects to `/taca`.
 
@@ -103,6 +103,30 @@ Every profile section is pre-rendered HTML inlined into the `LEGISLATORS`
 array in `index.html`. Nothing is fetched at runtime. The tables below record
 what each of the two newest sections was built from, and when it was captured,
 so it does not have to be reconstructed later.
+
+### 2026 primaries (inside Election Results), all 181 profiles
+
+Added 7 December 2026 by `skill/scripts/build_primaries_2026.py` and
+`skill/scripts/render_elections.py`. Data: `texas/data/elections/2026-primaries.json`.
+Raw downloads and the canvass PDFs are kept in `texas/data/elections/_sos/` (not committed).
+
+| Item | Rule |
+| --- | --- |
+| Source | Texas Secretary of State official canvass: 2026 Republican and Democratic Primary Elections (3 Mar 2026) and Primary Runoff Elections (26 May 2026), from the SoS results system linked on sos.texas.gov as "Official election results (2025 to present)" |
+| What is shown | The member's own party primary, plus the runoff where there was one. Seats not on the 2026 ballot (13 senators, 2 vacant Senate seats) say so |
+| Labels | "current member" only on the candidate whose ballot name is the 2026 nominee's; "held the seat in the 89th Legislature" only where the SoS incumbent marker is on and the surname matches the 89th holder (4 seats: HD 3, HD 85, HD 101, HD 149) |
+
+Checks: all 325 legislative primary and runoff races were read twice, from the results
+data and from the SoS Official Canvass Report PDFs, and agree on every vote and total
+(one ballot name is spelled differently between the two; the canvass PDF name is used).
+All 166 members on the 2026 ballot were confirmed as their party's nominee (outright
+majority or runoff win); 312 of 313 major-party general candidates match their primary's
+winner (HD 19's Democratic nominee was replaced after the primary). An independent audit
+(`skill/scripts/audit/audit_primaries.py`) compares 1,046 displayed numbers and labels with
+the canvass PDFs: 0 problems.
+
+The 2026 general results on the site still match the SoS results system exactly (166 races,
+checked 7 Dec 2026); the SoS had not yet posted its official canvass report for 3 Nov.
 
 ### Campaign Finance (new section, after Election Results), all 181 profiles
 
@@ -169,7 +193,7 @@ The earlier hand-written presidential text carried estimated figures, 27 of them
 3 or more points; it was replaced on both sites and is listed with the official figures
 in `_archive/presidential-text-replaced-review.md`.
 
-### Voting Record Analysis (section 12) — all 78 profiles
+### Voting Record Analysis (section 12), all 78 profiles
 
 | Source | Used for | Captured |
 | --- | --- | --- |
@@ -184,13 +208,13 @@ in `_archive/presidential-text-replaced-review.md`.
 House bill labels are inferred from the journal, which records the bill but
 not the motion; the crosswalk resolves the motion for the votes shown. Senate
 record-vote numbers in the working data are an internal counter, not TLO
-numbers — the Senate Journal does not number its votes.
+numbers; the Senate Journal does not number its votes.
 
 Impact tags are assessed against TACA's published objectives and are **not**
 statements of TACA's position on any bill. TACA published no bill-level
 positions for the 89th.
 
-### Staff Directory (section 14) — 90th Legislature
+### Staff Directory (section 14), 90th Legislature
 
 | Source | Used for | Captured |
 | --- | --- | --- |
@@ -215,7 +239,7 @@ in `texas/data/staff/`, which is untracked.
 
 `texas/data/census`, `texas/data/demographics`, `texas/data/geo` and
 `texas/data/votes` are tracked. `texas/data/keyvotes`, `texas/data/_osdata`,
-`texas/data/staff` and `texas/pdf-profiles` are intentionally **untracked** —
+`texas/data/staff` and `texas/pdf-profiles` are intentionally **untracked**:
 they are working data and internal notes, and the repo root is publicly served.
 
 `kentucky/`, `skill/` and `_archive/` are untracked in full. The skill folder
