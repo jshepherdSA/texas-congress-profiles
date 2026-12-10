@@ -106,7 +106,8 @@ so it does not have to be reconstructed later.
 
 ### TACA Industry Locations (client page), all 181 districts
 
-Rebuilt 7 December 2026 from official registries by `skill/scripts/taca/build_industry_locations.py`
+Built 7 December 2026 from official registries, locations re-checked 10 December 2026, by
+`skill/scripts/taca/build_industry_locations.py`
 and `render_industry_locations.py`. Data: `clients/taca/data/industry-locations.json`; raw downloads
 in `skill/data/industry-raw/` (not committed; the 84 MB Census county file is re-downloaded).
 
@@ -116,16 +117,31 @@ in `skill/data/industry-raw/` (not committed; the 84 MB Census county file is re
 | MSHA Mines data set | Texas, Active or Intermittent, not portable, stone / sand and gravel / cement | 616 |
 | TCEQ general permit TXG110000, Concrete Production Facilities | Active authorizations (3 listed twice, merged) | 1,048 |
 
-Placement: each site's registered coordinates against the Texas Legislative Council's
-full-detail PLANH2316 / PLANS2168 files, but only when the coordinates fall in the county
-the agency recorded (243 sites disagree). Disagreeing sites within 2 km of their county are
-placed if every possible district is the same, otherwise shown as "registered next to the
-district line" in each candidate district and not counted; farther ones are placed by
-county only when the whole county is in one district. Independent audit
-(`skill/scripts/audit/audit_industry_locations.py`): every record matches the raw files;
-4,952 district assignments re-done with Census TIGER/Line 2025 (0 disagreements) and
-3,927 compared with data.texas.gov's own geocoding of the TCEQ data (0 disagreements);
-5,261 rendered rows, all counts and all map markers checked: 0 problems.
+Placement (revised 10 December 2026 after an aerial-photo review). Agency coordinates are
+often wrong: in a random sample of 120 sites whose point fell in the recorded county, 39 showed
+no operation within about 300 to 600 m on USGS aerial photos (MSHA points were the worst). So
+no site is placed by its coordinates alone:
+
+| Rule | House | Senate |
+| --- | --- | --- |
+| Whole recorded county in one district: placed by county | 1,408 | 1,435 |
+| Location confirmed and only one district within reach: placed by location | 831 | 861 |
+| Confirmed spot near a district line, or agency county and coordinates disagree: listed as "may be in this district" in each candidate, not counted | 111 | 79 |
+| Split county, location not confirmed: listed under every district sharing the county, not counted | 391 | 366 |
+
+"Confirmed" means an operation is visible on aerial photos at the registered point or at the
+Census-geocoded street address, or the registered point is within 500 m of the geocoded street
+address. District lines: Texas Legislative Council PLANH2316 / PLANS2168 (full detail).
+Review data: `skill/data/industry-review.json` (not committed): 1,292 photo checks of 1,251
+sites, judged by eye on zoom-16 USGS imagery that can be a few years old; Census Geocoder
+results for 885 concrete-permit street addresses (634 matched). Cross-check on exact address
+matches: where the photo showed no plant at the registered point, the street address was a
+median 10.6 km away; where it showed one, the address was within 1 km in 34 of 37. Independent audit
+(`skill/scripts/audit/audit_industry_locations.py`, rewritten): every record matches the raw
+files; all 5,482 district decisions re-derived with Census TIGER/Line 2025 counties and
+districts plus the review file (0 disagreements); 8,761 rendered rows, all counts, map markers
+and both side lists checked: 0 problems; a mutation test caught every planted error. Earlier
+versions: `_archive/taca-overlays-pre-reloc/`.
 
 ### Snapshot, District Overview and Key Issues, all 181 profiles
 
