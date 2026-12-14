@@ -70,12 +70,26 @@ that adds that client's analysis on top of the neutral profiles.
 | `clients/<slug>/profiles/<chamber>-<district>.json` | The client layer for each profile |
 | `<slug>/index.html` | **Generated** by `skill/scripts/build_client_pages.py`. Never edit by hand |
 
+**Section layout.** Profiles are arranged by `LAYOUT` in `index.html`, following the Legislative
+Intelligence Platform Information Document (2 December 2026). The data files keep their original
+section names; the page moves each piece to its place when a profile opens. A section `LAYOUT`
+does not know is still shown, just before Sources.
+
+| Group | Sections shown | Original data sections |
+| --- | --- | --- |
+| (top) | Quick Read, Snapshot | Snapshot |
+| District Profile | District Overview, District Map | the same names |
+| District Demographics | Population & Growth, Income & Economic Conditions, Housing & Households, Community & Workforce, Key District Issues | Demographics, Population Centers, Economic Pillars, Key Issues |
+| Election & Political Landscape | District Competitiveness, Voter Turnout & Participation, Competitiveness Classifications, Campaign Finance | Election Results, Presidential Result, Campaign Finance |
+| Member Profile | Biography & Influence, Capitol Office, Key Staff & Relationships | Biography & Influence, Staff Directory |
+| Client Specific Analysis (client pages) | Relevant Legislation & Voting History, Geographic Locations in District, Community Complaints & Opposition, Key Takeaways & Messaging | Voting Record Analysis, Industry Locations, Community Climate, Strategic Relevance |
+| (end) | Sources | Sources |
+
 **What goes where.** The four sections the platform document files under "Client
 Specific Analysis" (Industry Locations, Voting Record Analysis, Community Climate,
 Strategic Relevance) live only in the client layer. Everything else is neutral and
 lives in `texas/data/profiles/`. When a client page opens a profile, a client section
-replaces the neutral section with the same title, or slots into its place in the
-canonical order.
+replaces the neutral section with the same title; `LAYOUT` decides where it appears.
 
 **Neutral text that named TACA.** 54 hand-written neutral sections were originally
 written as TACA research. The neutral copy drops only the clause or sentence that

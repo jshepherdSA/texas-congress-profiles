@@ -117,11 +117,15 @@ header{height:var(--hh);background:var(--ink);display:flex;align-items:center;pa
 .smi input{width:15px;height:15px;accent-color:var(--ink);flex-shrink:0;cursor:pointer}
 .smf{padding:10px 14px;border-top:1px solid var(--rule)}
 .smf .smb{width:100%;padding:8px;background:var(--ink);border-color:var(--ink);color:#fff}
+.smg{font-weight:600;border-top:1px solid var(--rule);margin-top:5px;padding-top:10px}
+.smi.sub{padding-left:32px}
+/* group heading: the platform document's main headings */
+.bgh{background:var(--ink);color:#fff;font-family:"Playfair Display",serif;font-size:17px;font-weight:600;padding:11px 32px}
 .sec-off{display:none!important}
 .secnone{padding:40px 32px;font-size:13.5px;color:rgba(13,15,18,.6)}
 /* fullscreen profile: panel fills the window, content stays a readable width */
 .movl.full .mpl{width:100vw;--gut:max(32px,calc((100% - 1040px)/2))}
-.movl.full .mhero,.movl.full .qs,.movl.full .bs{padding-left:var(--gut);padding-right:var(--gut)}
+.movl.full .mhero,.movl.full .qs,.movl.full .bs,.movl.full .bgh{padding-left:var(--gut);padding-right:var(--gut)}
 .movl.full .mtoc{padding-left:calc(var(--gut) - 14px);padding-right:calc(var(--gut) - 14px)}
 .movl.full .snb{padding-left:var(--gut);padding-right:var(--gut);background:var(--cream)}
 .movl.full .snc{box-shadow:0 0 0 1px var(--rule)}
@@ -298,6 +302,7 @@ svg.dmap{display:block;width:100%;height:auto}
   .bs{border-bottom:1px solid #ddd!important;break-inside:auto;page-break-inside:auto}
   .bsh{break-after:avoid;page-break-after:avoid}
   .bsn{color:#666!important}
+  .bgh{background:none!important;color:#000!important;padding:16px 0 5px!important;font-size:14pt!important;border-bottom:2px solid #000!important;break-after:avoid;page-break-after:avoid}
   .snc{background:none!important;border:1px solid #ccc!important}
   .sc{font-size:10.5pt;line-height:1.42}
   .sc li,.sc table,.sc tr,.snc,.mpb,.mpw,.mpk{break-inside:avoid;page-break-inside:avoid}
@@ -988,18 +993,118 @@ function hydrateCharts(root){
 
 const SECC={};
 function profKey(l){return (l.chamber||'').toLowerCase()+'-'+l.district;}
-const SECTION_ORDER=['Snapshot','District Map','Biography & Influence','Election Results',
-  'Campaign Finance','Presidential Result','District Overview','Economic Pillars','Demographics','Population Centers',
-  'Industry Locations','Key Issues','Voting Record Analysis','Community Climate','Staff Directory',
-  'Strategic Relevance','Sources'];
-/* Client sections replace a neutral section of the same title, or slot in at
-   their place in the canonical order. */
+/* Client sections replace a neutral section of the same title, or are added to
+   the list. Where each one appears is decided by LAYOUT below. */
 function mergeSections(base,ov){
-  const om=new Map(ov.map(s=>[s.title,s])),bm=new Map(base.map(s=>[s.title,s]));
-  const rank=t=>{const i=SECTION_ORDER.indexOf(t);return i<0?999:i;};
-  const titles=[...new Set([...base.map(s=>s.title),...ov.map(s=>s.title)])];
-  titles.sort((a,b)=>rank(a)-rank(b));
-  return titles.map(t=>om.get(t)||bm.get(t));
+  const m=new Map(base.map(s=>[s.title,s]));
+  ov.forEach(s=>m.set(s.title,s));
+  return [...m.values()];
+}
+
+/* ===== profile layout =====
+   Follows the Legislative Intelligence Platform Information Document (2 Dec 2026).
+   The data files keep their original sections; this only decides where each piece
+   is shown. Each row: group, section title, tab label, pieces. A piece is
+   [source section, which subheading(s) to take (omit for all), heading to add].
+   Anything no row claims is still shown: see the end of arrange(). */
+const CLIENT_GROUP='Client Specific Analysis';
+const LAYOUT=[
+  ['','Snapshot','Snapshot',[['Snapshot']]],
+  ['District Profile','District Overview','Overview',[['District Overview']]],
+  ['District Profile','District Map','Map',[['District Map']]],
+  ['District Demographics','Population & Growth','Population',[['Demographics',/^Age and density/],['Demographics',/^Generational/],['Population Centers',null,'Population centers']]],
+  ['District Demographics','Income & Economic Conditions','Income',[['Demographics',/^Income/],['Economic Pillars',/^Unemployment/]]],
+  ['District Demographics','Housing & Households','Housing',[['Demographics',/^Housing/]]],
+  ['District Demographics','Community & Workforce','Community',[['Demographics'],['Economic Pillars']]],
+  ['District Demographics','Key District Issues','Issues',[['Key Issues']]],
+  ['Election & Political Landscape','District Competitiveness','Competitiveness',[['Election Results',/results by cycle/],['Presidential Result',null,'Presidential vote in the district']]],
+  ['Election & Political Landscape','Voter Turnout & Participation','Turnout',[['Election Results',/^Registration/]]],
+  ['Election & Political Landscape','Competitiveness Classifications','Classifications',[['Election Results']]],
+  ['Election & Political Landscape','Campaign Finance','Finance',[['Campaign Finance']]],
+  ['Member Profile','Biography & Influence','Biography',[['Biography & Influence']]],
+  ['Member Profile','Capitol Office','Office',[['Staff Directory',/^Capitol office/]]],
+  ['Member Profile','Key Staff & Relationships','Staff',[['Staff Directory']]],
+  [CLIENT_GROUP,'Relevant Legislation & Voting History','Legislation',[['Voting Record Analysis']]],
+  [CLIENT_GROUP,'Geographic Locations in District','Locations',[['Industry Locations']]],
+  [CLIENT_GROUP,'Community Complaints & Opposition','Opposition',[['Community Climate']]],
+  [CLIENT_GROUP,'Key Takeaways & Messaging','Takeaways',[['Strategic Relevance']]],
+  ['','Sources','Sources',[['Sources']]]
+];
+function mkSub(t){const d=document.createElement('div');d.className='dsub';d.textContent=t;return d;}
+/* cut a section into blocks, one per subheading: {head, nodes} */
+function splitBlocks(html){
+  const d=document.createElement('div');d.innerHTML=html;
+  const out=[];
+  [...d.childNodes].forEach(n=>{
+    const sub=n.nodeType===1&&n.classList.contains('dsub');
+    if(sub||!out.length)out.push({head:sub?n.textContent.trim():'',nodes:[]});
+    out[out.length-1].nodes.push(n);
+  });
+  return out;
+}
+/* three places where one block holds material the document puts under two headings */
+function splitMixed(src){
+  const is=(n,c)=>n.nodeType===1&&n.classList.contains(c);
+  const el=src.get('Election Results')||[];
+  const res=el.find(b=>/results by cycle/.test(b.head)),reg=el.find(b=>/^Registration/.test(b.head));
+  if(res){
+    const i=res.nodes.findIndex(n=>is(n,'cchart'));            /* Toss Up / Competitive / Leaning / Safe ratings */
+    if(i>0)el.splice(el.indexOf(res)+1,0,{head:'General election',nodes:[mkSub('General election'),...res.nodes.splice(i)]});
+    const notes=reg?reg.nodes.filter(n=>is(n,'dnote')):[];     /* the source note for the results table */
+    if(notes.length>1){const n=notes[notes.length-1];reg.nodes.splice(reg.nodes.indexOf(n),1);res.nodes.push(n);}
+  }
+  const ec=src.get('Economic Pillars')||[],wf=ec.find(b=>b.head==='Workforce');
+  if(wf){
+    const i=wf.nodes.findIndex(n=>is(n,'cchart'));
+    let d=null;try{d=JSON.parse(wf.nodes[i].getAttribute('data-cdata'));}catch(e){}
+    const u=d&&d.items?d.items.filter(x=>x.label==='Unemployment rate'):[];
+    if(u.length){
+      const c=wf.nodes[i].cloneNode(false);c.setAttribute('data-cdata',JSON.stringify({items:u}));
+      wf.nodes[i].setAttribute('data-cdata',JSON.stringify({...d,items:d.items.filter(x=>!u.includes(x))}));
+      const nodes=[mkSub('Unemployment'),c],nx=wf.nodes[i+1];
+      if(nx&&is(nx,'dnote')&&/civilian labor force/.test(nx.textContent))nodes.push(...wf.nodes.splice(i+1,1));
+      ec.push({head:'Unemployment',nodes});
+    }
+  }
+  const st=src.get('Staff Directory')||[];
+  if(st.length){
+    const i=st[0].nodes.findIndex(n=>n.nodeName==='TABLE'&&/^\s*Item/.test(n.textContent)&&/Capitol room|Office phone/.test(n.textContent));
+    if(i>=0)st.push({head:'Capitol office',nodes:st[0].nodes.splice(i,1)});
+  }
+}
+/* the data names its sections in a few cross-references; point them at the new titles */
+const SNAP_REFS={'Largest communities':'Population & Growth','Residents':'Population & Growth','Land area':'Population & Growth',
+  'Median household income':'Income & Economic Conditions','Poverty rate':'Income & Economic Conditions',
+  'Largest industry of employment':'Community & Workforce','2024 presidential vote in district':'District Competitiveness',
+  '2026 general election':'District Competitiveness','2026 party primary':'Competitiveness Classifications',
+  'Registered voters, 2024':'Voter Turnout & Participation'};
+const OLD_REFS=['Demographics','Population Centers','Economic Pillars','Presidential Result','Election Results'];
+function fixRefs(title,body){
+  if(title==='Snapshot')body.querySelectorAll('tr').forEach(r=>{
+    const c=r.cells,to=c.length>2&&SNAP_REFS[c[0].textContent.trim()];
+    if(to&&OLD_REFS.includes(c[2].textContent.trim()))c[2].textContent=to;
+  });
+  const swap=(a,b)=>{const w=document.createTreeWalker(body,NodeFilter.SHOW_TEXT);while(w.nextNode())w.currentNode.data=w.currentNode.data.replace(a,b);};
+  if(title==='District Overview')swap('Population Centers, Demographics, Economic Pillars, Election Results and Presidential Result','District Demographics and Election & Political Landscape');
+  if(title==='Sources')swap('Key Issues and the Texas comparisons','Key District Issues and the Texas comparisons');
+}
+function arrange(secs){
+  const src=new Map(secs.map(s=>[s.title,splitBlocks(s.html)]));
+  splitMixed(src);
+  const take=(t,re)=>{const a=src.get(t)||[],hit=a.filter(b=>!re||re.test(b.head));src.set(t,a.filter(b=>!hit.includes(b)));return hit;};
+  const rows=LAYOUT.map(([group,title,tab,pieces])=>({group,title,tab,pieces,got:[]}));
+  /* pieces that name a subheading choose first; "take the rest" pieces go last */
+  [true,false].forEach(named=>rows.forEach(r=>r.pieces.forEach(([t,re,head],i)=>{
+    if(!!re!==named)return;
+    const nodes=take(t,re).flatMap(b=>b.nodes);
+    if(nodes.length)r.got[i]=head?[mkSub(head),...nodes]:nodes;
+  })));
+  const out=rows.map(r=>({group:r.group,title:r.title,tab:r.tab,nodes:r.got.flat()})).filter(r=>r.nodes.length);
+  /* nothing is ever dropped: a section LAYOUT does not know appears before Sources */
+  const rest=[...src].filter(([,b])=>b.length).map(([t,b])=>({group:'',title:t,tab:tl(t),nodes:b.flatMap(x=>x.nodes)}));
+  const at=out.findIndex(r=>r.title==='Sources');
+  out.splice(at<0?out.length:at,0,...rest);
+  return out;
 }
 async function loadSections(l){
   const key=profKey(l);
@@ -1026,10 +1131,11 @@ let modalTok=0;
 /* ===== section picker + fullscreen =====
    secOff holds the sections the reader has switched off, by title, so the same
    choice carries over to the next profile opened. It resets on page reload.
-   secItems lists the open profile's sections in page order: {key,label,els,tab}.
+   secItems lists the open profile's sections in page order: {key,label,els,tab,group};
+   secGroups lists the group headings above them: {name,el,box}.
    The snapshot boxes and the Snapshot table share one entry, so els can hold two. */
 const secOff=new Set();
-let secItems=[];
+let secItems=[],secGroups=[];
 const $id=i=>document.getElementById(i);
 function applySections(){
   let on=0;
@@ -1042,6 +1148,11 @@ function applySections(){
   /* renumber what is left, so a partial printout reads 01, 02, 03 */
   let n=0;
   secItems.forEach(it=>{if(!secOff.has(it.key))it.els.forEach(e=>{const b=e.querySelector('.bsn');if(b)b.textContent=String(++n).padStart(2,'0');});});
+  secGroups.forEach(g=>{
+    const its=secItems.filter(it=>it.group===g.name),k=its.filter(it=>!secOff.has(it.key)).length;
+    g.el.classList.toggle('sec-off',!k);
+    if(g.box){g.box.checked=k===its.length;g.box.indeterminate=k>0&&k<its.length;}
+  });
   const some=on<secItems.length;
   $id('msecb').textContent=some?`Sections ${on}/${secItems.length}`:'Sections';
   $id('msecb').classList.toggle('some',some);
@@ -1051,12 +1162,23 @@ function applySections(){
 }
 function buildSectionMenu(){
   const list=$id('sml');list.innerHTML='';
-  secItems.forEach(it=>{
-    const lab=document.createElement('label');lab.className='smi';
+  const row=(cls,text,fn)=>{
+    const lab=document.createElement('label');lab.className='smi '+cls;
     const box=document.createElement('input');box.type='checkbox';
-    const tx=document.createElement('span');tx.textContent=it.label;
-    box.onchange=()=>{box.checked?secOff.delete(it.key):secOff.add(it.key);applySections();};
-    lab.append(box,tx);list.appendChild(lab);it.box=box;
+    const tx=document.createElement('span');tx.textContent=text;
+    box.onchange=()=>{fn(box.checked);applySections();};
+    lab.append(box,tx);list.appendChild(lab);return box;
+  };
+  const flip=(it,on)=>on?secOff.delete(it.key):secOff.add(it.key);
+  let group='';
+  secItems.forEach(it=>{
+    if(it.group&&it.group!==group){
+      const g=secGroups.find(x=>x.name===it.group);
+      g.box=row('smg',g.name,on=>secItems.filter(x=>x.group===g.name).forEach(x=>flip(x,on)));
+    }
+    const cls=it.group?'sub':group?'smg':'';
+    group=it.group;
+    it.box=row(cls,it.label,on=>flip(it,on));
   });
   $id('msecb').disabled=false;
   applySections();
@@ -1087,13 +1209,13 @@ async function openModal(l){
   const scroll=document.getElementById('msc');
   const toc=document.getElementById('mtoc');
   scroll.innerHTML='';toc.innerHTML='';scroll.onscroll=null;
-  secItems=[];toggleMenu(false);$id('msecb').disabled=true;
-  const addTab=(key,label,tabLabel,el)=>{
+  secItems=[];secGroups=[];toggleMenu(false);$id('msecb').disabled=true;
+  const addTab=(key,label,tabLabel,el,group,top)=>{
     const same=secItems.find(it=>it.key===key);
     if(same){el.classList.toggle('sec-off',secOff.has(key));same.els.push(el);return;}
-    const tab=mkTB(tabLabel,()=>el.scrollIntoView({behavior:'smooth',block:'start'}));
+    const tab=mkTB(tabLabel,()=>(top||el).scrollIntoView({behavior:'smooth',block:'start'}));
     el.classList.toggle('sec-off',secOff.has(key));tab.classList.toggle('sec-off',secOff.has(key));
-    toc.appendChild(tab);secItems.push({key,label,els:[el],tab});
+    toc.appendChild(tab);secItems.push({key,label,els:[el],tab,group:group||''});
   };
   /* the top-of-modal map was removed in the cleanup pass; the contextual
      map in canonical section 2 is now the only map. Its key panel is built
@@ -1116,22 +1238,35 @@ async function openModal(l){
   try{ secs=await loadSections(l); }
   catch(e){ secs=[{title:'Profile unavailable',html:'<p class="needs-data">'+dataErrMsg('Profile content')+'</p>'}]; }
   if(myTok!==modalTok)return;
-  secs.forEach((sec,i)=>{
+  let group='';
+  arrange(secs).forEach((sec,i)=>{
+    let top=null;
+    if(sec.group&&sec.group!==group){
+      top=document.createElement('div');top.className='bgh';top.textContent=sec.group;scroll.appendChild(top);
+      secGroups.push({name:sec.group,el:top});
+    }
+    group=sec.group;
     const div=document.createElement('div');div.className='bs';div.id='bs'+i;
-    const body=sec.title==='District Map'?`<div class="mpb" id="distmap-${l.id}"></div>`:sec.html;
-    div.innerHTML=`<div class="bsh"><span class="bsn">${String(i+1).padStart(2,'0')}</span><span class="bst">${sec.title}</span><span class="bsr"></span></div><div class="sc">${body}</div>`;
-    hydrateCharts(div);
-    scroll.appendChild(div);addTab(sec.title,sec.title,tl(sec.title),div);
-    if(sec.title==='District Map')dmBox=div.querySelector('#distmap-'+l.id);
+    div.innerHTML=`<div class="bsh"><span class="bsn"></span><span class="bst"></span><span class="bsr"></span></div><div class="sc"></div>`;
+    div.querySelector('.bst').textContent=sec.title;
+    const body=div.querySelector('.sc');
+    if(sec.title==='District Map'){body.innerHTML=`<div class="mpb" id="distmap-${l.id}"></div>`;dmBox=body.firstChild;}
+    else{body.append(...sec.nodes);fixRefs(sec.title,body);hydrateCharts(div);}
+    scroll.appendChild(div);addTab(sec.title,sec.title,sec.tab,div,sec.group,top);
   });
   if(dmBox)drawSectionMap(l,dmBox);
   const none=document.createElement('div');none.className='secnone sec-off';
   none.textContent='No sections selected. Use the Sections menu to choose what to show.';
   scroll.appendChild(none);
   scroll.onscroll=()=>{
-    const top=scroll.scrollTop+80,vis=secItems.filter(it=>!secOff.has(it.key));let cur=vis[0];
-    vis.forEach(it=>{if(it.els[0].offsetTop<=top)cur=it;});
+    const y=el=>el.getBoundingClientRect().top,line=y(scroll)+60,vis=secItems.filter(it=>!secOff.has(it.key));let cur=vis[0];
+    vis.forEach(it=>{if(y(it.els[0])<=line)cur=it;});
+    /* the last sections can be too short to reach the top */
+    if(vis.length&&scroll.scrollTop>0&&scroll.scrollTop+scroll.clientHeight>=scroll.scrollHeight-2)cur=vis[vis.length-1];
+    if(!cur||cur.tab.classList.contains('lit'))return;
     secItems.forEach(it=>it.tab.classList.toggle('lit',it===cur));
+    const t=cur.tab.getBoundingClientRect(),b=toc.getBoundingClientRect();
+    if(t.left<b.left||t.right>b.right)toc.scrollLeft+=t.left-b.left-40;
   };
   buildSectionMenu();
 }
