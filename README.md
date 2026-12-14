@@ -157,6 +157,30 @@ districts plus the review file (0 disagreements); 8,761 rendered rows, all count
 and both side lists checked: 0 problems; a mutation test caught every planted error. Earlier
 versions: `_archive/taca-overlays-pre-reloc/`.
 
+### Fields added from the platform information document, 14 December 2026, all 181 profiles
+
+Written by `skill/scripts/render_document_fields.py`. Each block sits between `<!--doc:NAME-->`
+markers at the end of its section, so a re-run replaces only its own blocks. Nothing that was
+already in a profile was changed or removed.
+
+| Field | Source |
+| --- | --- |
+| Population change since 2020, age groups, income and education compared with Texas | 2020 Census on current district lines (Texas Legislative Council); ACS 2024 5-year tables B01001, B19001, B15003. The Texas column is the sum of the 150 House districts |
+| Ballots cast, primary and runoff turnout, 2022 and 2024 | Legislative Council Red-206 reports (`elections/primaries-2022-2024.json`). District figures add up exactly to the statewide totals. No report exists for the 2024 runoffs, so those are summed from precinct returns; 10 districts with a split precinct show "Not available" |
+| Primary results and ratings, 2022 to 2026 | 2026: Secretary of State official canvass. 2022 and 2024: Legislative Council precinct returns (ted.capitol.texas.gov), surnames only |
+| Partisan lean | Simple average of the district margin minus the Texas margin in President 2024, U.S. Senate 2024 and Governor 2022 |
+| Member facts, committees, biography quotes, district offices | `members-official.json`: Legislative Reference Library (service, home city), Texas Legislature Online (89th committees), official House and Senate member pages (quotes are word for word, checked by script). No email addresses |
+
+Not added, and why:
+
+- Registered voters by party: Texas does not register voters by party.
+- 2026 registration and turnout by district: not published yet.
+- Top 5 employers by district: no public dataset reports employers by legislative district.
+- Member photos: the Reference Library says State Preservation Board permission is required.
+- Staff email addresses and LinkedIn profiles: excluded by the publication rule.
+- Occupation, education, caucuses and priorities for new members: pending official member pages for the 90th.
+- Estimated revenue of facilities: no official source.
+
 ### Snapshot, District Overview and Key Issues, all 181 profiles
 
 Rebuilt 7 December 2026 from verified data only by `skill/scripts/render_overview.py`
@@ -267,7 +291,16 @@ The earlier hand-written presidential text carried estimated figures, 27 of them
 3 or more points; it was replaced on both sites and is listed with the official figures
 in `_archive/presidential-text-replaced-review.md`.
 
-### Voting Record Analysis (section 12), all 78 profiles
+### Voting Record Analysis, returning members added 14 December 2026
+
+71 returning House members and two House members who moved to the Senate (SD 3, SD 22) were
+shown as having no recorded votes. Their 89th-session records are now in place, from
+`skill/scripts/taca/render_voting_record.py`. The script first reproduces every record already
+published, exactly, before it writes. All 112 House records also list the member's role on the
+14 industry bills, read from each bill's author and sponsor page on Texas Legislature Online.
+The quarry tables in Industry Locations now show the employee count MSHA lists for each mine.
+
+### Voting Record Analysis (section 12), the first 78 profiles
 
 | Source | Used for | Captured |
 | --- | --- | --- |
