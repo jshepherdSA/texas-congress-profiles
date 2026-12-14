@@ -1026,7 +1026,8 @@ let modalTok=0;
 /* ===== section picker + fullscreen =====
    secOff holds the sections the reader has switched off, by title, so the same
    choice carries over to the next profile opened. It resets on page reload.
-   secItems lists the open profile's blocks in page order: {key,label,el,tab}. */
+   secItems lists the open profile's sections in page order: {key,label,els,tab}.
+   The snapshot boxes and the Snapshot table share one entry, so els can hold two. */
 const secOff=new Set();
 let secItems=[];
 const $id=i=>document.getElementById(i);
@@ -1034,13 +1035,13 @@ function applySections(){
   let on=0;
   secItems.forEach(it=>{
     const off=secOff.has(it.key);
-    it.el.classList.toggle('sec-off',off);it.tab.classList.toggle('sec-off',off);
+    it.els.forEach(e=>e.classList.toggle('sec-off',off));it.tab.classList.toggle('sec-off',off);
     if(it.box)it.box.checked=!off;
     if(!off)on++;
   });
   /* renumber what is left, so a partial printout reads 01, 02, 03 */
   let n=0;
-  secItems.forEach(it=>{const b=it.el.querySelector('.bsn');if(b&&!secOff.has(it.key))b.textContent=String(++n).padStart(2,'0');});
+  secItems.forEach(it=>{if(!secOff.has(it.key))it.els.forEach(e=>{const b=e.querySelector('.bsn');if(b)b.textContent=String(++n).padStart(2,'0');});});
   const some=on<secItems.length;
   $id('msecb').textContent=some?`Sections ${on}/${secItems.length}`:'Sections';
   $id('msecb').classList.toggle('some',some);
@@ -1088,9 +1089,11 @@ async function openModal(l){
   scroll.innerHTML='';toc.innerHTML='';scroll.onscroll=null;
   secItems=[];toggleMenu(false);$id('msecb').disabled=true;
   const addTab=(key,label,tabLabel,el)=>{
+    const same=secItems.find(it=>it.key===key);
+    if(same){el.classList.toggle('sec-off',secOff.has(key));same.els.push(el);return;}
     const tab=mkTB(tabLabel,()=>el.scrollIntoView({behavior:'smooth',block:'start'}));
     el.classList.toggle('sec-off',secOff.has(key));tab.classList.toggle('sec-off',secOff.has(key));
-    toc.appendChild(tab);secItems.push({key,label,el,tab});
+    toc.appendChild(tab);secItems.push({key,label,els:[el],tab});
   };
   /* the top-of-modal map was removed in the cleanup pass; the contextual
      map in canonical section 2 is now the only map. Its key panel is built
@@ -1104,7 +1107,7 @@ async function openModal(l){
   if(l.snapshot&&l.snapshot.length){
     const bar=document.createElement('div');bar.className='snb';bar.id='sec-sn';
     l.snapshot.forEach(r=>{if(r.length>=2){const c=document.createElement('div');c.className='snc';c.innerHTML=`<div class="snl">${r[0]}</div><div class="snv">${r[1]}</div>`;bar.appendChild(c);}});
-    scroll.appendChild(bar);addTab('_facts','Key facts (top boxes)','Snapshot',bar);
+    scroll.appendChild(bar);addTab('Snapshot','Snapshot','Snapshot',bar);
   }
   document.getElementById('movl').classList.add('open');
   scroll.scrollTop=0;
@@ -1127,7 +1130,7 @@ async function openModal(l){
   scroll.appendChild(none);
   scroll.onscroll=()=>{
     const top=scroll.scrollTop+80,vis=secItems.filter(it=>!secOff.has(it.key));let cur=vis[0];
-    vis.forEach(it=>{if(it.el.offsetTop<=top)cur=it;});
+    vis.forEach(it=>{if(it.els[0].offsetTop<=top)cur=it;});
     secItems.forEach(it=>it.tab.classList.toggle('lit',it===cur));
   };
   buildSectionMenu();
