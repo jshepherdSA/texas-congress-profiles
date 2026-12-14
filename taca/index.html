@@ -95,6 +95,38 @@ header{height:var(--hh);background:var(--ink);display:flex;align-items:center;pa
 .mbd{padding-left:16px;display:flex;flex-wrap:wrap;gap:6px;position:relative;z-index:1}
 .mb2{font-family:"IBM Plex Mono",monospace;font-size:10px;color:rgba(255,255,255,.55);background:rgba(255,255,255,.07);border-radius:3px;padding:3px 10px}
 .mb2.hi{background:var(--accent);color:#fff}
+/* profile tools: section picker, fullscreen, close */
+.mtools{position:absolute;top:16px;right:18px;display:flex;gap:7px;z-index:2}
+.mtools .mcl{position:static}
+.msecb{width:auto!important;padding:0 11px;gap:7px;font-family:"IBM Plex Mono",monospace;font-size:10.5px!important;letter-spacing:.04em;white-space:nowrap}
+.mcl:focus-visible,.smb:focus-visible{outline:2px solid #fff;outline-offset:1px}
+.smb:focus-visible{outline-color:var(--ink)}
+.msecb[aria-expanded="true"],.msecb.some{background:var(--accent);color:#fff}
+.mnm{padding-right:190px}
+.smenu{position:absolute;top:56px;right:18px;width:290px;max-width:calc(100vw - 36px);max-height:calc(100% - 76px);display:none;flex-direction:column;background:#fff;border:1px solid var(--rule);border-radius:5px;box-shadow:0 10px 36px rgba(0,0,0,.28);z-index:5}
+.smenu.open{display:flex}
+.smh{padding:12px 14px 10px;border-bottom:1px solid var(--rule)}
+.smt{font-size:13px;font-weight:600;margin-bottom:8px}
+.smr{display:flex;gap:6px}
+.smb{font-family:"IBM Plex Mono",monospace;font-size:10.5px;padding:5px 11px;border:1px solid var(--rule);border-radius:3px;background:#fff;color:var(--ink);cursor:pointer}
+.smb:hover{border-color:var(--ink)}
+.smb:disabled{opacity:.4;cursor:default}
+.sml{overflow-y:auto;padding:6px 0;flex:1;min-height:0}
+.smi{display:flex;align-items:center;gap:10px;padding:6px 14px;font-size:13px;line-height:1.3;cursor:pointer}
+.smi:hover{background:rgba(26,39,68,.05)}
+.smi input{width:15px;height:15px;accent-color:var(--ink);flex-shrink:0;cursor:pointer}
+.smf{padding:10px 14px;border-top:1px solid var(--rule)}
+.smf .smb{width:100%;padding:8px;background:var(--ink);border-color:var(--ink);color:#fff}
+.sec-off{display:none!important}
+.secnone{padding:40px 32px;font-size:13.5px;color:rgba(13,15,18,.6)}
+/* fullscreen profile: panel fills the window, content stays a readable width */
+.movl.full .mpl{width:100vw;--gut:max(32px,calc((100% - 1040px)/2))}
+.movl.full .mhero,.movl.full .qs,.movl.full .bs{padding-left:var(--gut);padding-right:var(--gut)}
+.movl.full .mtoc{padding-left:calc(var(--gut) - 14px);padding-right:calc(var(--gut) - 14px)}
+.movl.full .snb{padding-left:var(--gut);padding-right:var(--gut);background:var(--cream)}
+.movl.full .snc{box-shadow:0 0 0 1px var(--rule)}
+@media(max-width:760px){.mfull{display:none!important}.mnm{padding-right:150px}}
+@media(max-width:560px){.mhero{padding-top:60px}.mnm{padding-right:0}}
 .mtoc{flex-shrink:0;display:flex;background:#fff;border-bottom:2px solid var(--rule);overflow-x:auto}
 .mtoc::-webkit-scrollbar{height:0}
 .tb2{font-family:"IBM Plex Mono",monospace;font-size:9px;text-transform:uppercase;letter-spacing:.07em;color:rgba(13,15,18,.4);padding:10px 14px;cursor:pointer;white-space:nowrap;border:none;border-bottom:2px solid transparent;margin-bottom:-2px;background:transparent;transition:color .15s,border-color .15s;flex-shrink:0}
@@ -253,11 +285,11 @@ svg.dmap{display:block;width:100%;height:auto}
   header,#ab{display:none!important}
   #movl{position:static!important;inset:auto!important;display:block!important;background:none!important;opacity:1!important;pointer-events:auto!important;z-index:auto!important;overflow:visible!important}
   .mpl{width:100%!important;max-width:none!important;height:auto!important;min-height:0!important;display:block!important;background:#fff!important;box-shadow:none!important;transform:none!important;overflow:visible!important}
-  #mtoc,.mcl,.mbar2,.sb-caret{display:none!important}
+  #mtoc,.mtools,.smenu,.mbar2,.sb-caret{display:none!important}
   #msc{display:block!important;flex:none!important;height:auto!important;overflow:visible!important}
   .mhero{background:#fff!important;padding:0 0 14px 0!important;border-bottom:2px solid #000!important;overflow:visible!important}
   .mhero::before{display:none!important}
-  .mnm{color:#000!important;padding-left:0!important;font-size:21pt!important;margin-bottom:3px!important}
+  .mnm{color:#000!important;padding-left:0!important;padding-right:0!important;font-size:21pt!important;margin-bottom:3px!important}
   .msb,.msb2,#msb2{color:#333!important;padding-left:0!important}
   .mbd{padding-left:0!important}
   .mb2{background:none!important;color:#000!important;border:1px solid #999!important}
@@ -325,7 +357,12 @@ svg.dmap{display:block;width:100%;height:auto}
 </div>
 <div class="movl" id="movl">
   <div class="mpl">
-    <div class="mhero"><div class="mbar2" id="mbar2"></div><button class="mcl" id="mcl">✕</button><div class="mnm" id="mnm"></div><div class="msb" id="msb2"></div><div class="mbd" id="mbd"></div></div>
+    <div class="mhero"><div class="mbar2" id="mbar2"></div><div class="mtools"><button class="mcl msecb" id="msecb" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="smenu" title="Choose which sections to show and print" disabled>Sections</button><button class="mcl mfull" id="mfull" type="button"></button><button class="mcl" id="mcl" type="button" aria-label="Close profile" title="Close">✕</button></div><div class="mnm" id="mnm"></div><div class="msb" id="msb2"></div><div class="mbd" id="mbd"></div></div>
+    <div class="smenu" id="smenu" role="group" aria-label="Sections to show and print">
+      <div class="smh"><div class="smt">Sections to show and print</div><div class="smr"><button class="smb" id="small" type="button">Select all</button><button class="smb" id="smnone" type="button">Clear all</button></div></div>
+      <div class="sml" id="sml"></div>
+      <div class="smf"><button class="smb" id="smprint" type="button">Print selected sections</button></div>
+    </div>
     <div class="mtoc" id="mtoc"></div>
     <div class="msc" id="msc"></div>
   </div>
@@ -985,6 +1022,54 @@ async function loadSections(l){
   return SECC[key];
 }
 let modalTok=0;
+
+/* ===== section picker + fullscreen =====
+   secOff holds the sections the reader has switched off, by title, so the same
+   choice carries over to the next profile opened. It resets on page reload.
+   secItems lists the open profile's blocks in page order: {key,label,el,tab}. */
+const secOff=new Set();
+let secItems=[];
+const $id=i=>document.getElementById(i);
+function applySections(){
+  let on=0;
+  secItems.forEach(it=>{
+    const off=secOff.has(it.key);
+    it.el.classList.toggle('sec-off',off);it.tab.classList.toggle('sec-off',off);
+    if(it.box)it.box.checked=!off;
+    if(!off)on++;
+  });
+  /* renumber what is left, so a partial printout reads 01, 02, 03 */
+  let n=0;
+  secItems.forEach(it=>{const b=it.el.querySelector('.bsn');if(b&&!secOff.has(it.key))b.textContent=String(++n).padStart(2,'0');});
+  const some=on<secItems.length;
+  $id('msecb').textContent=some?`Sections ${on}/${secItems.length}`:'Sections';
+  $id('msecb').classList.toggle('some',some);
+  $id('smprint').disabled=!on;
+  $id('msc').querySelector('.secnone')?.classList.toggle('sec-off',on>0);
+  $id('msc').onscroll?.();
+}
+function buildSectionMenu(){
+  const list=$id('sml');list.innerHTML='';
+  secItems.forEach(it=>{
+    const lab=document.createElement('label');lab.className='smi';
+    const box=document.createElement('input');box.type='checkbox';
+    const tx=document.createElement('span');tx.textContent=it.label;
+    box.onchange=()=>{box.checked?secOff.delete(it.key):secOff.add(it.key);applySections();};
+    lab.append(box,tx);list.appendChild(lab);it.box=box;
+  });
+  $id('msecb').disabled=false;
+  applySections();
+}
+function setAllSections(on){secItems.forEach(it=>on?secOff.delete(it.key):secOff.add(it.key));applySections();}
+function toggleMenu(open){$id('smenu').classList.toggle('open',open);$id('msecb').setAttribute('aria-expanded',String(open));}
+function setFull(on){
+  $id('movl').classList.toggle('full',on);
+  const b=$id('mfull'),t=on?'Exit fullscreen':'Fullscreen';
+  b.title=t;b.setAttribute('aria-label',t);
+  b.innerHTML='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'
+    +(on?'M9 3v6H3M15 3v6h6M9 21v-6H3M15 21v-6h6':'M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6')+'"/></svg>';
+}
+function closeModal(){toggleMenu(false);$id('movl').classList.remove('open');}
 function dataErrMsg(what){
   return what+' could not be loaded'+(location.protocol==='file:'?': open this site through a web server, not straight from the file system':'')+'.';
 }
@@ -1000,7 +1085,13 @@ async function openModal(l){
 
   const scroll=document.getElementById('msc');
   const toc=document.getElementById('mtoc');
-  scroll.innerHTML='';toc.innerHTML='';
+  scroll.innerHTML='';toc.innerHTML='';scroll.onscroll=null;
+  secItems=[];toggleMenu(false);$id('msecb').disabled=true;
+  const addTab=(key,label,tabLabel,el)=>{
+    const tab=mkTB(tabLabel,()=>el.scrollIntoView({behavior:'smooth',block:'start'}));
+    el.classList.toggle('sec-off',secOff.has(key));tab.classList.toggle('sec-off',secOff.has(key));
+    toc.appendChild(tab);secItems.push({key,label,el,tab});
+  };
   /* the top-of-modal map was removed in the cleanup pass; the contextual
      map in canonical section 2 is now the only map. Its key panel is built
      by drawSectionMap. drawMap() below is retained but is now unreferenced. */
@@ -1008,16 +1099,15 @@ async function openModal(l){
   if(l.quick_read){
     const qs=document.createElement('div');qs.className='qs';qs.id='sec-qr';
     qs.innerHTML=`<div class="ql">Quick<br>Read</div><div class="qt">${l.quick_read}</div>`;
-    scroll.appendChild(qs);toc.appendChild(mkTB('Summary',()=>qs.scrollIntoView({behavior:'smooth',block:'start'})));
+    scroll.appendChild(qs);addTab('_quick','Quick Read','Summary',qs);
   }
   if(l.snapshot&&l.snapshot.length){
     const bar=document.createElement('div');bar.className='snb';bar.id='sec-sn';
     l.snapshot.forEach(r=>{if(r.length>=2){const c=document.createElement('div');c.className='snc';c.innerHTML=`<div class="snl">${r[0]}</div><div class="snv">${r[1]}</div>`;bar.appendChild(c);}});
-    scroll.appendChild(bar);toc.appendChild(mkTB('Snapshot',()=>bar.scrollIntoView({behavior:'smooth',block:'start'})));
+    scroll.appendChild(bar);addTab('_facts','Key facts (top boxes)','Snapshot',bar);
   }
   document.getElementById('movl').classList.add('open');
   scroll.scrollTop=0;
-  const sels=[];
   let dmBox=null;
   let secs;
   try{ secs=await loadSections(l); }
@@ -1028,24 +1118,41 @@ async function openModal(l){
     const body=sec.title==='District Map'?`<div class="mpb" id="distmap-${l.id}"></div>`:sec.html;
     div.innerHTML=`<div class="bsh"><span class="bsn">${String(i+1).padStart(2,'0')}</span><span class="bst">${sec.title}</span><span class="bsr"></span></div><div class="sc">${body}</div>`;
     hydrateCharts(div);
-    scroll.appendChild(div);sels.push(div);toc.appendChild(mkTB(tl(sec.title),()=>div.scrollIntoView({behavior:'smooth',block:'start'})));
+    scroll.appendChild(div);addTab(sec.title,sec.title,tl(sec.title),div);
     if(sec.title==='District Map')dmBox=div.querySelector('#distmap-'+l.id);
   });
   if(dmBox)drawSectionMap(l,dmBox);
-  const anchors=[...Array.from(scroll.querySelectorAll('.qs,.snb')),...sels].filter(Boolean);
+  const none=document.createElement('div');none.className='secnone sec-off';
+  none.textContent='No sections selected. Use the Sections menu to choose what to show.';
+  scroll.appendChild(none);
   scroll.onscroll=()=>{
-    const top=scroll.scrollTop+80;let ai=0;
-    anchors.forEach((el,i)=>{if(el&&el.offsetTop<=top)ai=i;});
-    toc.querySelectorAll('.tb2').forEach((b,i)=>b.classList.toggle('lit',i===ai));
+    const top=scroll.scrollTop+80,vis=secItems.filter(it=>!secOff.has(it.key));let cur=vis[0];
+    vis.forEach(it=>{if(it.el.offsetTop<=top)cur=it;});
+    secItems.forEach(it=>it.tab.classList.toggle('lit',it===cur));
   };
-  toc.querySelector('.tb2')?.classList.add('lit');
+  buildSectionMenu();
 }
 
 function mkTB(label,fn){const b=document.createElement('button');b.className='tb2';b.textContent=label;b.onclick=fn;return b;}
 
-document.getElementById('mcl').onclick=()=>document.getElementById('movl').classList.remove('open');
-document.getElementById('movl').onclick=e=>{if(e.target===document.getElementById('movl'))document.getElementById('movl').classList.remove('open');};
-document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('movl').classList.remove('open');});
+$id('mcl').onclick=closeModal;
+$id('mfull').onclick=()=>setFull(!$id('movl').classList.contains('full'));
+$id('msecb').onclick=()=>toggleMenu(!$id('smenu').classList.contains('open'));
+$id('small').onclick=()=>setAllSections(true);
+$id('smnone').onclick=()=>setAllSections(false);
+$id('smprint').onclick=()=>{toggleMenu(false);window.print();};
+setFull(false);
+$id('movl').onclick=e=>{
+  if(e.target===$id('movl')){closeModal();return;}
+  if(!$id('smenu').contains(e.target)&&!$id('msecb').contains(e.target))toggleMenu(false);
+};
+/* Escape backs out one step: menu, then fullscreen, then the profile */
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Escape'||!$id('movl').classList.contains('open'))return;
+  if($id('smenu').classList.contains('open')){toggleMenu(false);$id('msecb').focus();}
+  else if($id('movl').classList.contains('full'))setFull(false);
+  else closeModal();
+});
 document.querySelectorAll('[data-f]').forEach(b=>{b.onclick=()=>{pf=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('active',x.dataset.f===pf));rMain();};});
 document.querySelectorAll('[data-c]').forEach(b=>{b.onclick=()=>{cf=b.dataset.c;document.querySelectorAll('[data-c]').forEach(x=>x.classList.toggle('active',x.dataset.c===cf));rMain();};});
 document.getElementById('gs').addEventListener('input',e=>{sq=e.target.value.trim();rMain();});
