@@ -1,0 +1,893 @@
+{
+ "meta": {
+  "source": "Texas House of Representatives member pages, house.texas.gov/members",
+  "captured": "2026-12-15",
+  "covers": "Members of the 89th House who hold a seat in the 90th Legislature (109 returning to the same House seat; Trent Ashby and Dennis Paul, now in the Senate, use their House portraits)",
+  "missing": {
+   "house-111": "Yvonne Davis: the image her house.texas.gov page links to returns 404 Not Found"
+  },
+  "rule": "The page shows a photo only when the profile name equals \"name\" here, so a photo never follows a seat to a different person."
+ },
+ "photos": {
+  "house-2": {
+   "file": "house-2.jpg",
+   "name": "Brent Money",
+   "house_site_name": "Money, Brent",
+   "source_url": "https://house.texas.gov/images/members/4670.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-4": {
+   "file": "house-4.jpg",
+   "name": "Keith Bell",
+   "house_site_name": "Bell, Keith",
+   "source_url": "https://house.texas.gov/images/members/3695.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-5": {
+   "file": "house-5.jpg",
+   "name": "Cole Hefner",
+   "house_site_name": "Hefner, Cole",
+   "source_url": "https://house.texas.gov/images/members/3505.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-6": {
+   "file": "house-6.jpg",
+   "name": "Daniel Alders",
+   "house_site_name": "Alders, Daniel",
+   "source_url": "https://house.texas.gov/images/members/4395.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-7": {
+   "file": "house-7.jpg",
+   "name": "Jay Dean",
+   "house_site_name": "Dean, Jay",
+   "source_url": "https://house.texas.gov/images/members/3515.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-8": {
+   "file": "house-8.jpg",
+   "name": "Cody Harris",
+   "house_site_name": "Harris, Cody",
+   "source_url": "https://house.texas.gov/images/members/3580.jpg?v=3",
+   "width": 125,
+   "height": 175
+  },
+  "senate-3": {
+   "file": "senate-3.jpg",
+   "name": "Trent Ashby",
+   "house_site_name": "Ashby, Trent",
+   "source_url": "https://house.texas.gov/images/members/2330.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-10": {
+   "file": "house-10.jpg",
+   "name": "Brian Harrison",
+   "house_site_name": "Harrison, Brian",
+   "source_url": "https://house.texas.gov/images/members/4085.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-11": {
+   "file": "house-11.jpg",
+   "name": "Joanne Shofner",
+   "house_site_name": "Shofner, Joanne",
+   "source_url": "https://house.texas.gov/images/members/4755.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-12": {
+   "file": "house-12.jpg",
+   "name": "Trey Wharton",
+   "house_site_name": "Wharton, Trey",
+   "source_url": "https://house.texas.gov/images/members/4795.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-13": {
+   "file": "house-13.jpg",
+   "name": "Angelia Orr",
+   "house_site_name": "Orr, Angelia",
+   "source_url": "https://house.texas.gov/images/members/4340.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-16": {
+   "file": "house-16.jpg",
+   "name": "Will Metcalf",
+   "house_site_name": "Metcalf, Will",
+   "source_url": "https://house.texas.gov/images/members/2900.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-17": {
+   "file": "house-17.jpg",
+   "name": "Stan Gerdes",
+   "house_site_name": "Gerdes, Stan",
+   "source_url": "https://house.texas.gov/images/members/4195.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-18": {
+   "file": "house-18.jpg",
+   "name": "Janis Holt",
+   "house_site_name": "Holt, Janis",
+   "source_url": "https://house.texas.gov/images/members/4535.jpg?v=4",
+   "width": 125,
+   "height": 175
+  },
+  "house-19": {
+   "file": "house-19.jpg",
+   "name": "Ellen Troxclair",
+   "house_site_name": "Troxclair, Ellen",
+   "source_url": "https://house.texas.gov/images/members/4385.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-20": {
+   "file": "house-20.jpg",
+   "name": "Terry M. Wilson",
+   "house_site_name": "Wilson, Terry M.",
+   "source_url": "https://house.texas.gov/images/members/3525.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-22": {
+   "file": "house-22.jpg",
+   "name": "Christian Manuel",
+   "house_site_name": "Manuel, Christian",
+   "source_url": "https://house.texas.gov/images/members/4255.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-23": {
+   "file": "house-23.jpg",
+   "name": "Terri Leo Wilson",
+   "house_site_name": "Leo Wilson, Terri",
+   "source_url": "https://house.texas.gov/images/members/4290.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-24": {
+   "file": "house-24.jpg",
+   "name": "Greg Bonnen",
+   "house_site_name": "Bonnen, Greg",
+   "source_url": "https://house.texas.gov/images/members/2875.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-25": {
+   "file": "house-25.jpg",
+   "name": "Cody Vasut",
+   "house_site_name": "Vasut, Cody",
+   "source_url": "https://house.texas.gov/images/members/4065.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-26": {
+   "file": "house-26.jpg",
+   "name": "Matt Morgan",
+   "house_site_name": "Morgan, Matt",
+   "source_url": "https://house.texas.gov/images/members/4675.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-27": {
+   "file": "house-27.jpg",
+   "name": "Ron Reynolds",
+   "house_site_name": "Reynolds, Ron",
+   "source_url": "https://house.texas.gov/images/members/2040.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-29": {
+   "file": "house-29.jpg",
+   "name": "Jeff Barry",
+   "house_site_name": "Barry, Jeff",
+   "source_url": "https://house.texas.gov/images/members/4405.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-30": {
+   "file": "house-30.jpg",
+   "name": "AJ Louderback",
+   "house_site_name": "Louderback, AJ",
+   "source_url": "https://house.texas.gov/images/members/4620.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-31": {
+   "file": "house-31.jpg",
+   "name": "Ryan Guillen",
+   "house_site_name": "Guillen, Ryan",
+   "source_url": "https://house.texas.gov/images/members/3045.jpg?v=2",
+   "width": 125,
+   "height": 175
+  },
+  "house-32": {
+   "file": "house-32.jpg",
+   "name": "Todd Hunter",
+   "house_site_name": "Hunter, Todd",
+   "source_url": "https://house.texas.gov/images/members/3365.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-33": {
+   "file": "house-33.jpg",
+   "name": "Katrina Pierson",
+   "house_site_name": "Pierson, Katrina",
+   "source_url": "https://house.texas.gov/images/members/4715.jpg?v=4",
+   "width": 125,
+   "height": 175
+  },
+  "house-35": {
+   "file": "house-35.jpg",
+   "name": "Oscar Longoria",
+   "house_site_name": "Longoria, Oscar",
+   "source_url": "https://house.texas.gov/images/members/2485.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-36": {
+   "file": "house-36.jpg",
+   "name": "Sergio Muñoz, Jr.",
+   "house_site_name": "Muñoz Jr., Sergio",
+   "source_url": "https://house.texas.gov/images/members/2060.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-38": {
+   "file": "house-38.jpg",
+   "name": "Erin Gámez",
+   "house_site_name": "Gámez, Erin",
+   "source_url": "https://house.texas.gov/images/members/4095.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-39": {
+   "file": "house-39.jpg",
+   "name": "Armando Martinez",
+   "house_site_name": "Martinez, Armando \"Mando\"",
+   "source_url": "https://house.texas.gov/images/members/3780.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-40": {
+   "file": "house-40.jpg",
+   "name": "Terry Canales",
+   "house_site_name": "Canales, Terry",
+   "source_url": "https://house.texas.gov/images/members/2340.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-42": {
+   "file": "house-42.jpg",
+   "name": "Richard Peña Raymond",
+   "house_site_name": "Raymond, Richard Peña",
+   "source_url": "https://house.texas.gov/images/members/4215.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-43": {
+   "file": "house-43.jpg",
+   "name": "J. M. Lozano",
+   "house_site_name": "Lozano, J. M.",
+   "source_url": "https://house.texas.gov/images/members/2065.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-44": {
+   "file": "house-44.jpg",
+   "name": "Alan Schoolcraft",
+   "house_site_name": "Schoolcraft, Alan",
+   "source_url": "https://house.texas.gov/images/members/4745.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-45": {
+   "file": "house-45.jpg",
+   "name": "Erin Zwiener",
+   "house_site_name": "Zwiener, Erin",
+   "source_url": "https://house.texas.gov/images/members/3710.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-46": {
+   "file": "house-46.jpg",
+   "name": "Sheryl Cole",
+   "house_site_name": "Cole, Sheryl",
+   "source_url": "https://house.texas.gov/images/members/3625.jpg?v=2",
+   "width": 125,
+   "height": 175
+  },
+  "house-48": {
+   "file": "house-48.jpg",
+   "name": "Donna Howard",
+   "house_site_name": "Howard, Donna",
+   "source_url": "https://house.texas.gov/images/members/3310.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-51": {
+   "file": "house-51.jpg",
+   "name": "Lulu Flores",
+   "house_site_name": "Flores, Lulu",
+   "source_url": "https://house.texas.gov/images/members/4150.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-53": {
+   "file": "house-53.jpg",
+   "name": "Wes Virdell",
+   "house_site_name": "Virdell, Wes",
+   "source_url": "https://house.texas.gov/images/members/4775.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-54": {
+   "file": "house-54.jpg",
+   "name": "Brad Buckley",
+   "house_site_name": "Buckley, Brad",
+   "source_url": "https://house.texas.gov/images/members/3585.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-56": {
+   "file": "house-56.jpg",
+   "name": "Pat Curry",
+   "house_site_name": "Curry, Pat",
+   "source_url": "https://house.texas.gov/images/members/4415.jpg?v=2",
+   "width": 125,
+   "height": 175
+  },
+  "house-57": {
+   "file": "house-57.jpg",
+   "name": "Richard Hayes",
+   "house_site_name": "Hayes, Richard",
+   "source_url": "https://house.texas.gov/images/members/4165.jpg?v=2",
+   "width": 125,
+   "height": 175
+  },
+  "house-58": {
+   "file": "house-58.jpg",
+   "name": "Helen Kerwin",
+   "house_site_name": "Kerwin, Helen",
+   "source_url": "https://house.texas.gov/images/members/4575.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-59": {
+   "file": "house-59.jpg",
+   "name": "Shelby Slawson",
+   "house_site_name": "Slawson, Shelby",
+   "source_url": "https://house.texas.gov/images/members/4055.jpg?v=2",
+   "width": 125,
+   "height": 175
+  },
+  "house-60": {
+   "file": "house-60.jpg",
+   "name": "Mike Olcott",
+   "house_site_name": "Olcott, Mike",
+   "source_url": "https://house.texas.gov/images/members/4705.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-61": {
+   "file": "house-61.jpg",
+   "name": "Keresa Richardson",
+   "house_site_name": "Richardson, Keresa",
+   "source_url": "https://house.texas.gov/images/members/4735.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-62": {
+   "file": "house-62.jpg",
+   "name": "Shelley Luther",
+   "house_site_name": "Luther, Shelley",
+   "source_url": "https://house.texas.gov/images/members/4645.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-64": {
+   "file": "house-64.jpg",
+   "name": "Andy Hopper",
+   "house_site_name": "Hopper,  Andy",
+   "source_url": "https://house.texas.gov/images/members/4555.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-65": {
+   "file": "house-65.jpg",
+   "name": "Mitch Little",
+   "house_site_name": "Little, Mitch",
+   "source_url": "https://house.texas.gov/images/members/4615.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-66": {
+   "file": "house-66.jpg",
+   "name": "Matt Shaheen",
+   "house_site_name": "Shaheen, Matt",
+   "source_url": "https://house.texas.gov/images/members/2995.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-67": {
+   "file": "house-67.jpg",
+   "name": "Jeff Leach",
+   "house_site_name": "Leach, Jeff",
+   "source_url": "https://house.texas.gov/images/members/2475.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-68": {
+   "file": "house-68.jpg",
+   "name": "David Spiller",
+   "house_site_name": "Spiller, David",
+   "source_url": "https://house.texas.gov/images/members/4075.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-69": {
+   "file": "house-69.jpg",
+   "name": "James B. Frank",
+   "house_site_name": "Frank, James",
+   "source_url": "https://house.texas.gov/images/members/2385.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-70": {
+   "file": "house-70.jpg",
+   "name": "Mihaela Plesa",
+   "house_site_name": "Plesa, Mihaela",
+   "source_url": "https://house.texas.gov/images/members/4345.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-72": {
+   "file": "house-72.jpg",
+   "name": "Drew Darby",
+   "house_site_name": "Darby, Drew",
+   "source_url": "https://house.texas.gov/images/members/2645.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-73": {
+   "file": "house-73.jpg",
+   "name": "Carrie Isaac",
+   "house_site_name": "Isaac, Carrie",
+   "source_url": "https://house.texas.gov/images/members/4265.jpg?v=3",
+   "width": 125,
+   "height": 175
+  },
+  "house-74": {
+   "file": "house-74.jpg",
+   "name": "Eddie Morales",
+   "house_site_name": "Morales, Eddie",
+   "source_url": "https://house.texas.gov/images/members/4000.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-75": {
+   "file": "house-75.jpg",
+   "name": "Mary E. González",
+   "house_site_name": "González, Mary E.",
+   "source_url": "https://house.texas.gov/images/members/2410.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-76": {
+   "file": "house-76.jpg",
+   "name": "Suleman Lalani",
+   "house_site_name": "Lalani, Suleman",
+   "source_url": "https://house.texas.gov/images/members/4285.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-77": {
+   "file": "house-77.jpg",
+   "name": "Vincent Perez",
+   "house_site_name": "Perez, Vincent",
+   "source_url": "https://house.texas.gov/images/members/4710.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-78": {
+   "file": "house-78.jpg",
+   "name": "Joe Moody",
+   "house_site_name": "Moody, Joe",
+   "source_url": "https://house.texas.gov/images/members/3850.jpg?v=2",
+   "width": 125,
+   "height": 175
+  },
+  "house-79": {
+   "file": "house-79.jpg",
+   "name": "Claudia Ordaz",
+   "house_site_name": "Ordaz, Claudia",
+   "source_url": "https://house.texas.gov/images/members/4015.jpg?v=3",
+   "width": 125,
+   "height": 175
+  },
+  "house-81": {
+   "file": "house-81.jpg",
+   "name": "Brooks Landgraf",
+   "house_site_name": "Landgraf, Brooks",
+   "source_url": "https://house.texas.gov/images/members/3040.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-82": {
+   "file": "house-82.jpg",
+   "name": "Tom Craddick",
+   "house_site_name": "Craddick, Tom",
+   "source_url": "https://house.texas.gov/images/members/2610.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-83": {
+   "file": "house-83.jpg",
+   "name": "Dustin Burrows",
+   "house_site_name": "Burrows, Dustin",
+   "source_url": "https://house.texas.gov/images/members/3055.jpg?v=2",
+   "width": 125,
+   "height": 175
+  },
+  "house-84": {
+   "file": "house-84.jpg",
+   "name": "Carl Tepper",
+   "house_site_name": "Tepper, Carl H.",
+   "source_url": "https://house.texas.gov/images/members/4360.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-87": {
+   "file": "house-87.jpg",
+   "name": "Caroline Fairly",
+   "house_site_name": "Fairly, Caroline",
+   "source_url": "https://house.texas.gov/images/members/4480.jpg?v=2",
+   "width": 125,
+   "height": 175
+  },
+  "house-88": {
+   "file": "house-88.jpg",
+   "name": "Ken King",
+   "house_site_name": "King, Ken",
+   "source_url": "https://house.texas.gov/images/members/2455.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-90": {
+   "file": "house-90.jpg",
+   "name": "Ramon Romero, Jr.",
+   "house_site_name": "Romero Jr., Ramon",
+   "source_url": "https://house.texas.gov/images/members/3060.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-91": {
+   "file": "house-91.jpg",
+   "name": "David Lowe",
+   "house_site_name": "Lowe, David",
+   "source_url": "https://house.texas.gov/images/members/4643.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-92": {
+   "file": "house-92.jpg",
+   "name": "Salman Bhojani",
+   "house_site_name": "Bhojani, Salman",
+   "source_url": "https://house.texas.gov/images/members/4115.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-95": {
+   "file": "house-95.jpg",
+   "name": "Nicole Collier",
+   "house_site_name": "Collier, Nicole",
+   "source_url": "https://house.texas.gov/images/members/2360.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-99": {
+   "file": "house-99.jpg",
+   "name": "Charlie Geren",
+   "house_site_name": "Geren, Charlie",
+   "source_url": "https://house.texas.gov/images/members/2945.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-100": {
+   "file": "house-100.jpg",
+   "name": "Venton Jones",
+   "house_site_name": "Jones, Venton",
+   "source_url": "https://house.texas.gov/images/members/4275.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-102": {
+   "file": "house-102.jpg",
+   "name": "Ana-María Rodríguez Ramos",
+   "house_site_name": "Rodríguez Ramos, Ana-María",
+   "source_url": "https://house.texas.gov/images/members/3735.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-103": {
+   "file": "house-103.jpg",
+   "name": "Rafael Anchía",
+   "house_site_name": "Anchía, Rafael",
+   "source_url": "https://house.texas.gov/images/members/2150.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-104": {
+   "file": "house-104.jpg",
+   "name": "Jessica González",
+   "house_site_name": "González, Jessica",
+   "source_url": "https://house.texas.gov/images/members/3335.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-105": {
+   "file": "house-105.jpg",
+   "name": "Thresa \"Terry\" Meza",
+   "house_site_name": "Meza, Terry",
+   "source_url": "https://house.texas.gov/images/members/3455.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-106": {
+   "file": "house-106.jpg",
+   "name": "Jared Patterson",
+   "house_site_name": "Patterson, Jared",
+   "source_url": "https://house.texas.gov/images/members/3655.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-107": {
+   "file": "house-107.jpg",
+   "name": "Linda Garcia",
+   "house_site_name": "Garcia, Linda",
+   "source_url": "https://house.texas.gov/images/members/4485.jpg?v=3",
+   "width": 125,
+   "height": 175
+  },
+  "house-108": {
+   "file": "house-108.jpg",
+   "name": "Morgan Meyer",
+   "house_site_name": "Meyer, Morgan",
+   "source_url": "https://house.texas.gov/images/members/3075.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-109": {
+   "file": "house-109.jpg",
+   "name": "Aicha Davis",
+   "house_site_name": "Davis, Aicha",
+   "source_url": "https://house.texas.gov/images/members/4465.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-110": {
+   "file": "house-110.jpg",
+   "name": "Toni Rose",
+   "house_site_name": "Rose, Toni",
+   "source_url": "https://house.texas.gov/images/members/2555.jpg?v=3",
+   "width": 125,
+   "height": 175
+  },
+  "house-113": {
+   "file": "house-113.jpg",
+   "name": "Rhetta Bowers",
+   "house_site_name": "Bowers, Rhetta Andrews",
+   "source_url": "https://house.texas.gov/images/members/3565.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-114": {
+   "file": "house-114.jpg",
+   "name": "John Bryant",
+   "house_site_name": "Bryant, John",
+   "source_url": "https://house.texas.gov/images/members/4120.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-115": {
+   "file": "house-115.jpg",
+   "name": "Cassandra Garcia Hernandez",
+   "house_site_name": "Garcia Hernandez, Cassandra",
+   "source_url": "https://house.texas.gov/images/members/4495.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-116": {
+   "file": "house-116.jpg",
+   "name": "Trey Martinez Fischer",
+   "house_site_name": "Martinez Fischer, Trey",
+   "source_url": "https://house.texas.gov/images/members/2835.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-117": {
+   "file": "house-117.jpg",
+   "name": "Philip Cortez",
+   "house_site_name": "Cortez, Philip",
+   "source_url": "https://house.texas.gov/images/members/2365.jpg?v=2",
+   "width": 125,
+   "height": 175
+  },
+  "house-119": {
+   "file": "house-119.jpg",
+   "name": "Liz Campos",
+   "house_site_name": "Campos, Elizabeth \"Liz\"",
+   "source_url": "https://house.texas.gov/images/members/3950.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-120": {
+   "file": "house-120.jpg",
+   "name": "Barbara Gervin-Hawkins",
+   "house_site_name": "Gervin-Hawkins, Barbara",
+   "source_url": "https://house.texas.gov/images/members/3445.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-122": {
+   "file": "house-122.jpg",
+   "name": "Mark Dorazio",
+   "house_site_name": "Dorazio, Mark",
+   "source_url": "https://house.texas.gov/images/members/4145.jpg?v=2",
+   "width": 125,
+   "height": 175
+  },
+  "house-123": {
+   "file": "house-123.jpg",
+   "name": "Diego Bernal",
+   "house_site_name": "Bernal, Diego M.",
+   "source_url": "https://house.texas.gov/images/members/3110.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-124": {
+   "file": "house-124.jpg",
+   "name": "Josey Garcia",
+   "house_site_name": "Garcia, Josey",
+   "source_url": "https://house.texas.gov/images/members/4170.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "senate-11": {
+   "file": "senate-11.jpg",
+   "name": "Dennis Paul",
+   "house_site_name": "Paul, Dennis",
+   "source_url": "https://house.texas.gov/images/members/3090.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-130": {
+   "file": "house-130.jpg",
+   "name": "Tom Oliverson",
+   "house_site_name": "Oliverson, Tom",
+   "source_url": "https://house.texas.gov/images/members/3535.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-133": {
+   "file": "house-133.jpg",
+   "name": "Mano DeAyala",
+   "house_site_name": "DeAyala, Mano",
+   "source_url": "https://house.texas.gov/images/members/4135.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-134": {
+   "file": "house-134.jpg",
+   "name": "Ann Johnson",
+   "house_site_name": "Johnson, Ann",
+   "source_url": "https://house.texas.gov/images/members/3985.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-136": {
+   "file": "house-136.jpg",
+   "name": "John Bucy III",
+   "house_site_name": "Bucy lll, John H.",
+   "source_url": "https://house.texas.gov/images/members/3595.jpg?v=5",
+   "width": 125,
+   "height": 175
+  },
+  "house-137": {
+   "file": "house-137.jpg",
+   "name": "Gene Wu",
+   "house_site_name": "Wu, Gene",
+   "source_url": "https://house.texas.gov/images/members/2865.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-139": {
+   "file": "house-139.jpg",
+   "name": "Charlene Ward Johnson",
+   "house_site_name": "Ward Johnson, Charlene",
+   "source_url": "https://house.texas.gov/images/members/4785.jpg?v=3",
+   "width": 125,
+   "height": 175
+  },
+  "house-140": {
+   "file": "house-140.jpg",
+   "name": "Armando Walle",
+   "house_site_name": "Walle, Armando",
+   "source_url": "https://house.texas.gov/images/members/4930.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-141": {
+   "file": "house-141.jpg",
+   "name": "Senfronia Thompson",
+   "house_site_name": "Thompson, Senfronia",
+   "source_url": "https://house.texas.gov/images/members/4630.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-142": {
+   "file": "house-142.jpg",
+   "name": "Harold V. Dutton, Jr.",
+   "house_site_name": "Dutton Jr., Harold V.",
+   "source_url": "https://house.texas.gov/images/members/2650.jpg?v=3",
+   "width": 125,
+   "height": 175
+  },
+  "house-143": {
+   "file": "house-143.jpg",
+   "name": "Ana Hernandez",
+   "house_site_name": "Hernandez, Ana",
+   "source_url": "https://house.texas.gov/images/members/3155.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-144": {
+   "file": "house-144.jpg",
+   "name": "Mary Ann Perez",
+   "house_site_name": "Perez, Mary Ann",
+   "source_url": "https://house.texas.gov/images/members/2535.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-145": {
+   "file": "house-145.jpg",
+   "name": "Christina Morales",
+   "house_site_name": "Morales, Christina",
+   "source_url": "https://house.texas.gov/images/members/3910.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-146": {
+   "file": "house-146.jpg",
+   "name": "Lauren Simmons",
+   "house_site_name": "Simmons, Lauren Ashley",
+   "source_url": "https://house.texas.gov/images/members/4765.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-147": {
+   "file": "house-147.jpg",
+   "name": "Jolanda Jones",
+   "house_site_name": "Jones, Jolanda \"Jo\"",
+   "source_url": "https://house.texas.gov/images/members/4105.jpg?v=1",
+   "width": 125,
+   "height": 175
+  },
+  "house-148": {
+   "file": "house-148.jpg",
+   "name": "Penny Morales Shaw",
+   "house_site_name": "Morales Shaw, Penny",
+   "source_url": "https://house.texas.gov/images/members/4035.jpg?v=1",
+   "width": 125,
+   "height": 175
+  }
+ }
+}
