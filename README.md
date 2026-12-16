@@ -176,7 +176,7 @@ Not added, and why:
 - Registered voters by party: Texas does not register voters by party.
 - 2026 registration and turnout by district: not published yet.
 - Top 5 employers by district: no public dataset reports employers by legislative district.
-- Member photos: the Reference Library says State Preservation Board permission is required.
+- Member photos: no official source allows reuse. The House site policy (house.texas.gov/help/privacy) says another site may not incorporate its graphic images. The Senate site states no terms for reusing member portraits. The Reference Library's photos need State Preservation Board permission. Checked 15 December 2026; photos need written permission from the chamber or the member's office first.
 - Staff email addresses and LinkedIn profiles: excluded by the publication rule.
 - Occupation, education, caucuses and priorities for new members: pending official member pages for the 90th.
 - Estimated revenue of facilities: no official source.
